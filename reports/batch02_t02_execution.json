@@ -1,0 +1,810 @@
+{
+  "generated_at": "2026-12-24T10:28:45Z",
+  "batch": "b02",
+  "tranche": "t02",
+  "records": 100,
+  "executed": 63,
+  "passed": 63,
+  "failed": 0,
+  "by_language": {
+    "python": 38,
+    "javascript": 13,
+    "sql": 12
+  },
+  "without_executable_fixture": 37,
+  "not_executed": [
+    {
+      "category": "programming",
+      "sequence": 14,
+      "group": "b02-t02-queue-task-done"
+    },
+    {
+      "category": "programming",
+      "sequence": 18,
+      "group": "b02-t02-mock-lookup-site"
+    },
+    {
+      "category": "programming",
+      "sequence": 38,
+      "group": "b02-t02-half-open-time"
+    },
+    {
+      "category": "programming",
+      "sequence": 39,
+      "group": "b02-t02-controlled-input"
+    },
+    {
+      "category": "programming",
+      "sequence": 40,
+      "group": "b02-t02-effect-cleanup-listener"
+    },
+    {
+      "category": "programming",
+      "sequence": 41,
+      "group": "b02-t02-server-client-boundary"
+    },
+    {
+      "category": "programming",
+      "sequence": 42,
+      "group": "b02-t02-grid-minmax"
+    },
+    {
+      "category": "programming",
+      "sequence": 43,
+      "group": "b02-t02-precondition-etag"
+    },
+    {
+      "category": "programming",
+      "sequence": 44,
+      "group": "b02-t02-error-association"
+    },
+    {
+      "category": "programming",
+      "sequence": 45,
+      "group": "b02-t02-discriminated-union"
+    },
+    {
+      "category": "programming",
+      "sequence": 46,
+      "group": "b02-t02-memory-retention"
+    },
+    {
+      "category": "programming",
+      "sequence": 49,
+      "group": "b02-t02-bisect-reproducer"
+    },
+    {
+      "category": "programming",
+      "sequence": 50,
+      "group": "b02-t02-dependency-scope"
+    },
+    {
+      "category": "programming",
+      "sequence": 64,
+      "group": "b02-t02-usememo-correctness"
+    },
+    {
+      "category": "programming",
+      "sequence": 65,
+      "group": "b02-t02-mock-overfit"
+    },
+    {
+      "category": "programming",
+      "sequence": 69,
+      "group": "b02-t02-rename-detection"
+    },
+    {
+      "category": "programming",
+      "sequence": 71,
+      "group": "b02-t02-quadratic-concat"
+    },
+    {
+      "category": "programming",
+      "sequence": 73,
+      "group": "b02-t02-timezone-boundary"
+    },
+    {
+      "category": "programming",
+      "sequence": 78,
+      "group": "b02-t02-vector-invalidation"
+    },
+    {
+      "category": "programming",
+      "sequence": 79,
+      "group": "b02-t02-sizeof-parameter"
+    },
+    {
+      "category": "programming",
+      "sequence": 80,
+      "group": "b02-t02-metamorphic-parser"
+    },
+    {
+      "category": "programming",
+      "sequence": 83,
+      "group": "b02-t02-java-equals"
+    },
+    {
+      "category": "programming",
+      "sequence": 85,
+      "group": "b02-t02-error-taxonomy"
+    },
+    {
+      "category": "programming",
+      "sequence": 86,
+      "group": "b02-t02-external-store-tearing"
+    },
+    {
+      "category": "programming",
+      "sequence": 87,
+      "group": "b02-t02-deadlock-retry"
+    },
+    {
+      "category": "programming",
+      "sequence": 89,
+      "group": "b02-t02-flaky-random-seed"
+    },
+    {
+      "category": "programming",
+      "sequence": 90,
+      "group": "b02-t02-benchmark-warmup"
+    },
+    {
+      "category": "software_engineering",
+      "sequence": 1,
+      "group": "b02-t02-backpressure-overload"
+    },
+    {
+      "category": "software_engineering",
+      "sequence": 2,
+      "group": "b02-t02-interface-segregation"
+    },
+    {
+      "category": "software_engineering",
+      "sequence": 3,
+      "group": "b02-t02-contract-provider"
+    },
+    {
+      "category": "software_engineering",
+      "sequence": 4,
+      "group": "b02-t02-rollback-data"
+    },
+    {
+      "category": "software_engineering",
+      "sequence": 5,
+      "group": "b02-t02-metric-cardinality"
+    },
+    {
+      "category": "software_engineering",
+      "sequence": 6,
+      "group": "b02-t02-abstraction-timing"
+    },
+    {
+      "category": "software_engineering",
+      "sequence": 7,
+      "group": "b02-t02-object-authorization"
+    },
+    {
+      "category": "software_engineering",
+      "sequence": 8,
+      "group": "b02-t02-capacity-test"
+    },
+    {
+      "category": "software_engineering",
+      "sequence": 9,
+      "group": "b02-t02-runbook-actionable"
+    },
+    {
+      "category": "software_engineering",
+      "sequence": 10,
+      "group": "b02-t02-cache-invalidation"
+    }
+  ],
+  "scope": "Author-owned example smoke assertions and SQL expected rows only; not exhaustive verification, framework integration, or model evaluation.",
+  "checks": [
+    {
+      "category": "programming",
+      "sequence": 1,
+      "group": "b02-t02-stream-chunks",
+      "language": "python",
+      "source_sha256": "5ef6bdc71af81267912aec6e1b53678ba9654ed2a72acaa21ec3f2b83d637bc5",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 2,
+      "group": "b02-t02-cache-mutable-result",
+      "language": "python",
+      "source_sha256": "1694b52ed3d1e1dad6bc0b78dfc4b1626f99603b08d5409509566add4333ebf8",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 3,
+      "group": "b02-t02-async-semaphore",
+      "language": "python",
+      "source_sha256": "0610621aa094ffc6cd9800cbf5d1b5d3e0326bff9c087d5b8693aeab010de898",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 4,
+      "group": "b02-t02-all-empty",
+      "language": "python",
+      "source_sha256": "3746465a1613738f6e09be289d1ce98d5a8850240e8d23ec2ef01eaf1dc22c1e",
+      "assertion_sites": 3,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 5,
+      "group": "b02-t02-groupby-adjacent",
+      "language": "python",
+      "source_sha256": "c1155722e3ee9f883247baa6d528a215cd108d42ebf014aa94e1df6e25784751",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 6,
+      "group": "b02-t02-round-ties",
+      "language": "python",
+      "source_sha256": "e943c4ab7eab2e2e2c8e4491bdb7f95d30064655172f324342a5df48d5a4bbbd",
+      "assertion_sites": 3,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 7,
+      "group": "b02-t02-total-seconds",
+      "language": "python",
+      "source_sha256": "69cedd9836f5101340a984d52601d9e27bf76f8c8faabf3899c4a7e11a9b165e",
+      "assertion_sites": 3,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 8,
+      "group": "b02-t02-dataclass-order-key",
+      "language": "python",
+      "source_sha256": "ab03449bbdfad0f845ffd8552501500a8633a5f538ce63695afc02794dbaf8ab",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 9,
+      "group": "b02-t02-bytes-text",
+      "language": "python",
+      "source_sha256": "15d00e3c62a329362630bdb98aa10c125e59c8e3d177f54c45207ebae85beacf",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 10,
+      "group": "b02-t02-incremental-decoder",
+      "language": "python",
+      "source_sha256": "be43f33cc3e5b7ae4e70e39196f608fb5a930823c720a80d9e86a872bc4bb8f7",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 11,
+      "group": "b02-t02-deque-queue",
+      "language": "python",
+      "source_sha256": "994938a90a1aec91cc941bb4ef78a43c0251f4e69716ed25c2997243f4f0b162",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 12,
+      "group": "b02-t02-list-remove-iteration",
+      "language": "python",
+      "source_sha256": "9a3855ac1d8e785557c8f548e2b80be604703456daba5a6d244256f9a212b8fc",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 13,
+      "group": "b02-t02-dataclass-frozen-nested",
+      "language": "python",
+      "source_sha256": "a331cc8dadcec6d4a4528af847d85f5b82036a94f8f5d91bca6733e626b52abe",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 15,
+      "group": "b02-t02-dict-view-snapshot",
+      "language": "python",
+      "source_sha256": "db7d6b4d8ba93a3c1a6f26e48e721a2dc29c2b896c8256d02dcff059a768a77e",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 16,
+      "group": "b02-t02-regex-fullmatch",
+      "language": "python",
+      "source_sha256": "9c3d4cbab3bdaa6202dba8680fabe80091d194350ab331255116d0126713ce7e",
+      "assertion_sites": 4,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 17,
+      "group": "b02-t02-optimistic-version",
+      "language": "python",
+      "source_sha256": "5c322360c3247c3f2b54f7ddf385eccaf3c87df79fbc05e4f8f7a48153124e30",
+      "assertion_sites": 3,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 19,
+      "group": "b02-t02-object-hasown",
+      "language": "javascript",
+      "source_sha256": "1020c65b4bceb057bb145a8e3a7ca9dd39a811aad80b4aec34154a87a10cc887",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 20,
+      "group": "b02-t02-reduce-empty",
+      "language": "javascript",
+      "source_sha256": "df720a63a264518ae6ba2b1de5a71973a9bbe50554ebaa73de70294f63a2fa30",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 21,
+      "group": "b02-t02-microtask-order",
+      "language": "javascript",
+      "source_sha256": "5d65a87f40be25e6918ec72812ceecf1caf97f178da055e63835328015e48b71",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 22,
+      "group": "b02-t02-event-once",
+      "language": "javascript",
+      "source_sha256": "b84c1c4fa12f222b830796ee43a069e6c42b5cce96ef5f84f6341f0c539819dd",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 23,
+      "group": "b02-t02-this-binding",
+      "language": "javascript",
+      "source_sha256": "d6a9bee9dcc97d118bdcee85be4b01489652ec1533746f1871320a2bd36444db",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 24,
+      "group": "b02-t02-structured-clone",
+      "language": "javascript",
+      "source_sha256": "79950a7aae7a6b844b8721ae28ac4cc47fd2979b3c5352ff4fb25f78b1e24679",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 25,
+      "group": "b02-t02-find-absent",
+      "language": "javascript",
+      "source_sha256": "7d5681b3dcbb519440f13c6417973d9eb3b9910b5ffb35559a4833899d75c0bb",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 26,
+      "group": "b02-t02-flatmap-array",
+      "language": "javascript",
+      "source_sha256": "80c2dba4ca8f79061c5d71052ef77121860359d09c1456112193eee30e6ad89a",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 27,
+      "group": "b02-t02-safe-integer-boundary",
+      "language": "javascript",
+      "source_sha256": "4c31550e148e6a11a78a9ae857059852a79163c24dece8b03f8ba3c0ab67a28d",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 28,
+      "group": "b02-t02-finally-return",
+      "language": "javascript",
+      "source_sha256": "37a260bc797b020dbeb3cb3c3a262a08c0ef6ffb4e4456ecab61c00bbeab2c41",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 29,
+      "group": "b02-t02-check-constraint",
+      "language": "python",
+      "source_sha256": "a0acefd47975cad9c421f62b1cb74baf8c0c323e885a3968837571b18cdb832e",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 30,
+      "group": "b02-t02-foreign-key-enable",
+      "language": "python",
+      "source_sha256": "b9631fed89a13d5989fb5b2f1b86c49f00f5d61c2f3a74595282aa720ab07c77",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 31,
+      "group": "b02-t02-lag-difference",
+      "language": "sql",
+      "source_sha256": "5a68ead8a3e1da7441878f1fee1114fe1c52120de39cd6633e846cb6a1d68759",
+      "expected_rows_checked": 3,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 32,
+      "group": "b02-t02-conditional-aggregate",
+      "language": "sql",
+      "source_sha256": "a9bc7798063c06f05a9fe6029207d7f07a82c1ea9cd5c49290101991da706d18",
+      "expected_rows_checked": 1,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 33,
+      "group": "b02-t02-savepoint-partial",
+      "language": "sql",
+      "source_sha256": "2c87bccbf284fc676c4bc0503ef569b3a1d366c14361def5c85632b08850669e",
+      "expected_rows_checked": 1,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 34,
+      "group": "b02-t02-integer-division",
+      "language": "sql",
+      "source_sha256": "0221fd940851de87e0a63d3b15fe4323176d7ced04998f691de18ffca16d7529",
+      "expected_rows_checked": 1,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 35,
+      "group": "b02-t02-self-join-manager",
+      "language": "sql",
+      "source_sha256": "626235f6745fe35b0f79cddffef1beceb0f253559d2c03a6c1149400a6f0d6cf",
+      "expected_rows_checked": 2,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 36,
+      "group": "b02-t02-keyset-desc",
+      "language": "sql",
+      "source_sha256": "a9f96a9258216256526fbc597232dda8893cc7871ed4700110bf09bbca08cb3a",
+      "expected_rows_checked": 2,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 37,
+      "group": "b02-t02-exists-no-fanout",
+      "language": "sql",
+      "source_sha256": "e35c40242e72c6371aa208a80e46b34f78d8696efe778a368a1066098526639c",
+      "expected_rows_checked": 1,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 47,
+      "group": "b02-t02-subprocess-argv",
+      "language": "python",
+      "source_sha256": "1fc22900e4ce0ea1d7f6c669694f7dd90a715ded196be6dc454c3e6d2b1ec41b",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 48,
+      "group": "b02-t02-atomic-replace",
+      "language": "python",
+      "source_sha256": "08ab90d84b2a54112b5043b7cb69e71a9ff15631bd564dd4756e5bb23e1c5b4b",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 51,
+      "group": "b02-t02-sliding-max",
+      "language": "python",
+      "source_sha256": "196f264f5a7ad7d148e9f832f4dec7ddb4f4ff8100f37d490fd47a1f3002dbaf",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 52,
+      "group": "b02-t02-dijkstra-guard",
+      "language": "python",
+      "source_sha256": "e9b95da4030a33c174570a202d30475d22d4e66c30ecb952df0406e1a5369437",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 53,
+      "group": "b02-t02-union-find",
+      "language": "python",
+      "source_sha256": "33c2a153da11ced5d75f2ea18a1450b184b918d2f0c0b2a9e82e0b2b0d357f50",
+      "assertion_sites": 4,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 54,
+      "group": "b02-t02-longest-unique",
+      "language": "python",
+      "source_sha256": "788992b5f3cde37b6f0778f3c27f4820d8d4f89c580b6e6117a6cc19167869f3",
+      "assertion_sites": 3,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 55,
+      "group": "b02-t02-unpack-star",
+      "language": "python",
+      "source_sha256": "581625be9324cbed26e9dfbd7713250c7673d953963fe64fc46e920c742e44d2",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 56,
+      "group": "b02-t02-format-padding",
+      "language": "python",
+      "source_sha256": "ecf2aeefbfecb4d0d7cf253db06d3ab545251c01a3a8d767a0082c8d03d65680",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 57,
+      "group": "b02-t02-decimal-rounding",
+      "language": "python",
+      "source_sha256": "7df6c0bba2ab26866b88e532dd1e9d206f5b4403ef12228b0dd2d7ae77e8e8ca",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 58,
+      "group": "b02-t02-chain-generators",
+      "language": "python",
+      "source_sha256": "ed981201f134a28c41f996bbf52d4eed153961cb99d6aba1ec2919508c88965b",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 59,
+      "group": "b02-t02-dict-inversion-loss",
+      "language": "python",
+      "source_sha256": "eb648c4adba6869b0bf85bc63dd3e08e498705796b6a05c45f3017247d73db6a",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 60,
+      "group": "b02-t02-like-escape",
+      "language": "sql",
+      "source_sha256": "32442ee480f6499d199c0e5e7d4024f10ce98025ffc3ec69b81a39096c60ffa1",
+      "expected_rows_checked": 1,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 61,
+      "group": "b02-t02-dense-rank-ties",
+      "language": "sql",
+      "source_sha256": "c411ab952d72ebba3ed2506671f4548c364efab5db1ba266c2004bfa9dd91106",
+      "expected_rows_checked": 3,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 62,
+      "group": "b02-t02-array-at",
+      "language": "javascript",
+      "source_sha256": "2ac892a7a74fd44605999d43335247c27fe83811c712c0c6744d2b5589db76a3",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 63,
+      "group": "b02-t02-every-some",
+      "language": "javascript",
+      "source_sha256": "7e6e731f9e8239a69253422af0b011dea2b88153d263cda74aa573ba60e61fef",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 66,
+      "group": "b02-t02-is-vs-equality",
+      "language": "python",
+      "source_sha256": "1ca591c9a20e93471ccb9ceaa9b16750ffe805dbfb4ddc437f963e817639c3cc",
+      "assertion_sites": 3,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 67,
+      "group": "b02-t02-negative-index-boundary",
+      "language": "python",
+      "source_sha256": "a4e320a454db0bf48dbba36bb7f16e795171989513f3c64fd929661fb593c925",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 68,
+      "group": "b02-t02-anti-duplicate-pairs",
+      "language": "sql",
+      "source_sha256": "afdb7669364e03f09f8fb9e4764ae26e64a1a88caf7d46fbf83aa593c78815a7",
+      "expected_rows_checked": 3,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 70,
+      "group": "b02-t02-bool-int-validation",
+      "language": "python",
+      "source_sha256": "c1d837cec7e24871a0f84de1b56a8d806aef20f0f18643c37ef31506bcc742f7",
+      "assertion_sites": 4,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 72,
+      "group": "b02-t02-json-nonfinite",
+      "language": "python",
+      "source_sha256": "4328d42bc552883b780664c0b05dc9b8e3220e361ebf7b773f5caf735fc82a9e",
+      "assertion_sites": 1,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 74,
+      "group": "b02-t02-divmod-parts",
+      "language": "python",
+      "source_sha256": "3fdbd35e1ba0dd001d971bc0452cd45062d85034f76f51b3fc26b78e770d4757",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 75,
+      "group": "b02-t02-tuple-single",
+      "language": "python",
+      "source_sha256": "df4f66c5e1e6d2551f433cc11474d2df58ab715fb65209a3be6ce303b7f35d32",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 76,
+      "group": "b02-t02-balanced-brackets",
+      "language": "python",
+      "source_sha256": "f92df124fdd9dc520f80f9845333f1d0a9269b0ce8cd90f6bed669c0dd4d41d9",
+      "assertion_sites": 4,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 77,
+      "group": "b02-t02-cte-reuse",
+      "language": "sql",
+      "source_sha256": "ab601922110d19dedd30de70c306483b971d0c87e0bf66f8bbf935f2804f442c",
+      "expected_rows_checked": 1,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 81,
+      "group": "b02-t02-namedtuple-unpack",
+      "language": "python",
+      "source_sha256": "79d80f60181d4a74041ce396b866481557d4f8d27e8b2e3966f6dd6d3db1f766",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 82,
+      "group": "b02-t02-between-inclusive",
+      "language": "sql",
+      "source_sha256": "527a5f50380d3ebfb65228bf2d19b682bb46f6712da649b944942439f0805ae9",
+      "expected_rows_checked": 2,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 84,
+      "group": "b02-t02-statistics-median",
+      "language": "python",
+      "source_sha256": "71d5674eed037808c0833154a6c384a6f94bb7cd3e0c91f1d4d4f5e98f33ed67",
+      "assertion_sites": 2,
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "category": "programming",
+      "sequence": 88,
+      "group": "b02-t02-array-copy-splice",
+      "language": "javascript",
+      "source_sha256": "3e3750b3f123de77b5dfeaf1f391c8cf7d031be7ebc73bbca3b209285a059eb2",
+      "returncode": 0,
+      "passed": true
+    }
+  ]
+}

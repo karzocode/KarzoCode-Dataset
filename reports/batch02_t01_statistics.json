@@ -1,0 +1,352 @@
+{
+  "generated_at": "2026-12-24T10:30:14Z",
+  "records": 100,
+  "category_statistics": {
+    "programming": {
+      "count": 90,
+      "pct_of_dataset": 90.0,
+      "target": 14000,
+      "language": {
+        "en": 54,
+        "ar": 36
+      },
+      "arabic_share": 0.4,
+      "difficulty": {
+        "beginner": 20,
+        "intermediate": 42,
+        "advanced": 28
+      },
+      "subcategories": {
+        "python": 33,
+        "javascript": 13,
+        "sql": 13,
+        "algorithms": 5,
+        "react": 4,
+        "git": 3,
+        "testing_unit": 3,
+        "accessibility": 2,
+        "rest_api": 2,
+        "performance": 2,
+        "debugging": 2,
+        "sqlite": 1,
+        "html_css": 1,
+        "nodejs": 1,
+        "typescript": 1,
+        "npm_pnpm": 1,
+        "data_structures": 1,
+        "database_design": 1,
+        "documentation": 1
+      },
+      "with_code": 64,
+      "multi_turn": 18,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "software_engineering": {
+      "count": 10,
+      "pct_of_dataset": 10.0,
+      "target": 6500,
+      "language": {
+        "en": 6,
+        "ar": 4
+      },
+      "arabic_share": 0.4,
+      "difficulty": {
+        "advanced": 2,
+        "beginner": 3,
+        "intermediate": 5
+      },
+      "subcategories": {
+        "architecture": 1,
+        "clean_code": 1,
+        "testing_strategy": 1,
+        "deployment": 1,
+        "observability": 1,
+        "modularity": 1,
+        "code_review": 1,
+        "technical_debt": 1,
+        "technical_documentation": 1,
+        "ci_cd": 1
+      },
+      "with_code": 0,
+      "multi_turn": 2,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    }
+  },
+  "language_statistics": {
+    "counts": {
+      "en": 60,
+      "ar": 40
+    },
+    "pct": {
+      "en": 60.0,
+      "ar": 40.0
+    },
+    "target_en_pct": 60,
+    "target_ar_pct": 40,
+    "dialect_counts": {
+      "egyptian": 22,
+      "msa": 12,
+      "mixed": 6
+    },
+    "dialect_pct_of_arabic": {
+      "egyptian": 55.0,
+      "msa": 30.0,
+      "mixed": 15.0
+    },
+    "code_switched_records": 0
+  },
+  "shape": {
+    "multi_turn": 20,
+    "multi_turn_pct": 20.0,
+    "with_code": 64,
+    "requires_tool": 0,
+    "security_high": 0,
+    "sensitive": 0,
+    "difficulty": {
+      "beginner": 23,
+      "intermediate": 47,
+      "advanced": 30
+    },
+    "style": {
+      "technical": 100
+    },
+    "source_type": {
+      "generated": 100
+    },
+    "quality_status": {
+      "reviewed": 100
+    },
+    "assistant_chars": {
+      "min": 160,
+      "p50": 275,
+      "p90": 563,
+      "max": 910,
+      "mean": 325.2
+    },
+    "user_chars": {
+      "min": 44,
+      "p50": 80,
+      "p90": 140,
+      "max": 208
+    },
+    "est_tokens": {
+      "total": 10458,
+      "p50": 92,
+      "p90": 168,
+      "p99": 189,
+      "max": 275,
+      "note": "estimate (Arabic ~2.5 chars/token, Latin ~4 chars/token); measure with the real tokenizer before training"
+    }
+  },
+  "diversity_audit": {
+    "code_blocks_by_language": {
+      "python": 39,
+      "javascript": 13,
+      "sql": 12
+    },
+    "distinct_user_openers": 100,
+    "most_common_user_opener_repeats": [
+      [
+        "make a function that appends to a fresh list by default but ",
+        1
+      ],
+      [
+        "read config retries with default 3 only when absent preserve",
+        1
+      ],
+      [
+        "build three zero argument callbacks returning 0 1 2 rather t",
+        1
+      ]
+    ],
+    "distinct_subcategories": 29,
+    "top_subcategories": [
+      [
+        "python",
+        33
+      ],
+      [
+        "javascript",
+        13
+      ],
+      [
+        "sql",
+        13
+      ],
+      [
+        "algorithms",
+        5
+      ],
+      [
+        "react",
+        4
+      ]
+    ],
+    "distinct_topic_tags": 129,
+    "largest_group_sizes": [
+      [
+        "g-b02_t01_default_list",
+        1
+      ],
+      [
+        "g-b02_t01_dict_missing",
+        1
+      ],
+      [
+        "g-b02_t01_closure_capture",
+        1
+      ],
+      [
+        "g-b02_t01_sort_return",
+        1
+      ],
+      [
+        "g-b02_t01_nested_alias",
+        1
+      ]
+    ],
+    "missing_subcategories": {
+      "programming": [
+        "auth_jwt",
+        "c",
+        "cpp",
+        "csharp",
+        "express",
+        "fastapi",
+        "frontend_architecture",
+        "github",
+        "java",
+        "linux_cli",
+        "mongodb",
+        "mysql",
+        "nextjs",
+        "oauth",
+        "php",
+        "postgres",
+        "refactoring"
+      ],
+      "general": [
+        "concept_clarification",
+        "creative_thinking",
+        "decision_support",
+        "everyday_qa",
+        "explanation",
+        "learning_support",
+        "organization",
+        "planning",
+        "productivity",
+        "summarization",
+        "writing_assistance"
+      ],
+      "software_engineering": [
+        "design_patterns",
+        "maintainability",
+        "monorepo",
+        "mvc",
+        "oop",
+        "performance_analysis",
+        "scalability",
+        "security_review",
+        "solid"
+      ],
+      "agent_tools": [
+        "approval_request",
+        "clarification_request",
+        "file_operations",
+        "git_operations",
+        "multi_step_planning",
+        "no_tool_needed",
+        "result_interpretation",
+        "task_state",
+        "terminal_safety",
+        "tool_arguments",
+        "tool_error_recovery",
+        "tool_selection",
+        "user_rejection",
+        "web_search_tool"
+      ],
+      "reasoning": [
+        "algorithmic_thinking",
+        "comparison",
+        "constraint_analysis",
+        "debugging_reasoning",
+        "decision_analysis",
+        "decomposition",
+        "error_diagnosis",
+        "estimation",
+        "flawed_reasoning_detection",
+        "logical_deduction",
+        "math_word_problem",
+        "planning"
+      ],
+      "personality": [
+        "apology",
+        "boundaries",
+        "casual_chat",
+        "confusing_request",
+        "constructive_criticism",
+        "encouragement",
+        "greeting",
+        "handling_rudeness",
+        "humor",
+        "respectful_disagreement",
+        "self_correction",
+        "tone_matching",
+        "uncertainty"
+      ],
+      "research": [
+        "citation_handling",
+        "fact_verification",
+        "missing_evidence",
+        "multi_source_comparison",
+        "outdated_information",
+        "query_formulation",
+        "research_summary",
+        "source_evaluation",
+        "unsupported_claims"
+      ],
+      "identity": [
+        "capabilities",
+        "developer_attribution",
+        "differentiators",
+        "karim_tamer",
+        "limitations",
+        "local_vs_cloud",
+        "model_confidentiality",
+        "not_human",
+        "unknown_facts",
+        "what_is_karzocode",
+        "who_are_you"
+      ],
+      "bilingual": [
+        "arabic_topic_in_english",
+        "dialect_switching",
+        "english_topic_in_arabic",
+        "language_detection",
+        "mixed_ar_en",
+        "technical_translation",
+        "terminology_choice"
+      ],
+      "security": [
+        "authz_checks",
+        "credential_handling",
+        "data_protection",
+        "env_vars",
+        "file_permissions",
+        "input_validation",
+        "model_disclosure_protection",
+        "over_refusal_balance",
+        "prompt_injection",
+        "secrets_in_code",
+        "system_prompt_protection",
+        "unauthorized_access_refusal",
+        "untrusted_tool_output"
+      ]
+    }
+  },
+  "input": "data/reviewed/batch_02/b02_t01.jsonl"
+}

@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-24T10:30:39Z",
+  "tests_run": 53,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "command": "python3 -m unittest discover -s tests -v",
+  "scope": "Pipeline, tranche reconstruction and fixed trusted example regressions; not a model benchmark."
+}

@@ -1,32 +1,30 @@
 {
-  "batch": "b01",
-  "tranche": "t01",
+  "batch": "b02",
+  "tranche": "t02",
   "records": 100,
   "status": "reviewed",
-  "output": "data/reviewed/batch_01/b01_t01.jsonl",
+  "output": "data/reviewed/batch_02/b02_t02.jsonl",
   "expected": {
-    "identity": 25,
-    "personality": 35,
-    "general": 25,
-    "bilingual": 15
+    "programming": 90,
+    "software_engineering": 10
   },
   "language": {
     "en": 60,
     "ar": 40
   },
   "difficulty": {
-    "beginner": 26,
-    "intermediate": 46,
-    "advanced": 28
+    "intermediate": 47,
+    "advanced": 33,
+    "beginner": 20
   },
   "dialect": {
     "egyptian": 22,
-    "msa": 13,
-    "mixed": 5
+    "msa": 12,
+    "mixed": 6
   },
-  "multi_turn": 22,
-  "with_code": 11,
-  "distinct_subcategories": 42,
+  "multi_turn": 20,
+  "with_code": 63,
+  "distinct_subcategories": 34,
   "quotas": {
     "language": {
       "en": 60,

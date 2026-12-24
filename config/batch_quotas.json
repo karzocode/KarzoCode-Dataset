@@ -24,7 +24,18 @@
       "tranche_prefix": "t01",
       "reviewed_by_human_required": true,
       "authored_tranches": [
-        "t01"
+        "t01",
+        "t02",
+        "t03"
+      ]
+    },
+    "b02": {
+      "tranche_size": 100,
+      "tranche_prefix": "t01",
+      "reviewed_by_human_required": true,
+      "authored_tranches": [
+        "t01",
+        "t02"
       ]
     }
   }

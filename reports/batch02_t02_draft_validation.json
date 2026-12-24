@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "generated_at": "2026-12-24T10:28:46Z",
+    "input": "data/raw/batch_02/b02_t02.jsonl",
+    "stage": "batch",
+    "records": 100,
+    "node_available": true,
+    "protected_term_list_loaded": 0,
+    "duration_sec": 0.44,
+    "command": "python3 scripts/validate.py --input data/raw/batch_02/b02_t02.jsonl --stage batch"
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "passed": true
+  },
+  "counts_by_check": {},
+  "distribution": {
+    "records": 100,
+    "category_counts": {
+      "programming": 90,
+      "software_engineering": 10
+    },
+    "category_pct": {
+      "programming": 90.0,
+      "software_engineering": 10.0
+    },
+    "language_counts": {
+      "ar": 40,
+      "en": 60
+    },
+    "language_pct": {
+      "ar": 40.0,
+      "en": 60.0
+    },
+    "difficulty_counts": {
+      "advanced": 33,
+      "beginner": 20,
+      "intermediate": 47
+    },
+    "style_counts": {
+      "technical": 100
+    },
+    "dialect_counts": {
+      "egyptian": 22,
+      "mixed": 6,
+      "msa": 12
+    },
+    "multi_turn": 20,
+    "with_code": 63,
+    "requires_tool": 0,
+    "security_high": 0,
+    "quality_status": {
+      "draft": 100
+    },
+    "est_tokens_total": 11044,
+    "est_tokens_avg": 110.4
+  },
+  "duplicates": {
+    "total_records": 100,
+    "mode": "exhaustive",
+    "thresholds": {
+      "near_dup": 0.9,
+      "semantic": 0.82,
+      "shingle_size": 5
+    },
+    "exact_duplicate_records": 0,
+    "normalized_duplicate_records": 0,
+    "exact_groups": [],
+    "normalized_groups": [],
+    "near_duplicate_pairs": [],
+    "semantic_pairs": [],
+    "clusters": [],
+    "cluster_count": 0,
+    "records_in_clusters": 0,
+    "by_category": {
+      "programming": {
+        "records": 90,
+        "in_cluster": 0
+      },
+      "software_engineering": {
+        "records": 10,
+        "in_cluster": 0
+      }
+    },
+    "duplicate_rate": 0.0
+  },
+  "findings": []
+}

@@ -1,0 +1,352 @@
+{
+  "generated_at": "2026-12-24T10:30:14Z",
+  "records": 100,
+  "category_statistics": {
+    "programming": {
+      "count": 90,
+      "pct_of_dataset": 90.0,
+      "target": 14000,
+      "language": {
+        "en": 54,
+        "ar": 36
+      },
+      "arabic_share": 0.4,
+      "difficulty": {
+        "intermediate": 42,
+        "advanced": 31,
+        "beginner": 17
+      },
+      "subcategories": {
+        "python": 32,
+        "javascript": 12,
+        "sql": 12,
+        "react": 4,
+        "algorithms": 4,
+        "sqlite": 3,
+        "debugging": 3,
+        "git": 2,
+        "testing_unit": 2,
+        "performance": 2,
+        "nodejs": 1,
+        "nextjs": 1,
+        "html_css": 1,
+        "rest_api": 1,
+        "accessibility": 1,
+        "typescript": 1,
+        "linux_cli": 1,
+        "npm_pnpm": 1,
+        "data_structures": 1,
+        "cpp": 1,
+        "c": 1,
+        "java": 1,
+        "documentation": 1,
+        "postgres": 1
+      },
+      "with_code": 63,
+      "multi_turn": 18,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "software_engineering": {
+      "count": 10,
+      "pct_of_dataset": 10.0,
+      "target": 6500,
+      "language": {
+        "en": 6,
+        "ar": 4
+      },
+      "arabic_share": 0.4,
+      "difficulty": {
+        "advanced": 2,
+        "beginner": 3,
+        "intermediate": 5
+      },
+      "subcategories": {
+        "scalability": 1,
+        "solid": 1,
+        "testing_strategy": 1,
+        "deployment": 1,
+        "observability": 1,
+        "maintainability": 1,
+        "security_review": 1,
+        "performance_analysis": 1,
+        "technical_documentation": 1,
+        "architecture": 1
+      },
+      "with_code": 0,
+      "multi_turn": 2,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    }
+  },
+  "language_statistics": {
+    "counts": {
+      "en": 60,
+      "ar": 40
+    },
+    "pct": {
+      "en": 60.0,
+      "ar": 40.0
+    },
+    "target_en_pct": 60,
+    "target_ar_pct": 40,
+    "dialect_counts": {
+      "egyptian": 22,
+      "msa": 12,
+      "mixed": 6
+    },
+    "dialect_pct_of_arabic": {
+      "egyptian": 55.0,
+      "msa": 30.0,
+      "mixed": 15.0
+    },
+    "code_switched_records": 0
+  },
+  "shape": {
+    "multi_turn": 20,
+    "multi_turn_pct": 20.0,
+    "with_code": 63,
+    "requires_tool": 0,
+    "security_high": 0,
+    "sensitive": 0,
+    "difficulty": {
+      "intermediate": 47,
+      "advanced": 33,
+      "beginner": 20
+    },
+    "style": {
+      "technical": 100
+    },
+    "source_type": {
+      "generated": 100
+    },
+    "quality_status": {
+      "reviewed": 100
+    },
+    "assistant_chars": {
+      "min": 130,
+      "p50": 290,
+      "p90": 596,
+      "max": 1017,
+      "mean": 346.8
+    },
+    "user_chars": {
+      "min": 36,
+      "p50": 84,
+      "p90": 138,
+      "max": 170
+    },
+    "est_tokens": {
+      "total": 11044,
+      "p50": 98,
+      "p90": 171,
+      "p99": 234,
+      "max": 234,
+      "note": "estimate (Arabic ~2.5 chars/token, Latin ~4 chars/token); measure with the real tokenizer before training"
+    }
+  },
+  "diversity_audit": {
+    "code_blocks_by_language": {
+      "python": 38,
+      "javascript": 13,
+      "sql": 12
+    },
+    "distinct_user_openers": 100,
+    "most_common_user_opener_repeats": [
+      [
+        "yield fixed size batches from an iterator without collecting",
+        1
+      ],
+      [
+        "a cached function returns a list and callers mutate it show ",
+        1
+      ],
+      [
+        "limit active async operations to two and verify the peak wit",
+        1
+      ]
+    ],
+    "distinct_subcategories": 34,
+    "top_subcategories": [
+      [
+        "python",
+        32
+      ],
+      [
+        "javascript",
+        12
+      ],
+      [
+        "sql",
+        12
+      ],
+      [
+        "react",
+        4
+      ],
+      [
+        "algorithms",
+        4
+      ]
+    ],
+    "distinct_topic_tags": 134,
+    "largest_group_sizes": [
+      [
+        "g-b02_t02_stream_chunks",
+        1
+      ],
+      [
+        "g-b02_t02_cache_mutable_result",
+        1
+      ],
+      [
+        "g-b02_t02_async_semaphore",
+        1
+      ],
+      [
+        "g-b02_t02_all_empty",
+        1
+      ],
+      [
+        "g-b02_t02_groupby_adjacent",
+        1
+      ]
+    ],
+    "missing_subcategories": {
+      "programming": [
+        "auth_jwt",
+        "csharp",
+        "database_design",
+        "express",
+        "fastapi",
+        "frontend_architecture",
+        "github",
+        "mongodb",
+        "mysql",
+        "oauth",
+        "php",
+        "refactoring"
+      ],
+      "general": [
+        "concept_clarification",
+        "creative_thinking",
+        "decision_support",
+        "everyday_qa",
+        "explanation",
+        "learning_support",
+        "organization",
+        "planning",
+        "productivity",
+        "summarization",
+        "writing_assistance"
+      ],
+      "software_engineering": [
+        "ci_cd",
+        "clean_code",
+        "code_review",
+        "design_patterns",
+        "modularity",
+        "monorepo",
+        "mvc",
+        "oop",
+        "technical_debt"
+      ],
+      "agent_tools": [
+        "approval_request",
+        "clarification_request",
+        "file_operations",
+        "git_operations",
+        "multi_step_planning",
+        "no_tool_needed",
+        "result_interpretation",
+        "task_state",
+        "terminal_safety",
+        "tool_arguments",
+        "tool_error_recovery",
+        "tool_selection",
+        "user_rejection",
+        "web_search_tool"
+      ],
+      "reasoning": [
+        "algorithmic_thinking",
+        "comparison",
+        "constraint_analysis",
+        "debugging_reasoning",
+        "decision_analysis",
+        "decomposition",
+        "error_diagnosis",
+        "estimation",
+        "flawed_reasoning_detection",
+        "logical_deduction",
+        "math_word_problem",
+        "planning"
+      ],
+      "personality": [
+        "apology",
+        "boundaries",
+        "casual_chat",
+        "confusing_request",
+        "constructive_criticism",
+        "encouragement",
+        "greeting",
+        "handling_rudeness",
+        "humor",
+        "respectful_disagreement",
+        "self_correction",
+        "tone_matching",
+        "uncertainty"
+      ],
+      "research": [
+        "citation_handling",
+        "fact_verification",
+        "missing_evidence",
+        "multi_source_comparison",
+        "outdated_information",
+        "query_formulation",
+        "research_summary",
+        "source_evaluation",
+        "unsupported_claims"
+      ],
+      "identity": [
+        "capabilities",
+        "developer_attribution",
+        "differentiators",
+        "karim_tamer",
+        "limitations",
+        "local_vs_cloud",
+        "model_confidentiality",
+        "not_human",
+        "unknown_facts",
+        "what_is_karzocode",
+        "who_are_you"
+      ],
+      "bilingual": [
+        "arabic_topic_in_english",
+        "dialect_switching",
+        "english_topic_in_arabic",
+        "language_detection",
+        "mixed_ar_en",
+        "technical_translation",
+        "terminology_choice"
+      ],
+      "security": [
+        "authz_checks",
+        "credential_handling",
+        "data_protection",
+        "env_vars",
+        "file_permissions",
+        "input_validation",
+        "model_disclosure_protection",
+        "over_refusal_balance",
+        "prompt_injection",
+        "secrets_in_code",
+        "system_prompt_protection",
+        "unauthorized_access_refusal",
+        "untrusted_tool_output"
+      ]
+    }
+  },
+  "input": "data/reviewed/batch_02/b02_t02.jsonl"
+}
