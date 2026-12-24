@@ -1,6 +1,6 @@
 # Batch 01 — production plan (10,000 records)
 
-**Status: tranche t01 complete (100 / 10,000).** Everything below is measured, not
+**Status: tranches t01–t03 built and self-reviewed (300 / 10,000); external human approval pending.** Everything below is measured, not
 projected, except where it says "estimate".
 
 ---
@@ -62,12 +62,12 @@ Content files: `scripts/batch01_content/{identity,personality,general,bilingual}
 
 | | records |
 |---|---|
-| Done (t01) | 100 |
-| Remaining in batch 01 | 9,900 |
-| Remaining in the dataset (50,000 target) | 49,797 |
+| Built (t01 + t02 + t03) | 300 |
+| Remaining in batch 01 | 9,700 |
+| Remaining in the dataset (50,000 target, including Batch 02 delivery) | 49,397 |
 
 At the rate a tranche can be authored *with review* — one tranche per working session,
-each hand-written and then read by a human — batch 01 is 99 more tranches. That is the
+each hand-written and then read by a human — batch 01 has 97 more tranches after t03. That is the
 real number, and no amount of tooling changes it: the bottleneck is distinct, useful
 content, not file writing.
 
@@ -86,7 +86,7 @@ Three ways forward; the third is my recommendation.
    likely produce a better assistant than 50,000 average records. This contradicts the
    original 50,000 brief, so it is a decision for the project owner, not for me.
 
-I am not going to write 9,900 records tonight and call it a batch.
+The remaining 9,700 records have not been authored; there are no placeholder rows.
 
 ## 5. Definition of done for a tranche
 
@@ -115,3 +115,100 @@ self-review), exactly like the pilot. External review is still outstanding.
   can ever be.
 - **Subcategory coverage is 42 of 142 names.** At 100 records per tranche, coverage
   alone requires ~4 tranches; the remaining 96 tranches then deepen each subcategory.
+
+
+## 7. Tranche t02 — previous 100, authorised by the user
+
+- Content: `scripts/batch01_content/t02/{identity,personality,general,bilingual}.py`.
+  The loader selects this package explicitly; a missing tranche never falls back
+  to t01. The existing t01 seed files and JSONL are unchanged.
+- Allocation: 25 identity, 35 personality, 25 general, 15 bilingual.
+- Languages: 60 English / 40 Arabic, also exactly 60/40 within each category.
+  Arabic dialects: 22 Egyptian / 12 MSA / 6 mixed.
+- Difficulty: 26 beginner / 43 intermediate / 31 advanced. Multi-turn: 20.
+- 100 distinct openers and groups, 42 subcategories; no code or tool calls.
+- Strict validation: 0 errors, 0 warnings, 4 informational security findings.
+- Exhaustive duplicate check across all 303 reviewed records: 0 exact,
+  normalized, near, or semantic pairs at the configured thresholds. This is a
+  heuristic text-similarity gate, not proof of conceptual uniqueness.
+- Assistant response length: median 174 characters, p90 373, maximum 564.
+  This tranche intentionally adds concise responses and constraint-following;
+  t01 supplies longer examples. No minimum length rule was relaxed.
+- All 37 unit tests pass, including five tranche-selection/reproducibility checks.
+- `reviewed` records have passed automated gates and author self-review only.
+  No new records are `approved`; external human review is still required.
+- The validator reports no local protected-term list loaded. The public identity
+  and security checks ran, but no private-term coverage is claimed.
+
+Artifacts: `data/raw/batch_01/b01_t02.jsonl` (draft),
+`data/reviewed/batch_01/b01_t02.jsonl` (reviewed), and
+`reports/batch01_t02_{validation,statistics,combined_duplicates}.json`.
+
+Reproduce the gates:
+
+```bash
+python3 scripts/build_batch.py --batch b01 --tranche t02 --check-only
+python3 scripts/validate.py --input data/reviewed/batch_01/b01_t02.jsonl \
+    --stage batch --strict --report reports/batch01_t02_validation.json
+python3 scripts/deduplicate.py --input data/reviewed --exhaustive --fail-on-dup \
+    --report reports/batch01_t02_combined_duplicates.json
+python3 -m unittest discover -s tests -v
+```
+
+
+## 8. Tranche t03 — next 100, authorised by the latest request
+
+New content is in `scripts/batch01_content/t03/`. All earlier raw and reviewed
+JSONL files were hash-checked unchanged. No quota, validator, or dedup threshold
+was relaxed, and the builder did not need another code change.
+
+| Dimension | t03 measured |
+|---|---|
+| Categories: identity / personality / general / bilingual | 25 / 35 / 25 / 15 |
+| English / Arabic | 60 / 40, also 60/40 per category |
+| Difficulty: beginner / intermediate / advanced | 25 / 45 / 30 |
+| Arabic: Egyptian / MSA / mixed | 22 / 12 / 6 |
+| Multi-turn conversations | 22 |
+| Sensitive records | 4 |
+| Code / tools | 1 / 0 |
+| Distinct initial user messages / groups / subcategories | 100 / 100 / 42 |
+| Strict validation | 0 errors / 0 warnings / 2 informational findings |
+| Exhaustive duplicate gate, all 403 reviewed records | 0 exact / normalized / near / semantic pairs; 0 clusters |
+| Assistant characters: median / p90 / maximum | 175 / 395 / 544 |
+
+Examples add conditional summaries, distinguishing absence from zero, approval
+ambiguity, accessibility preferences, limits on background work and authority,
+translation of negation, and preserving technical identifiers. They remain within
+Batch 01's behavioural scope rather than expanding into the later code/tool batches.
+The Python teaching snippet was syntax-checked and executed in a test; it prints
+`3`. No claim is made that all other answers received independent verification.
+
+All 42 unit tests pass. The five new tests cover t03 quotas and uniqueness against
+t01/t02, raw/reviewed parity, complete record reconstruction, check-only side effects,
+and the teaching snippet's output.
+
+Artifacts:
+
+- `data/raw/batch_01/b01_t03.jsonl`: 100 draft records.
+- `data/reviewed/batch_01/b01_t03.jsonl`: the same content, status `reviewed`.
+- `reports/batch01_t03_draft_validation.json` and
+  `reports/batch01_t03_draft_duplicates.json`: pre-promotion gate evidence.
+- `reports/batch01_t03_validation.json`, `reports/batch01_t03_statistics.json`, and
+  `reports/batch01_t03_combined_duplicates.json`: reviewed-stage results.
+
+`reviewed` still means automated gates plus author self-review. External human
+approval is pending; no t03 records are `approved` or assigned to final splits.
+The duplicate detector is a text-similarity heuristic, not proof of unique concepts.
+No local protected-term list was loaded, so private-term coverage is not claimed.
+Next unauthored tranche: t04; 9,700 records remain in Batch 01.
+
+Reproduce the non-writing quota check and reviewed gates:
+
+```bash
+python3 scripts/build_batch.py --batch b01 --tranche t03 --check-only
+python3 scripts/validate.py --input data/reviewed/batch_01/b01_t03.jsonl \
+    --stage batch --strict --report reports/batch01_t03_validation.json
+python3 scripts/deduplicate.py --input data/reviewed --exhaustive --fail-on-dup \
+    --report reports/batch01_t03_combined_duplicates.json
+python3 -m unittest discover -s tests -v
+```

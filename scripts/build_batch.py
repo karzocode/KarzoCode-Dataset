@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import importlib
+import importlib.util
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -39,18 +40,22 @@ CATEGORY_MODULE = {
 
 
 def load_content(batch: str, tranche: str) -> dict[str, list[dict]]:
-    """Import scripts/<batch>_content/<category>.py for every category in the batch."""
+    """Load a tranche package; legacy category modules belong to t01 only."""
     pkg_name = f"batch{batch[1:]}_content"
     pkg_dir = Path(__file__).resolve().parent / pkg_name
     if not pkg_dir.is_dir():
         raise SystemExit(f"no content package {pkg_dir.relative_to(REPO_ROOT)} — author it before building")
     sys.path.insert(0, str(pkg_dir.parent))
+    if (pkg_dir / tranche / "__init__.py").is_file():
+        pkg_name = f"{pkg_name}.{tranche}"
+    elif tranche != "t01":
+        raise SystemExit(f"no content package for {batch}/{tranche}")
     out: dict[str, list[dict]] = {}
     for cat in CATEGORY_MODULE:
-        try:
-            mod = importlib.import_module(f"{pkg_name}.{CATEGORY_MODULE[cat]}")
-        except ModuleNotFoundError:
+        module_name = f"{pkg_name}.{CATEGORY_MODULE[cat]}"
+        if importlib.util.find_spec(module_name) is None:
             continue
+        mod = importlib.import_module(module_name)
         examples = getattr(mod, "EXAMPLES", None)
         if examples:
             out[cat] = examples
@@ -117,7 +122,11 @@ def main(argv: list[str] | None = None) -> int:
                 raise SystemExit(f"{cat}/{item['sub']}: promoting requires a review note")
             records.append(build_record(
                 cat, abbr, seq, item, batch=args.batch,
-                source="hand_authored", generator=f"scripts/{args.batch}_content",
+                source="hand_authored",
+                generator=(f"scripts/batch{args.batch[1:]}_content/{args.tranche}"
+                           if (REPO_ROOT / "scripts" / f"batch{args.batch[1:]}_content"
+                               / args.tranche / "__init__.py").is_file()
+                           else f"scripts/{args.batch}_content"),
             ))
             per_cat[cat] += 1
             per_lang[cat][item["lang"]] += 1
