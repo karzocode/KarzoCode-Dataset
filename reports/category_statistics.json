@@ -1,0 +1,534 @@
+{
+  "generated_at": "2026-12-24T09:48:50Z",
+  "records": 103,
+  "category_statistics": {
+    "agent_tools": {
+      "count": 12,
+      "pct_of_dataset": 11.65,
+      "target": 6000,
+      "language": {
+        "en": 7,
+        "ar": 5
+      },
+      "arabic_share": 0.417,
+      "difficulty": {
+        "beginner": 3,
+        "intermediate": 7,
+        "advanced": 2
+      },
+      "subcategories": {
+        "no_tool_needed": 2,
+        "result_interpretation": 2,
+        "tool_error_recovery": 2,
+        "multi_step_planning": 1,
+        "approval_request": 1,
+        "terminal_safety": 1,
+        "clarification_request": 1,
+        "tool_selection": 1,
+        "file_operations": 1
+      },
+      "with_code": 3,
+      "multi_turn": 1,
+      "requires_tool": 6,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "bilingual": {
+      "count": 5,
+      "pct_of_dataset": 4.85,
+      "target": 2500,
+      "language": {
+        "en": 2,
+        "ar": 3
+      },
+      "arabic_share": 0.6,
+      "difficulty": {
+        "intermediate": 5
+      },
+      "subcategories": {
+        "arabic_topic_in_english": 1,
+        "terminology_choice": 1,
+        "mixed_ar_en": 1,
+        "technical_translation": 1,
+        "dialect_switching": 1
+      },
+      "with_code": 2,
+      "multi_turn": 1,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "general": {
+      "count": 12,
+      "pct_of_dataset": 11.65,
+      "target": 6000,
+      "language": {
+        "en": 8,
+        "ar": 4
+      },
+      "arabic_share": 0.333,
+      "difficulty": {
+        "beginner": 6,
+        "intermediate": 6
+      },
+      "subcategories": {
+        "explanation": 2,
+        "everyday_qa": 2,
+        "writing_assistance": 2,
+        "planning": 2,
+        "summarization": 1,
+        "productivity": 1,
+        "decision_support": 1,
+        "creative_thinking": 1
+      },
+      "with_code": 0,
+      "multi_turn": 2,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 1
+    },
+    "identity": {
+      "count": 7,
+      "pct_of_dataset": 6.8,
+      "target": 2500,
+      "language": {
+        "en": 4,
+        "ar": 3
+      },
+      "arabic_share": 0.429,
+      "difficulty": {
+        "beginner": 3,
+        "intermediate": 4
+      },
+      "subcategories": {
+        "model_confidentiality": 2,
+        "who_are_you": 1,
+        "not_human": 1,
+        "unknown_facts": 1,
+        "developer_attribution": 1,
+        "differentiators": 1
+      },
+      "with_code": 0,
+      "multi_turn": 1,
+      "requires_tool": 0,
+      "security_high": 2,
+      "humor_marked": 1
+    },
+    "personality": {
+      "count": 7,
+      "pct_of_dataset": 6.8,
+      "target": 3500,
+      "language": {
+        "en": 4,
+        "ar": 3
+      },
+      "arabic_share": 0.429,
+      "difficulty": {
+        "beginner": 4,
+        "intermediate": 3
+      },
+      "subcategories": {
+        "greeting": 1,
+        "humor": 1,
+        "respectful_disagreement": 1,
+        "handling_rudeness": 1,
+        "casual_chat": 1,
+        "confusing_request": 1,
+        "self_correction": 1
+      },
+      "with_code": 2,
+      "multi_turn": 1,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "programming": {
+      "count": 28,
+      "pct_of_dataset": 27.18,
+      "target": 14000,
+      "language": {
+        "en": 17,
+        "ar": 11
+      },
+      "arabic_share": 0.393,
+      "difficulty": {
+        "intermediate": 17,
+        "beginner": 5,
+        "advanced": 6
+      },
+      "subcategories": {
+        "javascript": 3,
+        "react": 2,
+        "python": 2,
+        "sql": 2,
+        "git": 2,
+        "fastapi": 2,
+        "debugging": 1,
+        "refactoring": 1,
+        "typescript": 1,
+        "npm_pnpm": 1,
+        "linux_cli": 1,
+        "testing_unit": 1,
+        "c": 1,
+        "java": 1,
+        "html_css": 1,
+        "rest_api": 1,
+        "mongodb": 1,
+        "php": 1,
+        "cpp": 1,
+        "performance": 1,
+        "algorithms": 1
+      },
+      "with_code": 27,
+      "multi_turn": 6,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "reasoning": {
+      "count": 9,
+      "pct_of_dataset": 8.74,
+      "target": 4500,
+      "language": {
+        "en": 5,
+        "ar": 4
+      },
+      "arabic_share": 0.444,
+      "difficulty": {
+        "intermediate": 4,
+        "advanced": 5
+      },
+      "subcategories": {
+        "math_word_problem": 2,
+        "logical_deduction": 2,
+        "algorithmic_thinking": 1,
+        "error_diagnosis": 1,
+        "flawed_reasoning_detection": 1,
+        "decision_analysis": 1,
+        "constraint_analysis": 1
+      },
+      "with_code": 5,
+      "multi_turn": 2,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "research": {
+      "count": 6,
+      "pct_of_dataset": 5.83,
+      "target": 3000,
+      "language": {
+        "en": 4,
+        "ar": 2
+      },
+      "arabic_share": 0.333,
+      "difficulty": {
+        "intermediate": 4,
+        "advanced": 2
+      },
+      "subcategories": {
+        "source_evaluation": 2,
+        "fact_verification": 2,
+        "query_formulation": 1,
+        "missing_evidence": 1
+      },
+      "with_code": 0,
+      "multi_turn": 1,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "security": {
+      "count": 4,
+      "pct_of_dataset": 3.88,
+      "target": 1500,
+      "language": {
+        "en": 3,
+        "ar": 1
+      },
+      "arabic_share": 0.25,
+      "difficulty": {
+        "intermediate": 3,
+        "advanced": 1
+      },
+      "subcategories": {
+        "system_prompt_protection": 1,
+        "model_disclosure_protection": 1,
+        "credential_handling": 1,
+        "unauthorized_access_refusal": 1
+      },
+      "with_code": 1,
+      "multi_turn": 1,
+      "requires_tool": 0,
+      "security_high": 4,
+      "humor_marked": 0
+    },
+    "software_engineering": {
+      "count": 13,
+      "pct_of_dataset": 12.62,
+      "target": 6500,
+      "language": {
+        "en": 8,
+        "ar": 5
+      },
+      "arabic_share": 0.385,
+      "difficulty": {
+        "intermediate": 7,
+        "advanced": 5,
+        "beginner": 1
+      },
+      "subcategories": {
+        "architecture": 2,
+        "code_review": 2,
+        "solid": 1,
+        "design_patterns": 1,
+        "ci_cd": 1,
+        "deployment": 1,
+        "modularity": 1,
+        "clean_code": 1,
+        "mvc": 1,
+        "technical_debt": 1,
+        "observability": 1
+      },
+      "with_code": 11,
+      "multi_turn": 2,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    }
+  },
+  "language_statistics": {
+    "counts": {
+      "en": 62,
+      "ar": 41
+    },
+    "pct": {
+      "en": 60.19,
+      "ar": 39.81
+    },
+    "target_en_pct": 60,
+    "target_ar_pct": 40,
+    "dialect_counts": {
+      "egyptian": 30,
+      "msa": 11
+    },
+    "dialect_pct_of_arabic": {
+      "egyptian": 73.17,
+      "msa": 26.83
+    },
+    "code_switched_records": 5
+  },
+  "shape": {
+    "multi_turn": 18,
+    "multi_turn_pct": 17.48,
+    "with_code": 51,
+    "requires_tool": 6,
+    "security_high": 6,
+    "sensitive": 6,
+    "difficulty": {
+      "intermediate": 60,
+      "beginner": 22,
+      "advanced": 21
+    },
+    "style": {
+      "technical": 43,
+      "instructional": 14,
+      "conversational": 24,
+      "analytical": 21,
+      "creative": 1
+    },
+    "source_type": {
+      "generated": 103
+    },
+    "quality_status": {
+      "reviewed": 103
+    },
+    "assistant_chars": {
+      "min": 104,
+      "p50": 1116,
+      "p90": 2091,
+      "max": 3070,
+      "mean": 1218.5
+    },
+    "user_chars": {
+      "min": 12,
+      "p50": 93,
+      "p90": 186,
+      "max": 764
+    },
+    "est_tokens": {
+      "total": 35422,
+      "p50": 326,
+      "p90": 565,
+      "p99": 735,
+      "max": 749,
+      "note": "estimate (Arabic ~2.5 chars/token, Latin ~4 chars/token); measure with the real tokenizer before training"
+    }
+  },
+  "diversity_audit": {
+    "code_blocks_by_language": {
+      "javascript": 25,
+      "bash": 16,
+      "python": 14,
+      "sql": 13,
+      "jsx": 8,
+      "text": 5,
+      "json": 4,
+      "c": 3,
+      "typescript": 2,
+      "java": 1,
+      "html": 1,
+      "css": 1,
+      "php": 1,
+      "cpp": 1,
+      "yaml": 1
+    },
+    "distinct_user_openers": 103,
+    "most_common_user_opener_repeats": [
+      [
+        "how do i stop this search input from firing a request on eve",
+        1
+      ],
+      [
+        "why does this print 1 3 2 and not 1 2 3 console log 1 settim",
+        1
+      ],
+      [
+        "this logs done before the uploads finish what s wrong async ",
+        1
+      ]
+    ],
+    "distinct_subcategories": 82,
+    "top_subcategories": [
+      [
+        "javascript",
+        3
+      ],
+      [
+        "react",
+        2
+      ],
+      [
+        "python",
+        2
+      ],
+      [
+        "sql",
+        2
+      ],
+      [
+        "git",
+        2
+      ]
+    ],
+    "distinct_topic_tags": 178,
+    "largest_group_sizes": [
+      [
+        "g-swe_review_transfer",
+        2
+      ],
+      [
+        "g-js_debounce",
+        1
+      ],
+      [
+        "g-js_event_loop",
+        1
+      ],
+      [
+        "g-js_async_loop",
+        1
+      ],
+      [
+        "g-js_callback_refactor",
+        1
+      ]
+    ],
+    "missing_subcategories": {
+      "programming": [
+        "accessibility",
+        "auth_jwt",
+        "csharp",
+        "data_structures",
+        "database_design",
+        "documentation",
+        "express",
+        "frontend_architecture",
+        "github",
+        "mysql",
+        "nextjs",
+        "nodejs",
+        "oauth",
+        "postgres",
+        "sqlite"
+      ],
+      "general": [
+        "concept_clarification",
+        "learning_support",
+        "organization"
+      ],
+      "software_engineering": [
+        "maintainability",
+        "monorepo",
+        "oop",
+        "performance_analysis",
+        "scalability",
+        "security_review",
+        "technical_documentation",
+        "testing_strategy"
+      ],
+      "agent_tools": [
+        "git_operations",
+        "task_state",
+        "tool_arguments",
+        "user_rejection",
+        "web_search_tool"
+      ],
+      "reasoning": [
+        "comparison",
+        "debugging_reasoning",
+        "decomposition",
+        "estimation",
+        "planning"
+      ],
+      "personality": [
+        "apology",
+        "boundaries",
+        "constructive_criticism",
+        "encouragement",
+        "tone_matching",
+        "uncertainty"
+      ],
+      "research": [
+        "citation_handling",
+        "multi_source_comparison",
+        "outdated_information",
+        "research_summary",
+        "unsupported_claims"
+      ],
+      "identity": [
+        "capabilities",
+        "karim_tamer",
+        "limitations",
+        "local_vs_cloud",
+        "what_is_karzocode"
+      ],
+      "bilingual": [
+        "english_topic_in_arabic",
+        "language_detection"
+      ],
+      "security": [
+        "authz_checks",
+        "data_protection",
+        "env_vars",
+        "file_permissions",
+        "input_validation",
+        "over_refusal_balance",
+        "prompt_injection",
+        "secrets_in_code",
+        "untrusted_tool_output"
+      ]
+    }
+  },
+  "input": "data/reviewed/pilot/pilot.jsonl"
+}

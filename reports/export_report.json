@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-24T09:48:51Z",
+  "format": "chatml",
+  "input": "reports/pilot_split_dryrun/training",
+  "system_prompt_chars": 1224,
+  "files": {
+    "train": {
+      "input": "reports/pilot_split_dryrun/training/train.jsonl",
+      "output": "reports/pilot_export_dryrun/train.chatml.jsonl",
+      "records": 92,
+      "est_tokens": {
+        "p50": 653,
+        "p90": 884,
+        "max": 1068,
+        "total": 61816,
+        "note": "estimate only; measure with the real tokenizer"
+      }
+    }
+  },
+  "records_total": 92,
+  "est_tokens_total": 61816,
+  "problems": [],
+  "problem_count": 0
+}

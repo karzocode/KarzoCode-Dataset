@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-24T09:48:51Z",
+  "input": "data/reviewed/pilot",
+  "seed": 20260101,
+  "ratios": {
+    "train": 0.9,
+    "validation": 0.05,
+    "test": 0.05
+  },
+  "records": 103,
+  "groups": 102,
+  "unapproved_allowed": true,
+  "splits": {
+    "train": {
+      "path": "reports/pilot_split_dryrun/training/train.jsonl",
+      "records": 92,
+      "groups": 92,
+      "sha256": "86e82e8cdf260a9e74071e62406becb15113fa4912c18e8fb1f3f5f602086bac",
+      "categories": {
+        "agent_tools": 10,
+        "bilingual": 5,
+        "general": 10,
+        "identity": 7,
+        "personality": 7,
+        "programming": 24,
+        "reasoning": 9,
+        "research": 6,
+        "security": 4,
+        "software_engineering": 10
+      },
+      "language": {
+        "ar": 39,
+        "en": 53
+      }
+    },
+    "validation": {
+      "path": "reports/pilot_split_dryrun/validation/validation.jsonl",
+      "records": 5,
+      "groups": 5,
+      "sha256": "3477c0c925c095d2b0ea17789c4bc886595b37baeb9d6487a71ef22ce17f2397",
+      "categories": {
+        "agent_tools": 1,
+        "general": 1,
+        "programming": 2,
+        "software_engineering": 1
+      },
+      "language": {
+        "ar": 1,
+        "en": 4
+      }
+    },
+    "test": {
+      "path": "reports/pilot_split_dryrun/testing/test.jsonl",
+      "records": 6,
+      "groups": 5,
+      "sha256": "b6cfb734f527bd1dbc25048beaec64819eaf067bcf993e41f3a9426e8302603a",
+      "categories": {
+        "agent_tools": 1,
+        "general": 1,
+        "programming": 2,
+        "software_engineering": 2
+      },
+      "language": {
+        "ar": 1,
+        "en": 5
+      },
+      "ids": [
+        "kc-pilot-gen-0007",
+        "kc-pilot-prog-0011",
+        "kc-pilot-prog-0027",
+        "kc-pilot-swe-0004",
+        "kc-pilot-swe-0005",
+        "kc-pilot-tool-0002"
+      ]
+    }
+  },
+  "leakage_check": {
+    "group_overlap": {
+      "train_test": 0,
+      "train_validation": 0,
+      "validation_test": 0
+    },
+    "id_overlap": 0
+  }
+}

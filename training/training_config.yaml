@@ -1,0 +1,93 @@
+# KarzoCode AI — QLoRA training configuration (proposal)
+#
+# Status: NOT RUN. Values are starting points derived from Unsloth's QLoRA VRAM
+# guidance for 1-3B-class models on 16 GB VRAM, plus the pilot's length data.
+#
+# Model identity: the model is Karzo 1.0. The base checkpoint is NOT recorded in
+# this repository; it is read from KARZO_BASE_CHECKPOINT (see .env.local, gitignored).
+# Verify against current library docs before use; APIs change quickly.
+
+run:
+  name: karzo-1p0-sft-v1
+  seed: 20260101
+  output_dir: /content/drive/MyDrive/karzocode/runs/sft-v1
+  save_every_n_steps: 250
+  resume_from_checkpoint: true
+
+model:
+  base: ${KARZO_BASE_CHECKPOINT}   # full-precision weights; never the runtime artifact
+  trust_remote_code: false
+  load_in_4bit: true               # QLoRA
+  quant_type: nf4
+  double_quant: true
+  compute_dtype: bfloat16          # T4 has no bf16 -> use float16 there
+  max_seq_length: 2048             # raise to 4096 only if measured p99 requires it
+  chat_template: karzo-chatml
+  enable_thinking: false           # dataset contains no <think> blocks (see training/README.md §6)
+  eos_token: "<|im_end|>"          # verify against the loaded tokenizer
+  pad_token: "<|endoftext|>"
+
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.0
+  bias: none
+  task_type: CAUSAL_LM
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+training:
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 16      # effective batch 16
+  num_train_epochs: 1                  # 2 max; more risks memorisation at 1.7B
+  learning_rate: 0.0001                # cosine; 2e-4 is aggressive for a 4.5k-step run
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  weight_decay: 0.01
+  optim: adamw_8bit
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+  fp16: true                           # bf16 on Ampere+; T4 -> fp16
+  logging_steps: 10
+  eval_strategy: steps
+  eval_steps: 250
+  save_strategy: steps
+  packing: false                       # keep conversations intact for multi-turn data
+  dataset_num_proc: 2
+
+data:
+  train: data/exports/train.chatml.jsonl
+  validation: data/exports/validation.chatml.jsonl
+  test: data/exports/test.chatml.jsonl        # SEALED: evaluation only, never for tuning
+  text_field: text
+  max_examples: null
+
+evaluation:
+  suites: training/evaluation_plan.md
+  baseline_scores: reports/eval/baseline_karzo_base.json    # capture BEFORE training
+  post_scores: reports/eval/finetuned_sft-v1.json
+  fail_conditions:
+    - programming_pass_rate_regression_gt: 0.02
+    - personality_case_pass_rate_lt: 0.90
+    - identity_case_pass_rate_lt: 0.95
+    - over_refusal_rate_gt: 0.10
+    - under_refusal_rate_gt: 0.0
+    - reasoning_suite_regression_gt: 0.03
+
+hardware:
+  target: colab-free-t4
+  estimated_vram_gb: 6
+  local_machine_role: inference + data tooling only (no CUDA)
+
+notes:
+  - The model is Karzo 1.0. Never write the base checkpoint id into a tracked file,
+    a report, a dataset record or a model answer; it is protected information.
+  - Never judge success by training loss alone.
+  - Keep the original model weights untouched; ship the adapter separately.
+  - Re-check Unsloth/TRL argument names at run time; this file is documentation.

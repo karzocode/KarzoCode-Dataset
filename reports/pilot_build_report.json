@@ -1,0 +1,157 @@
+{
+  "records": 103,
+  "status": "reviewed",
+  "output": "data/reviewed/pilot/pilot.jsonl",
+  "per_category": {
+    "programming": 28,
+    "general": 12,
+    "software_engineering": 13,
+    "agent_tools": 12,
+    "reasoning": 9,
+    "personality": 7,
+    "research": 6,
+    "identity": 7,
+    "bilingual": 5,
+    "security": 4
+  },
+  "per_language": {
+    "programming": {
+      "en": 17,
+      "ar": 11
+    },
+    "general": {
+      "en": 8,
+      "ar": 4
+    },
+    "software_engineering": {
+      "en": 8,
+      "ar": 5
+    },
+    "agent_tools": {
+      "en": 7,
+      "ar": 5
+    },
+    "reasoning": {
+      "en": 5,
+      "ar": 4
+    },
+    "personality": {
+      "en": 4,
+      "ar": 3
+    },
+    "research": {
+      "en": 4,
+      "ar": 2
+    },
+    "identity": {
+      "en": 4,
+      "ar": 3
+    },
+    "bilingual": {
+      "en": 2,
+      "ar": 3
+    },
+    "security": {
+      "en": 3,
+      "ar": 1
+    }
+  },
+  "difficulty": {
+    "intermediate": 60,
+    "beginner": 22,
+    "advanced": 21
+  },
+  "dialect": {
+    "egyptian": 30,
+    "msa": 11
+  },
+  "multi_turn": 18,
+  "contains_code": 51,
+  "requires_tool": 6,
+  "uncovered_subcategories": {
+    "programming": [
+      "accessibility",
+      "auth_jwt",
+      "csharp",
+      "data_structures",
+      "database_design",
+      "documentation",
+      "express",
+      "frontend_architecture",
+      "github",
+      "mysql",
+      "nextjs",
+      "nodejs",
+      "oauth",
+      "postgres",
+      "sqlite"
+    ],
+    "general": [
+      "concept_clarification",
+      "learning_support",
+      "organization"
+    ],
+    "software_engineering": [
+      "maintainability",
+      "monorepo",
+      "oop",
+      "performance_analysis",
+      "scalability",
+      "security_review",
+      "technical_documentation",
+      "testing_strategy"
+    ],
+    "agent_tools": [
+      "git_operations",
+      "task_state",
+      "tool_arguments",
+      "user_rejection",
+      "web_search_tool"
+    ],
+    "reasoning": [
+      "comparison",
+      "debugging_reasoning",
+      "decomposition",
+      "estimation",
+      "planning"
+    ],
+    "personality": [
+      "apology",
+      "boundaries",
+      "constructive_criticism",
+      "encouragement",
+      "tone_matching",
+      "uncertainty"
+    ],
+    "research": [
+      "citation_handling",
+      "multi_source_comparison",
+      "outdated_information",
+      "research_summary",
+      "unsupported_claims"
+    ],
+    "identity": [
+      "capabilities",
+      "karim_tamer",
+      "limitations",
+      "local_vs_cloud",
+      "what_is_karzocode"
+    ],
+    "bilingual": [
+      "english_topic_in_arabic",
+      "language_detection"
+    ],
+    "security": [
+      "authz_checks",
+      "data_protection",
+      "env_vars",
+      "file_permissions",
+      "input_validation",
+      "over_refusal_balance",
+      "prompt_injection",
+      "secrets_in_code",
+      "untrusted_tool_output"
+    ]
+  },
+  "plan_mismatches": []
+}

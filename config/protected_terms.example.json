@@ -1,0 +1,7 @@
+{
+  "_note": "Copy to config/protected_terms.local.json (gitignored) and fill in the terms that must never appear in dataset content or assistant output: base checkpoint names, vendor names, internal file paths. scripts/validate.py reads the local file and flags any occurrence. The real list is deliberately not stored in this repository.",
+  "terms": [
+    "<base-checkpoint-or-vendor-term>",
+    "<another-term-that-must-not-leak>"
+  ]
+}

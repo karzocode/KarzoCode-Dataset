@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local tooling
+.DS_Store
+.idea/
+.vscode/
+
+# Training artifacts (large, never source-controlled)
+data/exports/
+models/
+checkpoints/
+*.gguf
+*.safetensors
+*.bin
+wandb/
+runs/
+
+# Private inputs: base checkpoint id and the protected-term list never enter git
+.env.local
+.env
+config/protected_terms.local.json
+
+# Keep reports, configs, data and seeds in git: they are the deliverable.

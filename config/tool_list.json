@@ -1,0 +1,430 @@
+{
+  "_note": "The 10-team / 60-tool list supplied by the project owner (source: an Instagram roundup, @mnabilai66). This file records only name, role and repository as given. Verified facts about each repo are fetched separately into config/tool_catalog.json; nothing here is an endorsement or a capability claim.",
+  "supplied_by": "project owner",
+  "count": 60,
+  "tools": [
+    {
+      "id": "nextlevelbuilder--ui-ux-pro-max-skill",
+      "team": "design",
+      "name": "UI UX Pro Max",
+      "role": "app designer",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "id": "leonxlnx--taste-skill",
+      "team": "design",
+      "name": "Taste",
+      "role": "art director",
+      "repo": "Leonxlnx/taste-skill"
+    },
+    {
+      "id": "pbakaus--impeccable",
+      "team": "design",
+      "name": "Impeccable",
+      "role": "design critic",
+      "repo": "pbakaus/impeccable"
+    },
+    {
+      "id": "tt-ali--archify",
+      "team": "design",
+      "name": "Archify",
+      "role": "architect",
+      "repo": "tt-a1i/archify",
+      "repo_listed": "tt-ali/archify",
+      "correction": "The supplied URL 404s: the owner is tt-a1i (digit one), not tt-ali. Corrected here after verifying the repository exists."
+    },
+    {
+      "id": "lum1104--understand-anything",
+      "team": "design",
+      "name": "Understand Anything",
+      "role": "teacher",
+      "repo": "Lum1104/Understand-Anything"
+    },
+    {
+      "id": "cathrynlavery--diagram-design",
+      "team": "design",
+      "name": "Diagram Design",
+      "role": "diagram specialist",
+      "repo": "cathrynlavery/diagram-design"
+    },
+    {
+      "id": "panniantong--agent-reach",
+      "team": "research",
+      "name": "Agent Reach",
+      "role": "scout",
+      "repo": "Panniantong/Agent-Reach"
+    },
+    {
+      "id": "mvanhorn--last30days-skill",
+      "team": "research",
+      "name": "Last 30 Days",
+      "role": "trend spotter",
+      "repo": "mvanhorn/last30days-skill"
+    },
+    {
+      "id": "safishamsi--graphify",
+      "team": "research",
+      "name": "Graphify",
+      "role": "librarian",
+      "repo": "safishamsi/graphify"
+    },
+    {
+      "id": "firecrawl--firecrawl-mcp-server",
+      "team": "research",
+      "name": "Firecrawl",
+      "role": "web scraper",
+      "repo": "firecrawl/firecrawl-mcp-server"
+    },
+    {
+      "id": "exa-labs--exa-mcp-server",
+      "team": "research",
+      "name": "Exa",
+      "role": "searcher",
+      "repo": "exa-labs/exa-mcp-server"
+    },
+    {
+      "id": "upstash--context7",
+      "team": "research",
+      "name": "Context7",
+      "role": "docs expert",
+      "repo": "upstash/context7"
+    },
+    {
+      "id": "obra--superpowers",
+      "team": "office",
+      "name": "Superpowers",
+      "role": "planner",
+      "repo": "obra/superpowers"
+    },
+    {
+      "id": "dietrichgebert--ponytail",
+      "team": "office",
+      "name": "Ponytail",
+      "role": "senior dev",
+      "repo": "DietrichGebert/ponytail"
+    },
+    {
+      "id": "anthropics--skills",
+      "team": "office",
+      "name": "Skills by Anthropic",
+      "role": "file maker",
+      "repo": "anthropics/skills"
+    },
+    {
+      "id": "juliusbrussee--caveman",
+      "team": "office",
+      "name": "Caveman",
+      "role": "token saver",
+      "repo": "JuliusBrussee/caveman"
+    },
+    {
+      "id": "thedotmack--claude-mem",
+      "team": "office",
+      "name": "Claude-Mem",
+      "role": "memory",
+      "repo": "thedotmack/claude-mem"
+    },
+    {
+      "id": "taylorwilsdon--google_workspace_mcp",
+      "team": "office",
+      "name": "Google Workspace",
+      "role": "assistant",
+      "repo": "taylorwilsdon/google_workspace_mcp"
+    },
+    {
+      "id": "agricidaniel--claude-seo",
+      "team": "seo",
+      "name": "Claude SEO",
+      "role": "seo auditor",
+      "repo": "AgriciDaniel/claude-seo"
+    },
+    {
+      "id": "agricidaniel--claude-blog",
+      "team": "seo",
+      "name": "Claude Blog",
+      "role": "blog writer",
+      "repo": "AgriciDaniel/claude-blog"
+    },
+    {
+      "id": "zubair-trabzada--geo-seo-claude",
+      "team": "seo",
+      "name": "GEO-SEO",
+      "role": "ai search",
+      "repo": "zubair-trabzada/geo-seo-claude"
+    },
+    {
+      "id": "ryze-ai-adgent--open-seo-mcp-skills",
+      "team": "seo",
+      "name": "Open SEO",
+      "role": "rank tracker",
+      "repo": "Ryze-AI-Adgent/open-seo-mcp-skills"
+    },
+    {
+      "id": "aminforou--mcp-gsc",
+      "team": "seo",
+      "name": "Search Console MCP",
+      "role": "data reader",
+      "repo": "AminForou/mcp-gsc"
+    },
+    {
+      "id": "dataforseo--mcp-server-typescript",
+      "team": "seo",
+      "name": "DataForSEO",
+      "role": "serp data",
+      "repo": "dataforseo/mcp-server-typescript"
+    },
+    {
+      "id": "coreyhaines31--marketingskills",
+      "team": "marketing",
+      "name": "Marketing Skills",
+      "role": "cmo",
+      "repo": "coreyhaines31/marketingskills"
+    },
+    {
+      "id": "blader--humanizer",
+      "team": "marketing",
+      "name": "Humanizer",
+      "role": "editor",
+      "repo": "blader/humanizer"
+    },
+    {
+      "id": "zubair-trabzada--ai-marketing-claude",
+      "team": "marketing",
+      "name": "AI Marketing",
+      "role": "marketer",
+      "repo": "zubair-trabzada/ai-marketing-claude"
+    },
+    {
+      "id": "ericosiu--ai-marketing-skills",
+      "team": "marketing",
+      "name": "AI Marketing Skills",
+      "role": "growth lead",
+      "repo": "ericosiu/ai-marketing-skills"
+    },
+    {
+      "id": "resend--mcp-send-email",
+      "team": "marketing",
+      "name": "Resend",
+      "role": "email sender",
+      "repo": "resend/mcp-send-email"
+    },
+    {
+      "id": "posthog--mcp",
+      "team": "marketing",
+      "name": "PostHog",
+      "role": "analyst",
+      "repo": "PostHog/mcp"
+    },
+    {
+      "id": "agricidaniel--claude-ads",
+      "team": "ads",
+      "name": "Claude Ads",
+      "role": "ppc auditor",
+      "repo": "AgriciDaniel/claude-ads"
+    },
+    {
+      "id": "pipeboard-co--meta-ads-mcp",
+      "team": "ads",
+      "name": "Meta Ads MCP",
+      "role": "media buyer",
+      "repo": "pipeboard-co/meta-ads-mcp"
+    },
+    {
+      "id": "googleads--google-ads-mcp",
+      "team": "ads",
+      "name": "Google Ads MCP",
+      "role": "search ads",
+      "repo": "googleads/google-ads-mcp"
+    },
+    {
+      "id": "gomarble-ai--facebook-ads-mcp-server",
+      "team": "ads",
+      "name": "Facebook Ads MCP",
+      "role": "ad analyst",
+      "repo": "gomarble-ai/facebook-ads-mcp-server"
+    },
+    {
+      "id": "tapanshah--ads-audit-claude",
+      "team": "ads",
+      "name": "Ads Audit",
+      "role": "health check",
+      "repo": "tapanshah/ads-audit-claude"
+    },
+    {
+      "id": "googleanalytics--google-analytics-mcp",
+      "team": "ads",
+      "name": "Google Analytics MCP",
+      "role": "tracker",
+      "repo": "googleanalytics/google-analytics-mcp"
+    },
+    {
+      "id": "charlie947--social-media-skills",
+      "team": "social",
+      "name": "Social Media Skills",
+      "role": "creator",
+      "repo": "charlie947/social-media-skills"
+    },
+    {
+      "id": "heygen-com--hyperframes",
+      "team": "social",
+      "name": "HyperFrames",
+      "role": "video editor",
+      "repo": "heygen-com/hyperframes"
+    },
+    {
+      "id": "remotion-dev--remotion",
+      "team": "social",
+      "name": "Remotion",
+      "role": "motion",
+      "repo": "remotion-dev/remotion"
+    },
+    {
+      "id": "gitroomhq--postiz-app",
+      "team": "social",
+      "name": "Postiz",
+      "role": "scheduler",
+      "repo": "gitroomhq/postiz-app"
+    },
+    {
+      "id": "vyralcontent--content-skills",
+      "team": "social",
+      "name": "Viral Content",
+      "role": "hook writer",
+      "repo": "vyralcontent/content-skills"
+    },
+    {
+      "id": "elevenlabs--elevenlabs-mcp",
+      "team": "social",
+      "name": "ElevenLabs",
+      "role": "voice",
+      "repo": "elevenlabs/elevenlabs-mcp"
+    },
+    {
+      "id": "czlonkowski--n8n-mcp",
+      "team": "automation",
+      "name": "n8n MCP",
+      "role": "builder",
+      "repo": "czlonkowski/n8n-mcp"
+    },
+    {
+      "id": "czlonkowski--n8n-skills",
+      "team": "automation",
+      "name": "n8n Skills",
+      "role": "engineer",
+      "repo": "czlonkowski/n8n-skills"
+    },
+    {
+      "id": "composiohq--composio",
+      "team": "automation",
+      "name": "Composio",
+      "role": "integrator",
+      "repo": "ComposioHQ/composio"
+    },
+    {
+      "id": "browser-use--browser-use",
+      "team": "automation",
+      "name": "Browser Use",
+      "role": "clicker",
+      "repo": "browser-use/browser-use"
+    },
+    {
+      "id": "activepieces--activepieces",
+      "team": "automation",
+      "name": "Activepieces",
+      "role": "operator",
+      "repo": "activepieces/activepieces"
+    },
+    {
+      "id": "microsoft--playwright-mcp",
+      "team": "automation",
+      "name": "Playwright MCP",
+      "role": "qa tester",
+      "repo": "microsoft/playwright-mcp"
+    },
+    {
+      "id": "anthropics--knowledge-work-plugins",
+      "team": "growth",
+      "name": "Knowledge Work",
+      "role": "dept heads",
+      "repo": "anthropics/knowledge-work-plugins"
+    },
+    {
+      "id": "stripe--agent-toolkit",
+      "team": "growth",
+      "name": "Stripe Agent Toolkit",
+      "role": "cfo",
+      "repo": "stripe/agent-toolkit"
+    },
+    {
+      "id": "viclaranja--hormozi-ai-skill",
+      "team": "growth",
+      "name": "Hormozi Audit",
+      "role": "business auditor",
+      "repo": "viclaranja/hormozi-ai-skill"
+    },
+    {
+      "id": "wondelai--skills",
+      "team": "growth",
+      "name": "Wondel Skills",
+      "role": "sales coach",
+      "repo": "wondelai/skills"
+    },
+    {
+      "id": "twentyhq--twenty",
+      "team": "growth",
+      "name": "Twenty",
+      "role": "open crm",
+      "repo": "twentyhq/twenty"
+    },
+    {
+      "id": "shopify--dev-mcp",
+      "team": "growth",
+      "name": "Shopify Dev MCP",
+      "role": "store manager",
+      "repo": "Shopify/dev-mcp",
+      "correction": "The supplied URL 404s and no repository of that name exists. The closest Shopify-owned matches are Shopify/dev-mcp-gemini-cli (a setup guide) and Shopify/consumer-agent-mcp (a different product). Neither is recorded as this tool, because guessing would put an unverified claim in the dataset."
+    },
+    {
+      "id": "karpathy--llm-council",
+      "team": "experts",
+      "name": "LLM Council",
+      "role": "board",
+      "repo": "karpathy/llm-council"
+    },
+    {
+      "id": "aiwithremy--claude-skills-llm-council",
+      "team": "experts",
+      "name": "Council Skill",
+      "role": "advisors",
+      "repo": "aiwithremy/claude-skills-llm-council"
+    },
+    {
+      "id": "alexsmedile--hormozi-skills",
+      "team": "experts",
+      "name": "Hormozi Skills",
+      "role": "offer builder",
+      "repo": "alexsmedile/hormozi-skills"
+    },
+    {
+      "id": "rediumvex--hormozi-sales-cold-outreach-claude",
+      "team": "experts",
+      "name": "Cold Outreach",
+      "role": "sdr",
+      "repo": "rediumvex/hormozi-sales-cold-outreach-claude"
+    },
+    {
+      "id": "msitarzewski--agency-agents",
+      "team": "experts",
+      "name": "The Agency",
+      "role": "agency",
+      "repo": "msitarzewski/agency-agents"
+    },
+    {
+      "id": "voltagent--awesome-claude-code-subagents",
+      "team": "experts",
+      "name": "100+ Subagents",
+      "role": "specialists",
+      "repo": "VoltAgent/awesome-claude-code-subagents"
+    }
+  ]
+}

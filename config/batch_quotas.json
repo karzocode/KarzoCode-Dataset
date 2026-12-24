@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "_note": "Per-batch production quotas. A tranche is a fixed, small, reviewable slice of a batch: tranche_size records whose per-category counts are allocation * tranche_size / batch_target. Every tranche must satisfy the same language/difficulty/dialect quotas as the final batch, so quotas cannot be 'fixed later' by a topping-up pass. 'authored_tranches' lists the tranches whose content exists; build_batch refuses anything else, so a typo cannot silently rebuild a different slice.",
+  "language_target_pct": {
+    "en": 60,
+    "ar": 40
+  },
+  "dialect_target_pct_of_arabic": {
+    "egyptian": 55,
+    "msa": 30,
+    "mixed": 15
+  },
+  "difficulty_target_pct": {
+    "beginner": 25,
+    "intermediate": 45,
+    "advanced": 30
+  },
+  "min_multi_turn_pct": 20,
+  "max_sensitive_pct": 15,
+  "tolerance_pct_points": 6,
+  "batches": {
+    "b01": {
+      "tranche_size": 100,
+      "tranche_prefix": "t01",
+      "reviewed_by_human_required": true,
+      "authored_tranches": [
+        "t01"
+      ]
+    }
+  }
+}
