@@ -71,7 +71,7 @@
       "properties": {
         "id": {
           "type": "string",
-          "pattern": "^kc-(pilot|b0[1-5])-[a-z]{2,4}-[0-9]{4}$",
+          "pattern": "^kc-(pilot|b0[1-5](-t[0-9]{2})?)-[a-z]{2,4}-[0-9]{4}$",
           "description": "kc-<batch>-<category_abbr>-<sequence>"
         },
         "category": {

@@ -15,6 +15,8 @@ REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
 
 import deduplicate  # noqa: E402
+import subprocess  # noqa: E402
+from lib.common import load_config  # noqa: E402
 import split_dataset  # noqa: E402
 import validate as validate_mod  # noqa: E402
 from export_dataset import render_chatml  # noqa: E402
@@ -353,3 +355,35 @@ class TestPipelineEndToEnd(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestBatchTranche(unittest.TestCase):
+    """A tranche must satisfy the batch quotas itself; it cannot be topped up later."""
+
+    def test_tranche_slice_is_proportional(self):
+        cats = load_config("categories")
+        quotas = load_config("batch_quotas")
+        size = quotas["batches"]["b01"]["tranche_size"]
+        target = cats["batch_plan"]["b01"]["target"]
+        for cat, n in cats["batch_plan"]["b01"]["allocation"].items():
+            want = n * size / target
+            self.assertAlmostEqual(want, round(want), places=9,
+                                   msg=f"{cat}: tranche slice is not a whole number")
+
+    def test_build_batch_refuses_a_short_tranche(self):
+        res = subprocess.run(
+            [sys.executable, "scripts/build_batch.py", "--batch", "b01", "--tranche", "t99", "--check-only"],
+            capture_output=True, text=True, cwd=REPO,
+        )
+        self.assertNotEqual(res.returncode, 0)
+        self.assertIn("not authored", res.stderr + res.stdout)
+
+    def test_reviewed_tranche_passes_validation(self):
+        path = REPO / "data" / "reviewed" / "batch_01" / "b01_t01.jsonl"
+        if not path.exists():
+            self.skipTest("tranche not built")
+        res = subprocess.run(
+            [sys.executable, "scripts/validate.py", "--input", str(path), "--stage", "batch"],
+            capture_output=True, text=True, cwd=REPO,
+        )
+        self.assertEqual(res.returncode, 0, res.stdout[-2000:])

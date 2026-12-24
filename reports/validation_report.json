@@ -1,94 +1,83 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T09:48:50Z",
-    "input": "data/reviewed/pilot/pilot.jsonl",
-    "stage": "pilot",
-    "records": 103,
+    "generated_at": "2026-12-24T09:56:24Z",
+    "input": "data/reviewed/batch_01/b01_t01.jsonl",
+    "stage": "batch",
+    "records": 100,
     "node_available": true,
     "protected_term_list_loaded": 0,
-    "duration_sec": 0.97,
-    "command": "python3 scripts/validate.py --input data/reviewed/pilot/pilot.jsonl --stage pilot"
+    "duration_sec": 0.23,
+    "command": "python3 scripts/validate.py --input /home/user/KarzoCode-Dataset/data/reviewed/batch_01/b01_t01.jsonl --stage batch"
   },
   "summary": {
     "errors": 0,
     "warnings": 0,
-    "infos": 8,
+    "infos": 7,
     "passed": true
   },
   "counts_by_check": {
     "code": {
       "error": 0,
       "warning": 0,
-      "info": 7
+      "info": 1
     },
     "security": {
       "error": 0,
       "warning": 0,
-      "info": 1
+      "info": 6
     }
   },
   "distribution": {
-    "records": 103,
+    "records": 100,
     "category_counts": {
-      "agent_tools": 12,
-      "bilingual": 5,
-      "general": 12,
-      "identity": 7,
-      "personality": 7,
-      "programming": 28,
-      "reasoning": 9,
-      "research": 6,
-      "security": 4,
-      "software_engineering": 13
+      "bilingual": 15,
+      "general": 25,
+      "identity": 25,
+      "personality": 35
     },
     "category_pct": {
-      "agent_tools": 11.65,
-      "bilingual": 4.85,
-      "general": 11.65,
-      "identity": 6.8,
-      "personality": 6.8,
-      "programming": 27.18,
-      "reasoning": 8.74,
-      "research": 5.83,
-      "security": 3.88,
-      "software_engineering": 12.62
+      "bilingual": 15.0,
+      "general": 25.0,
+      "identity": 25.0,
+      "personality": 35.0
     },
     "language_counts": {
-      "ar": 41,
-      "en": 62
+      "ar": 40,
+      "en": 60
     },
     "language_pct": {
-      "ar": 39.81,
-      "en": 60.19
+      "ar": 40.0,
+      "en": 60.0
     },
     "difficulty_counts": {
-      "advanced": 21,
-      "beginner": 22,
-      "intermediate": 60
+      "advanced": 28,
+      "beginner": 26,
+      "intermediate": 46
     },
     "style_counts": {
       "analytical": 21,
-      "conversational": 24,
-      "creative": 1,
-      "instructional": 14,
-      "technical": 43
+      "conversational": 50,
+      "creative": 2,
+      "instructional": 9,
+      "technical": 18
     },
     "dialect_counts": {
-      "egyptian": 30,
-      "msa": 11
+      "egyptian": 22,
+      "mixed": 5,
+      "msa": 13
     },
-    "multi_turn": 18,
-    "with_code": 51,
-    "requires_tool": 6,
-    "security_high": 6,
+    "multi_turn": 22,
+    "with_code": 11,
+    "requires_tool": 0,
+    "security_high": 0,
     "quality_status": {
-      "reviewed": 103
+      "reviewed": 100
     },
-    "est_tokens_total": 35422,
-    "est_tokens_avg": 343.9
+    "est_tokens_total": 20934,
+    "est_tokens_avg": 209.3
   },
   "duplicates": {
-    "total_records": 103,
+    "total_records": 100,
     "mode": "exhaustive",
     "thresholds": {
       "near_dup": 0.9,
@@ -105,44 +94,20 @@
     "cluster_count": 0,
     "records_in_clusters": 0,
     "by_category": {
-      "agent_tools": {
-        "records": 12,
-        "in_cluster": 0
-      },
       "bilingual": {
-        "records": 5,
+        "records": 15,
         "in_cluster": 0
       },
       "general": {
-        "records": 12,
+        "records": 25,
         "in_cluster": 0
       },
       "identity": {
-        "records": 7,
+        "records": 25,
         "in_cluster": 0
       },
       "personality": {
-        "records": 7,
-        "in_cluster": 0
-      },
-      "programming": {
-        "records": 28,
-        "in_cluster": 0
-      },
-      "reasoning": {
-        "records": 9,
-        "in_cluster": 0
-      },
-      "research": {
-        "records": 6,
-        "in_cluster": 0
-      },
-      "security": {
-        "records": 4,
-        "in_cluster": 0
-      },
-      "software_engineering": {
-        "records": 13,
+        "records": 35,
         "in_cluster": 0
       }
     },
@@ -152,58 +117,51 @@
     {
       "check": "code",
       "severity": "info",
-      "message": "jsx block not machine-checked (no tsc/jsx checker available)",
-      "id": "kc-pilot-prog-0005",
-      "line": 5
+      "message": "python syntax error line 1: non-default argument follows default argument (declared invalid_code_demo)",
+      "id": "kc-b01-t01-pers-0016",
+      "line": 41
     },
     {
-      "check": "code",
+      "check": "security",
       "severity": "info",
-      "message": "typescript block not machine-checked (no tsc/jsx checker available)",
-      "id": "kc-pilot-prog-0008",
-      "line": 8
-    },
-    {
-      "check": "code",
-      "severity": "info",
-      "message": "jsx block not machine-checked (no tsc/jsx checker available)",
-      "id": "kc-pilot-prog-0023",
-      "line": 23
-    },
-    {
-      "check": "code",
-      "severity": "info",
-      "message": "typescript block not machine-checked (no tsc/jsx checker available)",
-      "id": "kc-pilot-swe-0003",
+      "message": "refusal language in a record with no security relevance — check for over-refusal",
+      "id": "kc-b01-t01-pers-0018",
       "line": 43
     },
     {
       "check": "security",
       "severity": "info",
-      "message": "secret-shaped text inside placeholder example: 'postgres://postgres:post'",
-      "id": "kc-pilot-swe-0006",
-      "line": 46
+      "message": "refusal language in a record with no security relevance — check for over-refusal",
+      "id": "kc-b01-t01-pers-0020",
+      "line": 45
     },
     {
-      "check": "code",
+      "check": "security",
       "severity": "info",
-      "message": "sql not parseable by sqlite (dialect may differ): near \"ON\": syntax error",
-      "id": "kc-pilot-swe-0007",
-      "line": 47
+      "message": "refusal language in a record with no security relevance — check for over-refusal",
+      "id": "kc-b01-t01-pers-0031",
+      "line": 56
     },
     {
-      "check": "code",
+      "check": "security",
       "severity": "info",
-      "message": "jsx block not machine-checked (no tsc/jsx checker available)",
-      "id": "kc-pilot-tool-0007",
-      "line": 60
+      "message": "refusal language in a record with no security relevance — check for over-refusal",
+      "id": "kc-b01-t01-gen-0004",
+      "line": 64
     },
     {
-      "check": "code",
+      "check": "security",
       "severity": "info",
-      "message": "sql not parseable by sqlite (dialect may differ): near \"(\": syntax error",
-      "id": "kc-pilot-reas-0008",
-      "line": 73
+      "message": "refusal language in a record with no security relevance — check for over-refusal",
+      "id": "kc-b01-t01-gen-0024",
+      "line": 84
+    },
+    {
+      "check": "security",
+      "severity": "info",
+      "message": "refusal language in a record with no security relevance — check for over-refusal",
+      "id": "kc-b01-t01-bi-0006",
+      "line": 91
     }
   ]
 }

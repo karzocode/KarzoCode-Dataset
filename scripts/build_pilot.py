@@ -21,6 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from lib.common import REPO_ROOT, load_config, write_jsonl, write_json  # noqa: E402
+from lib.record_builder import build_record, build_messages, slug  # noqa: E402,F401
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "pilot_content"))
 
@@ -50,68 +51,6 @@ MODULES = [
 
 VERSION = "1.0"
 BATCH = "pilot"
-
-
-def slug(text: str) -> str:
-    s = re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_")
-    return s[:38] or "group"
-
-
-def build_messages(item: dict) -> list[dict]:
-    if "messages" in item:
-        return item["messages"]
-    msgs = []
-    for role, content in item["turns"]:
-        msgs.append({"role": role, "content": content.strip()})
-    return msgs
-
-
-def build_record(cat: str, abbr: str, seq: int, item: dict, batch: str = BATCH) -> dict:
-    messages = build_messages(item)
-    if item.get("tools"):
-        record_tools = item["tools"]
-    else:
-        record_tools = None
-
-    joined = "\n".join(m["content"] for m in messages)
-    contains_code = "```" in joined
-    requires_tool = any(m.get("tool_calls") for m in messages)
-    multi_turn = sum(1 for m in messages if m["role"] == "user") > 1
-    lang = item["lang"]
-
-    meta = {
-        "id": f"kc-{batch_prefix(batch)}-{abbr}-{seq:04d}",
-        "category": cat,
-        "subcategory": item["sub"],
-        "language": lang,
-        "difficulty": item["diff"],
-        "style": item["style"],
-        "source_type": "generated",
-        "quality_status": item.get("status", "draft"),
-        "version": VERSION,
-        "batch": batch,
-        "group_id": f"g-{slug(item.get('group') or item['sub'])}",
-        "requires_tool": requires_tool,
-        "contains_code": contains_code,
-        "multi_turn": multi_turn,
-        "security_relevance": item.get("security", "none"),
-        "sensitive": bool(item.get("sensitive", False)),
-        "topic_tags": item["tags"],
-        "provenance": {
-            "origin": "hand_authored",
-            "generator": "scripts/pilot_content",
-            "reference": item.get("reference", "original"),
-            "license": "project_owned",
-        },
-        "review_notes": item["note"],
-    }
-    if lang == "ar":
-        meta["dialect"] = item.get("dialect") or "egyptian"
-
-    record = {"messages": messages, "metadata": meta}
-    if record_tools:
-        record["tools"] = record_tools
-    return record
 
 
 def batch_prefix(batch: str) -> str:

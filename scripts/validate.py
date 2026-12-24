@@ -244,6 +244,19 @@ def check_code(rec: dict, lineno: int, ctx: Context, rep: Report) -> None:
         return
     meta = rec.get("metadata") or {}
     rid = meta.get("id")
+    # Teaching records may show code that is deliberately invalid (e.g. a function
+    # signature that cannot parse). They must declare it via the topic tag AND say
+    # in the assistant text why it is invalid; otherwise the error stands.
+    demonstrative = "invalid_code_demo" in [t.lower() for t in meta.get("topic_tags") or []]
+    if demonstrative:
+        text = assistant_text(rec)
+        if not re.search(r"syntaxerror|does not (?:even )?run|won't (?:even )?run|invalid|لن يعمل|مش هيشتغل|خطأ في الصياغة",
+                         text, flags=re.I):
+            rep.add("code", "error",
+                    "record is tagged invalid_code_demo but never states that the code is invalid",
+                    id=rid, line=lineno)
+            demonstrative = False
+    _demonstrative = demonstrative
     markers = [m.lower() for m in ctx.quality["code_checks"]["placeholder_markers"]]
     seen_notes: set[str] = set()
     for msg in rec.get("messages", []):
@@ -259,7 +272,10 @@ def check_code(rec: dict, lineno: int, ctx: Context, rep: Report) -> None:
                 try:
                     compile(code, "<snippet>", "exec")
                 except SyntaxError as exc:
-                    rep.add("code", "error", f"python syntax error line {exc.lineno}: {exc.msg}", id=rid, line=lineno)
+                    rep.add("code", "info" if _demonstrative else "error",
+                            f"python syntax error line {exc.lineno}: {exc.msg}"
+                            + (" (declared invalid_code_demo)" if _demonstrative else ""),
+                            id=rid, line=lineno)
             elif lang in ("json",):
                 try:
                     json.loads(code)
@@ -268,7 +284,10 @@ def check_code(rec: dict, lineno: int, ctx: Context, rep: Report) -> None:
             elif lang in ("javascript", "js", "node"):
                 ok, err = _node_check(ctx, code)
                 if not ok:
-                    rep.add("code", "error", f"javascript syntax error: {err}", id=rid, line=lineno)
+                    rep.add("code", "info" if _demonstrative else "error",
+                            f"javascript syntax error: {err}"
+                            + (" (declared invalid_code_demo)" if _demonstrative else ""),
+                            id=rid, line=lineno)
             elif lang in ("sql",):
                 try:
                     conn = sqlite3.connect(":memory:")

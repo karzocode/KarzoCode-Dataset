@@ -1,6 +1,6 @@
 # Final Dataset Report
 
-**Status: the 50,000-example dataset does not exist yet. 103 examples exist.**
+**Status: the 50,000-example dataset does not exist yet. 203 examples exist** (103 pilot + 100 batch-01 tranche t01).
 
 This file is deliberately not a completion certificate. It records what is
 actually present in the repository, verified by counting files, and what remains.
@@ -11,6 +11,7 @@ actually present in the repository, verified by counting files, and what remains
 |---|---|---|
 | Pilot, raw draft | 103 | `data/raw/pilot/pilot.jsonl` |
 | Pilot, reviewed (automated gate + author self-review) | 103 | `data/reviewed/pilot/pilot.jsonl` |
+| Batch 01, tranche t01 (4 foundations categories) | 100 | `data/reviewed/batch_01/b01_t01.jsonl` |
 | Training / validation / testing (final dataset) | **0 / 0 / 0** | `data/training/`, `data/validation/`, `data/testing/` (empty, placeholders only) |
 | Production batches b01–b05 | **0** | `batches/batch_0*/README.md` state NOT STARTED |
 
@@ -25,7 +26,7 @@ ls -la data/training data/validation data/testing
 
 | Criterion | Status | Evidence |
 |---|---|---|
-| 50,000 valid examples | **not met** — 103 (pilot only) | file counts above |
+| 50,000 valid examples | **not met** — 203 (103 pilot + 100 tranche) | file counts above |
 | Category distribution documented | met for the pilot; production not started | `reports/category_statistics.json` |
 | Language distribution documented | met for the pilot; production not started | `reports/language_statistics.json` |
 | Every example has valid metadata | met for the 100 pilot records | `reports/validation_report.json` (0 errors) |
@@ -56,7 +57,7 @@ directories currently contain only a NOT STARTED note.
 
 ## Honest caveats
 
-- The pilot's 103 records were validated automatically and self-reviewed; they have
+- The pilot's 103 records and the batch-01 tranche's 100 records were validated automatically and self-reviewed; they have
   **not** had independent human or native-speaker review, which is why no record is
   marked `approved`.
 - The pilot covers 82 of 142 declared subcategory names. Coverage at scale is a

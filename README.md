@@ -87,6 +87,24 @@ Arabic/English. A 1.7B model does **not** become an expert programmer because it
 shaped for voice, format, refusal discipline, dialect and reliable small-scope tasks
 — see `docs/TECHNICAL_PLAN.md` §1 for the full honest framing.
 
+## Where the data is
+
+| What | Where | Count |
+|---|---|---|
+| Pilot (all 10 categories) | `data/reviewed/pilot/pilot.jsonl` | 103 |
+| Batch 01, tranche t01 (identity, personality, general, bilingual) | `data/reviewed/batch_01/b01_t01.jsonl` | 100 |
+| Content seeds | `scripts/pilot_content/`, `scripts/batch01_content/` | — |
+
+Batch 01 is built in tranches of 100 (`docs/BATCH01_PLAN.md` explains why, and states
+how much of the 10,000 actually exists). Verified metadata for the 60-tool list the
+project owner supplied is in `config/tool_catalog.json` (`docs/TOOL_INTELLIGENCE.md`).
+
+```bash
+python3 scripts/build_batch.py --batch b01 --tranche t01 --check-only   # quota gate, writes nothing
+python3 scripts/build_batch.py --batch b01 --tranche t01                # -> data/raw/batch_01/
+python3 scripts/validate.py --input data/reviewed/batch_01/b01_t01.jsonl --stage batch
+```
+
 ## Model confidentiality
 
 The assistant's model is **Karzo 1.0**, and that is the only model identity it gives.

@@ -1,24 +1,26 @@
 {
-  "generated_at": "2026-12-24T09:48:50Z",
-  "input": "data/reviewed/pilot/pilot.jsonl",
-  "records": 103,
+  "generated_at": "2026-12-24T09:54:27Z",
+  "input": "data/reviewed/batch_01/b01_t01.jsonl",
+  "records": 100,
   "counts": {
-    "en": 62,
-    "ar": 41
+    "en": 60,
+    "ar": 40
   },
   "pct": {
-    "en": 60.19,
-    "ar": 39.81
+    "en": 60.0,
+    "ar": 40.0
   },
   "target_en_pct": 60,
   "target_ar_pct": 40,
   "dialect_counts": {
-    "egyptian": 30,
-    "msa": 11
+    "egyptian": 22,
+    "msa": 13,
+    "mixed": 5
   },
   "dialect_pct_of_arabic": {
-    "egyptian": 73.17,
-    "msa": 26.83
+    "egyptian": 55.0,
+    "msa": 32.5,
+    "mixed": 12.5
   },
-  "code_switched_records": 5
+  "code_switched_records": 0
 }
