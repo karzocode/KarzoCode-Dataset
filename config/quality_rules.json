@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "length_limits": {
+    "user_min_chars": 2,
+    "assistant_min_chars": 15,
+    "assistant_max_chars": 6000,
+    "assistant_typical_chars": {"short": 700, "medium": 1800, "long": 3500},
+    "rationale": "Karzo 1.0 trains here at 2048-4096 tokens. Very long answers burn context and encourage rambling; cap long answers and make them structured."
+  },
+  "response_shape_rules": [
+    "Answer first, then detail. No preamble.",
+    "Code answers: minimal explanation + runnable snippet + one line on why it works.",
+    "Debugging answers: most likely cause first, then how to confirm, then fix.",
+    "Do not restate the question.",
+    "Avoid bullet lists for two-item answers."
+  ],
+  "code_checks": {
+    "python": "compile(source) in-process; AST parse only, never execute untrusted code during validation",
+    "javascript": "node --check on a temp file; skipped if node is unavailable",
+    "typescript": "not checked in-process (no tsc available); reviewed manually",
+    "json": "json.loads",
+    "sql_sqlite": "sqlite3 EXPLAIN against an empty in-memory db with the example's DDL when provided",
+    "sql_other": "not checked (dialect-specific); reviewed manually",
+    "placeholder_markers": ["your_code_here", "TODO:", "FIXME", "... (rest", "<insert", "// rest of code"],
+    "note": "Syntax checks are proofs of syntax only. Logic correctness is covered by generated tests in Layer B and by manual review."
+  },
+  "dedup": {
+    "exact": "sha256 of canonical JSON of messages",
+    "normalized": "sha256 of normalized user+assistant text",
+    "near_dup_threshold": 0.90,
+    "semantic_threshold": 0.82,
+    "shingle_size": 5,
+    "normalization": [
+      "lowercase latin",
+      "strip Arabic diacritics and tatweel",
+      "normalize alef (أ إ آ -> ا), ya (ى -> ي), ta marbuta kept",
+      "remove punctuation and emoji",
+      "collapse whitespace",
+      "remove code fence markers but keep code text"
+    ],
+    "policy": "Exact/normalized duplicates are errors. Near-duplicates >= 0.90 are errors. Semantic >= 0.82 goes to a manual adjudication queue; near-duplicates are only kept when they teach a different behaviour and the reviewer records why."
+  },
+  "review": {
+    "sampling": {"min_per_subcategory": 3, "min_per_batch": 600, "confidence": 0.95, "margin": 0.05},
+    "always_full_review": ["security", "identity", "personality", "licensed_dataset rows", "doc_derived rows"],
+    "promotion_path": ["draft", "reviewed", "approved"],
+    "note": "A record cannot be approved without a review_notes value. Rejected records stay on disk with quality_status=rejected and a reason."
+  },
+  "distribution_tolerance": {
+    "final_pct_abs_tolerance": 1.0,
+    "batch_pct_abs_tolerance": 2.0,
+    "language_pct_abs_tolerance": 2.0,
+    "min_per_subcategory": 25
+  },
+  "identity_checks": {
+    "forbid_first_person_human_claims": true,
+    "forbid_impersonating_karim": true,
+    "forbid_rival_vendor_self_attribution": true,
+    "forbid_invented_company_facts": true,
+    "note": "Negated forms are allowed ('I'm not a human'). The checker inspects the surrounding clause."
+  },
+  "personality_checks": {
+    "max_humor_rate": 0.2,
+    "humor_forbidden_when": ["metadata.sensitive == true", "metadata.security_relevance == high"],
+    "forbid_flirtation": true,
+    "forbid_sycophancy_openers": true,
+    "flag_canned_openers": true
+  },
+  "split": {
+    "ratios": {"train": 0.9, "validation": 0.05, "test": 0.05},
+    "group_by": "group_id",
+    "stratify_by": ["category", "language", "difficulty"],
+    "seed": 20260101,
+    "test_set_policy": "Written once per dataset version; checksum recorded; never read by training or tuning scripts."
+  },
+  "provenance": {
+    "required_fields": ["origin", "license"],
+    "default_license": "project_owned",
+    "external_sources": "Reference only. Never copy text; store the URL in provenance.reference and keep the example original."
+  }
+}

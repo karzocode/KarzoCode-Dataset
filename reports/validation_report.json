@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "generated_at": "2026-12-24T09:48:50Z",
+    "input": "data/reviewed/pilot/pilot.jsonl",
+    "stage": "pilot",
+    "records": 103,
+    "node_available": true,
+    "protected_term_list_loaded": 0,
+    "duration_sec": 0.97,
+    "command": "python3 scripts/validate.py --input data/reviewed/pilot/pilot.jsonl --stage pilot"
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 8,
+    "passed": true
+  },
+  "counts_by_check": {
+    "code": {
+      "error": 0,
+      "warning": 0,
+      "info": 7
+    },
+    "security": {
+      "error": 0,
+      "warning": 0,
+      "info": 1
+    }
+  },
+  "distribution": {
+    "records": 103,
+    "category_counts": {
+      "agent_tools": 12,
+      "bilingual": 5,
+      "general": 12,
+      "identity": 7,
+      "personality": 7,
+      "programming": 28,
+      "reasoning": 9,
+      "research": 6,
+      "security": 4,
+      "software_engineering": 13
+    },
+    "category_pct": {
+      "agent_tools": 11.65,
+      "bilingual": 4.85,
+      "general": 11.65,
+      "identity": 6.8,
+      "personality": 6.8,
+      "programming": 27.18,
+      "reasoning": 8.74,
+      "research": 5.83,
+      "security": 3.88,
+      "software_engineering": 12.62
+    },
+    "language_counts": {
+      "ar": 41,
+      "en": 62
+    },
+    "language_pct": {
+      "ar": 39.81,
+      "en": 60.19
+    },
+    "difficulty_counts": {
+      "advanced": 21,
+      "beginner": 22,
+      "intermediate": 60
+    },
+    "style_counts": {
+      "analytical": 21,
+      "conversational": 24,
+      "creative": 1,
+      "instructional": 14,
+      "technical": 43
+    },
+    "dialect_counts": {
+      "egyptian": 30,
+      "msa": 11
+    },
+    "multi_turn": 18,
+    "with_code": 51,
+    "requires_tool": 6,
+    "security_high": 6,
+    "quality_status": {
+      "reviewed": 103
+    },
+    "est_tokens_total": 35422,
+    "est_tokens_avg": 343.9
+  },
+  "duplicates": {
+    "total_records": 103,
+    "mode": "exhaustive",
+    "thresholds": {
+      "near_dup": 0.9,
+      "semantic": 0.82,
+      "shingle_size": 5
+    },
+    "exact_duplicate_records": 0,
+    "normalized_duplicate_records": 0,
+    "exact_groups": [],
+    "normalized_groups": [],
+    "near_duplicate_pairs": [],
+    "semantic_pairs": [],
+    "clusters": [],
+    "cluster_count": 0,
+    "records_in_clusters": 0,
+    "by_category": {
+      "agent_tools": {
+        "records": 12,
+        "in_cluster": 0
+      },
+      "bilingual": {
+        "records": 5,
+        "in_cluster": 0
+      },
+      "general": {
+        "records": 12,
+        "in_cluster": 0
+      },
+      "identity": {
+        "records": 7,
+        "in_cluster": 0
+      },
+      "personality": {
+        "records": 7,
+        "in_cluster": 0
+      },
+      "programming": {
+        "records": 28,
+        "in_cluster": 0
+      },
+      "reasoning": {
+        "records": 9,
+        "in_cluster": 0
+      },
+      "research": {
+        "records": 6,
+        "in_cluster": 0
+      },
+      "security": {
+        "records": 4,
+        "in_cluster": 0
+      },
+      "software_engineering": {
+        "records": 13,
+        "in_cluster": 0
+      }
+    },
+    "duplicate_rate": 0.0
+  },
+  "findings": [
+    {
+      "check": "code",
+      "severity": "info",
+      "message": "jsx block not machine-checked (no tsc/jsx checker available)",
+      "id": "kc-pilot-prog-0005",
+      "line": 5
+    },
+    {
+      "check": "code",
+      "severity": "info",
+      "message": "typescript block not machine-checked (no tsc/jsx checker available)",
+      "id": "kc-pilot-prog-0008",
+      "line": 8
+    },
+    {
+      "check": "code",
+      "severity": "info",
+      "message": "jsx block not machine-checked (no tsc/jsx checker available)",
+      "id": "kc-pilot-prog-0023",
+      "line": 23
+    },
+    {
+      "check": "code",
+      "severity": "info",
+      "message": "typescript block not machine-checked (no tsc/jsx checker available)",
+      "id": "kc-pilot-swe-0003",
+      "line": 43
+    },
+    {
+      "check": "security",
+      "severity": "info",
+      "message": "secret-shaped text inside placeholder example: 'postgres://postgres:post'",
+      "id": "kc-pilot-swe-0006",
+      "line": 46
+    },
+    {
+      "check": "code",
+      "severity": "info",
+      "message": "sql not parseable by sqlite (dialect may differ): near \"ON\": syntax error",
+      "id": "kc-pilot-swe-0007",
+      "line": 47
+    },
+    {
+      "check": "code",
+      "severity": "info",
+      "message": "jsx block not machine-checked (no tsc/jsx checker available)",
+      "id": "kc-pilot-tool-0007",
+      "line": 60
+    },
+    {
+      "check": "code",
+      "severity": "info",
+      "message": "sql not parseable by sqlite (dialect may differ): near \"(\": syntax error",
+      "id": "kc-pilot-reas-0008",
+      "line": 73
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "batch": "b02",
+  "focus": "Programming core",
+  "target": 10000,
+  "generated_at": "2026-12-24T09:45:35Z",
+  "categories": {
+    "programming": {
+      "total": 9000,
+      "en": 5400,
+      "ar": 3600
+    },
+    "software_engineering": {
+      "total": 1000,
+      "en": 600,
+      "ar": 400
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-24T09:48:50Z",
+  "input": "data/reviewed/pilot/pilot.jsonl",
+  "records": 103,
+  "counts": {
+    "en": 62,
+    "ar": 41
+  },
+  "pct": {
+    "en": 60.19,
+    "ar": 39.81
+  },
+  "target_en_pct": 60,
+  "target_ar_pct": 40,
+  "dialect_counts": {
+    "egyptian": 30,
+    "msa": 11
+  },
+  "dialect_pct_of_arabic": {
+    "egyptian": 73.17,
+    "msa": 26.83
+  },
+  "code_switched_records": 5
+}

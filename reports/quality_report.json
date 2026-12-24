@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-12-24T09:48:51Z",
+  "stage": "pilot",
+  "verdict": "pass",
+  "blocking_failures": [],
+  "missing_inputs": [],
+  "criteria": [
+    {
+      "criterion": "structural_and_content_validation",
+      "status": "pass",
+      "blocking": true,
+      "detail": "0 errors, 0 warnings across 103 records"
+    },
+    {
+      "criterion": "no_unreviewed_warnings",
+      "status": "pass",
+      "blocking": false,
+      "detail": "0 warnings (must be acknowledged before approval)"
+    },
+    {
+      "criterion": "no_blocking_duplicates",
+      "status": "pass",
+      "blocking": true,
+      "detail": "exact=0 normalized=0 near=0 semantic=0 (mode exhaustive)"
+    },
+    {
+      "criterion": "semantic_duplicate_adjudication",
+      "status": "pass",
+      "blocking": false,
+      "detail": "0 semantic pairs need a reviewer decision"
+    },
+    {
+      "criterion": "category_distribution",
+      "status": "pass",
+      "blocking": true,
+      "detail": "stage=pilot: 10 categories present, 103 records"
+    },
+    {
+      "criterion": "language_distribution",
+      "status": "pass",
+      "blocking": true,
+      "detail": "ar 39.81% vs target 40%, en 60.19% vs target 60%"
+    },
+    {
+      "criterion": "multi_turn_coverage",
+      "status": "pass",
+      "blocking": false,
+      "detail": "18 multi-turn records (17.48%)"
+    },
+    {
+      "criterion": "subcategory_coverage",
+      "status": "fail",
+      "blocking": false,
+      "detail": "10 categories still have uncovered subcategories (expected during the pilot)"
+    },
+    {
+      "criterion": "records_approved_for_training",
+      "status": "fail",
+      "blocking": false,
+      "detail": "0 records with quality_status=approved (0 is correct before sign-off)"
+    },
+    {
+      "criterion": "no_group_leakage",
+      "status": "pass",
+      "blocking": true,
+      "detail": "overlaps train/test=0 train/val=0 val/test=0"
+    },
+    {
+      "criterion": "clean_split_ratio",
+      "status": "pass",
+      "blocking": false,
+      "detail": "train=92 val=5 test=6 (seed 20260101)"
+    }
+  ],
+  "sources": {
+    "validation": "reports/validation_report.json",
+    "duplicates": "reports/duplicate_report.json",
+    "statistics": "reports/category_statistics.json",
+    "split": "reports/split_manifest.json"
+  }
+}

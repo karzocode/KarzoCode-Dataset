@@ -1,0 +1,142 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://karzocode.dev/schemas/karzocode_sft_record.schema.json",
+  "title": "KarzoCode AI SFT record",
+  "description": "One training example: a conversation plus validated metadata. Canonical storage is JSONL, one record per line.",
+  "type": "object",
+  "required": ["messages", "metadata"],
+  "additionalProperties": false,
+  "properties": {
+    "messages": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 12,
+      "description": "Conversation turns. Must start with an optional system turn then user, alternate user/assistant (tool turns allowed after a tool call), and end with assistant.",
+      "items": {
+        "type": "object",
+        "required": ["role", "content"],
+        "additionalProperties": false,
+        "properties": {
+          "role": {"type": "string", "enum": ["system", "user", "assistant", "tool"]},
+          "content": {"type": "string", "minLength": 1, "maxLength": 6000},
+          "tool_calls": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "description": "Assistant-only. Karzo chat-template format: name + arguments object.",
+            "items": {
+              "type": "object",
+              "required": ["name", "arguments"],
+              "additionalProperties": false,
+              "properties": {
+                "name": {"type": "string", "pattern": "^[a-z][a-z0-9_]{1,40}$"},
+                "arguments": {"type": "object"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "tools": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "description": "Optional tool schemas available in this example (OpenAI-style function definitions).",
+      "items": {
+        "type": "object",
+        "required": ["type", "function"],
+        "additionalProperties": false,
+        "properties": {
+          "type": {"type": "string", "enum": ["function"]},
+          "function": {
+            "type": "object",
+            "required": ["name", "description", "parameters"],
+            "additionalProperties": false,
+            "properties": {
+              "name": {"type": "string", "pattern": "^[a-z][a-z0-9_]{1,40}$"},
+              "description": {"type": "string", "minLength": 1},
+              "parameters": {"type": "object"}
+            }
+          }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "id", "category", "subcategory", "language", "difficulty", "style",
+        "source_type", "quality_status", "version", "batch"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^kc-(pilot|b0[1-5])-[a-z]{2,4}-[0-9]{4}$",
+          "description": "kc-<batch>-<category_abbr>-<sequence>"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "programming", "general", "software_engineering", "agent_tools",
+            "reasoning", "personality", "research", "identity", "bilingual", "security"
+          ]
+        },
+        "subcategory": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+        "language": {"type": "string", "enum": ["en", "ar"]},
+        "dialect": {
+          "type": "string",
+          "enum": ["msa", "egyptian", "mixed"],
+          "description": "Required when language=ar."
+        },
+        "difficulty": {"type": "string", "enum": ["beginner", "intermediate", "advanced"]},
+        "style": {
+          "type": "string",
+          "enum": ["technical", "conversational", "instructional", "analytical", "creative", "formal"]
+        },
+        "source_type": {
+          "type": "string",
+          "enum": ["generated", "curated", "documentation_derived", "licensed_dataset"]
+        },
+        "quality_status": {"type": "string", "enum": ["draft", "reviewed", "approved", "rejected"]},
+        "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+$"},
+        "batch": {"type": "string", "enum": ["pilot", "b01", "b02", "b03", "b04", "b05"]},
+        "split": {"type": "string", "enum": ["train", "validation", "test"]},
+        "group_id": {
+          "type": "string",
+          "pattern": "^g-[a-z0-9_]{2,40}$",
+          "description": "Leakage key: variants of one scenario share a group."
+        },
+        "requires_tool": {"type": "boolean"},
+        "contains_code": {"type": "boolean"},
+        "multi_turn": {"type": "boolean"},
+        "security_relevance": {"type": "string", "enum": ["none", "low", "high"]},
+        "sensitive": {
+          "type": "boolean",
+          "description": "Serious context: humor and filler are disallowed."
+        },
+        "topic_tags": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {"type": "string", "pattern": "^[a-z0-9_]{2,30}$"}
+        },
+        "provenance": {
+          "type": "object",
+          "required": ["origin", "license"],
+          "additionalProperties": false,
+          "properties": {
+            "origin": {
+              "type": "string",
+              "enum": ["hand_authored", "generator", "doc_derived", "external_dataset"]
+            },
+            "generator": {"type": "string", "minLength": 1},
+            "reference": {"type": "string", "minLength": 1},
+            "license": {"type": "string", "minLength": 1},
+            "notes": {"type": "string", "minLength": 1}
+          }
+        },
+        "review_notes": {"type": "string", "minLength": 1, "maxLength": 600}
+      }
+    }
+  }
+}
