@@ -1,6 +1,6 @@
 # Batch 01 — production plan (10,000 records)
 
-**Status: tranches t01–t03 built and self-reviewed (300 / 10,000); external human approval pending.** Everything below is measured, not
+**Status: tranches t01–t09 built and self-reviewed (900 / 10,000); external human approval pending.** Everything below is measured, not
 projected, except where it says "estimate".
 
 ---
@@ -62,12 +62,12 @@ Content files: `scripts/batch01_content/{identity,personality,general,bilingual}
 
 | | records |
 |---|---|
-| Built (t01 + t02 + t03) | 300 |
-| Remaining in batch 01 | 9,700 |
-| Remaining in the dataset (50,000 target, including Batch 02 delivery) | 49,397 |
+| Built (t01 – t09) | 900 |
+| Remaining in batch 01 | 9,100 |
+| Remaining in the dataset (50,000 target, including Batch 02 delivery) | 48,797 |
 
 At the rate a tranche can be authored *with review* — one tranche per working session,
-each hand-written and then read by a human — batch 01 has 97 more tranches after t03. That is the
+each hand-written and then read by a human — batch 01 has 94 more tranches after t06. That is the
 real number, and no amount of tooling changes it: the bottleneck is distinct, useful
 content, not file writing.
 
@@ -212,3 +212,103 @@ python3 scripts/deduplicate.py --input data/reviewed --exhaustive --fail-on-dup 
     --report reports/batch01_t03_combined_duplicates.json
 python3 -m unittest discover -s tests -v
 ```
+
+## 9. Tranches t04–t06 — 300 records, authorised by the latest request
+
+New content is in `scripts/batch01_content/t04/`, `t05/` and `t06/`. Each tranche
+uses the same quota (identity 25, personality 35, general 25, bilingual 15). The
+t01–t03 content and reviewed files were not edited, and no quota, validator or
+dedup threshold was relaxed. The only code-level change is the tranche list in
+`config/batch_quotas.json`.
+
+| Dimension (measured) | t04 | t05 | t06 |
+|---|---|---|---|
+| English / Arabic | 60 / 40 | 60 / 40 | 60 / 40 |
+| Difficulty: beginner / intermediate / advanced | 31 / 44 / 25 | 33 / 44 / 23 | 34 / 40 / 26 |
+| Arabic: Egyptian / MSA / mixed | 21 / 13 / 6 | 22 / 13 / 5 | 18 / 16 / 6 |
+| Multi-turn conversations (min 20) | 21 | 20 | 21 |
+| Strict validation | 0 errors / 0 warnings | 0 errors / 0 warnings | 0 errors / 0 warnings |
+
+Across all 903 reviewed records (pilot + Batch 01 t01–t06 + Batch 02 t01–t02) the
+exhaustive duplicate gate reports 0 exact, normalised, near or semantic pairs and
+0 clusters (`reports/batch01_t06_combined_duplicates.json`).
+
+Artifacts:
+
+- `data/raw/batch_01/b01_t04.jsonl`, `b01_t05.jsonl`, `b01_t06.jsonl`: draft records.
+- `data/reviewed/batch_01/b01_t04.jsonl`, `b01_t05.jsonl`, `b01_t06.jsonl`: the same content, status `reviewed`.
+- `reports/batch01_t0{4,5,6}_validation.json`, `reports/batch01_t0{4,5,6}_statistics.json`,
+  `reports/batch01_t04_draft_validation.json`, `reports/batch01_t05_draft_validation.json`,
+  `reports/batch01_t06_draft_validation.json`, `reports/batch01_t06_combined_duplicates.json`.
+
+`reviewed` still means automated gates plus author self-review. External human
+approval is pending; no t04–t06 records are `approved` or assigned to final splits.
+Limits are the same as t03: the duplicate gate is a text-similarity heuristic, no
+protected-term list was loaded, and the factual claims in the answers were not
+independently verified. Arabic cross-language pairs with the same topic share a
+`group_id`, which keeps translations on one side of any future split.
+
+Reproduce the non-writing quota checks and reviewed gates:
+
+```bash
+for t in t04 t05 t06; do python3 scripts/build_batch.py --batch b01 --tranche $t --check-only; done
+python3 scripts/validate.py --input data/reviewed/batch_01/b01_t04.jsonl --stage batch --strict
+python3 scripts/deduplicate.py --input data/reviewed --exhaustive --fail-on-dup \
+    --report reports/batch01_t06_combined_duplicates.json
+python3 -m unittest discover -s tests -v
+```
+
+Next unauthored tranche: t07; 9,400 records remain in Batch 01.
+
+## 10. Tranches t07–t09 — 300 records, authorised by the latest request
+
+New content is in `scripts/batch01_content/t07/`, `t08/` and `t09/`, using the same
+allocation (identity 25, personality 35, general 25, bilingual 15). Earlier tranches
+were not edited, and no quota, validator or dedup threshold was relaxed. The only
+config change is the tranche list in `config/batch_quotas.json`.
+
+| Dimension (measured) | t07 | t08 | t09 |
+|---|---|---|---|
+| English / Arabic | 60 / 40 | 60 / 40 | 60 / 40 |
+| Difficulty: beginner / intermediate / advanced | 35 / 40 / 25 | 33 / 42 / 25 | 34 / 40 / 26 |
+| Arabic: Egyptian / MSA / mixed | 19 / 14 / 7 | 19 / 15 / 6 | 21 / 12 / 7 |
+| Multi-turn conversations (min 20) | 24 | 20 | 21 |
+| Sensitive records (max 15%) | 7 | 7 | 3 |
+| Strict validation | 0 errors / 0 warnings | 0 errors / 0 warnings | 0 errors / 0 warnings |
+
+Tranche t08 needed one difficulty correction and t09 needed a dialect correction
+before the quota check passed. Both were fixed by rewriting or re-labelling
+individual records, not by changing the quota.
+
+Validation and gate fixes during this step (content only, no thresholds changed):
+short bilingual answers were lengthened to the 15-character minimum; one t08 sensitive
+identity answer was reworded to name Karzo 1.0; one t09 identity answer was lengthened.
+
+Across all 1,203 reviewed records (pilot + Batch 01 t01–t09 + Batch 02 t01–t02) the
+exhaustive duplicate gate reports 0 exact, normalised, near or semantic pairs and
+0 clusters (`reports/batch01_t09_combined_duplicates.json`). Unit tests: 53 pass.
+
+Artifacts:
+
+- `data/raw/batch_01/b01_t07.jsonl` … `b01_t09.jsonl`: draft records.
+- `data/reviewed/batch_01/b01_t07.jsonl` … `b01_t09.jsonl`: the same content, status `reviewed`.
+- `reports/batch01_t0{7,8,9}_validation.json`, `reports/batch01_t0{7,8,9}_statistics.json`,
+  `reports/batch01_t0{7,8,9}_draft_validation.json`, `reports/batch01_t09_combined_duplicates.json`.
+
+`reviewed` still means automated gates plus author self-review. External human
+approval is pending; no t07–t09 records are `approved` or assigned to final splits.
+Limits are the same as earlier tranches: the duplicate gate is a text-similarity
+heuristic, no protected-term list was loaded, and the factual claims were not
+independently verified.
+
+Reproduce the gates:
+
+```bash
+for t in t07 t08 t09; do python3 scripts/build_batch.py --batch b01 --tranche $t --check-only; done
+python3 scripts/validate.py --input data/reviewed/batch_01/b01_t09.jsonl --stage batch --strict
+python3 scripts/deduplicate.py --input data/reviewed --exhaustive --fail-on-dup \
+    --report reports/batch01_t09_combined_duplicates.json
+python3 -m unittest discover -s tests -v
+```
+
+Next unauthored tranche: t10; 9,100 records remain in Batch 01.
