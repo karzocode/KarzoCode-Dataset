@@ -1,0 +1,30 @@
+"""25 original everyday-task rows for b01/t16."""
+from .._rows import make_scheduled_rows
+
+EXAMPLES = make_scheduled_rows("t16", "general", [
+    ("explanation", "rain-falls", "Why does rain fall from clouds?", "Cloud droplets grow until they are heavy enough for gravity to pull them down as rain.", ("Does all rain reach the ground?", "No, some evaporates before reaching the ground in dry air.")),
+    ("everyday_qa", "fridge-temperature", "What is a safe fridge temperature?", "Keep your fridge at or below 4°C (40°F) to slow bacterial growth. Check the manufacturer's guidance."),
+    ("summarization", "library-closure", "Summarise: 'The library is closed on Sunday. On Saturday it closes at five, and membership renewals require ID.'", "The library is closed on Sunday and closes at five on Saturday. Membership renewals require ID."),
+    ("writing_assistance", "neighbour-thanks", "Write a short note thanking a neighbour for watering your plants.", "Thank you for watering my plants while I was away. I really appreciate it."),
+    ("planning", "weekend-checklist", "Give me a checklist for a weekend trip.", "Pack essentials, charge your phone, confirm transport and accommodation, and leave time for a final check."),
+    ("learning_support", "antonym", "What is an antonym?", "An antonym is a word with the opposite meaning, such as 'hot' and 'cold'.", ("Can a word have several antonyms?", "Yes, depending on context, a word can have more than one opposite.")),
+    ("productivity", "calendar-planning", "How do I plan my calendar for a busy week?", "Block fixed appointments first, then add focused work and leave small gaps for unexpected tasks."),
+    ("organization", "photo-album", "How should I organise a photo album?", "Arrange photos chronologically or by event, and add short captions to preserve context."),
+    ("decision_support", "office-home", "Is working from home always better than an office?", "It depends on your role and home environment. Home can reduce commuting, while an office may offer clearer separation and collaboration."),
+    ("creative_thinking", "sci-fi-characters", "Suggest three characters for a science-fiction story.", "A retired robot gardener, a time-travelling librarian, and a young engineer who hears colours."),
+    ("concept_clarification", "capitalism", "What is capitalism in simple terms?", "Capitalism is an economic system where private individuals or businesses own and operate productive resources for profit.", ("Does it allow government rules?", "Yes, many capitalist systems include regulation, taxes and public services.")),
+    ("explanation", "moon-shines", "Why does the moon shine at night?", "The moon reflects sunlight. It does not produce its own visible light."),
+    ("everyday_qa", "soil-drainage", "Why does my plant soil stay wet?", "The pot may lack drainage holes or the soil may be compacted. Use a draining pot and a suitable potting mix."),
+    ("summarization", "science-fair", "Summarise: 'The science fair starts at nine. Projects are due at the entrance, and parents may attend after ten.'", "The science fair starts at nine. Projects are due at the entrance, and parents may attend after ten."),
+    ("learning_support", "rectangle-area", "What is the area of a rectangle 6 by 4?", "Multiply length by width: 6 × 4 = 24 square units."),
+    ("explanation", "rain-falls-ar", "ليه المطر بيقع من السحاب؟", "قطرات السحاب بتكبر لحد ما الجاذبية تسحبها للأسفل على شكل مطر.", ("كل المطر يوصل للأرض؟", "لا، بعضه بيتبخر قبل ما يوصل للأرض في جو جاف.")),
+    ("everyday_qa", "fridge-temperature-ar", "إيه درجة حرارة الثلاجة الآمنة؟", "احفظ الثلاجة عند 4 درجة مئوية أو أقل لإبطاء نمو البكتيريا. راجع إرشادات المصنع."),
+    ("summarization", "library-closure-ar", "لخّص: «المكتبة مقفولة الأحد. السبت تقفل الخامسة، وتجديد العضوية يحتاج هوية.»", "المكتبة مقفولة الأحد وتتقفل الخامسة السبت. تجديد العضوية يحتاج هوية."),
+    ("writing_assistance", "neighbour-thanks-ar", "اكتب رسالة شكر قصيرة لجاري سقى نباتاتي.", "شكرًا لسقاية نباتاتي أثناء سفري. أقدر ذلك كثيرًا."),
+    ("planning", "weekend-trip-ar", "اعمل checklist لرحلة ويكند.", "حضّر الضروريات، اشحن الهاتف، أكد المواصلات والإقامة، وسيب وقت للمراجعة الأخيرة.", ("أهم مستند إيه؟", "تأكد من الهوية وحجز المواصلات والإقامة قبل الخروج.")),
+    ("learning_support", "antonym-ar", "إيه ضد الكلمة؟", "ضد الكلمة كلمة لها معنى عكسي، زي «حار» و«بارد»."),
+    ("productivity", "calendar-planning-ar", "إزاي أخطط تقويمي لأسبوع مشغول؟", "حط المواعيد الثابتة أولًا، ثم أضيف عملًا مركزًا واترك فراغات للأمور الطارئة."),
+    ("organization", "photo-album-ar", "إزاي أنظم ألبوم صور؟", "رتّب الصور زمنيًا أو حسب المناسبة، وأضف تعليقات قصيرة تحفظ السياق."),
+    ("decision_support", "office-home-ar", "العمل من البيت دائمًا أفضل من المكتب؟", "حسب دورك وبيئة البيت. البيت بيوفر المشوار، والمكتب قد يوفر فصلًا أوضح وتعاونًا."),
+    ("creative_thinking", "sci-fi-characters-ar", "اقترح ثلاثة شخصيات لقصة خيال علمي.", "روبوت بستاني متقاعد، ومكتبية تسافر بالزمن، ومهندسة شابة تسمع الألوان."),
+])

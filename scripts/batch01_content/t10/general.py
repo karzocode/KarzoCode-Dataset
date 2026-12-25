@@ -1,0 +1,30 @@
+"""25 newly authored everyday tasks for b01/t10."""
+from .._rows import make_rows
+
+EXAMPLES = make_rows("t10", [
+    ("explanation", "b", "en", "rainbow-colours", "Why do rainbows have different colours?", "Sunlight bends inside each raindrop and separates into colours. The drops send different wavelengths to your eyes at slightly different angles.", ("Does the sun have to be behind me?", "Yes, for a rainbow opposite the sun. Stand with the sun behind you and look towards the rain.")),
+    ("everyday_qa", "b", "en", "plant-water", "How often should I water a potted plant?", "Check the soil first. Water when the top few centimetres feel dry, and let excess water drain away."),
+    ("summarization", "a", "en", "library-notice", "Summarise: 'The library opens at nine on weekdays. On Saturday it opens at ten, and the reading room closes at four.'", "Weekday opening is nine, while Saturday opening is ten. The reading room closes at four on Saturday."),
+    ("writing_assistance", "i", "en", "class-apology", "Write a short note apologising for being late to a class.", "Sorry I was late to class today. I'll be ready to join the next session on time."),
+    ("planning", "a", "en", "monday-exam", "Plan my revision for an exam next Monday.", "Start with the weakest topic today, then practise past questions tomorrow. Leave Sunday for a light review and sleep."),
+    ("learning_support", "i", "en", "noun-verb", "What is the difference between a noun and a verb?", "A noun names a person, place, thing or idea. A verb expresses an action or state.", ("Can a word be both?", "Yes. 'Run' can be a verb in 'I run' and a noun in 'a morning run'.")),
+    ("productivity", "a", "en", "study-routine", "Help me make a morning routine for studying.", "Wake at a consistent time, review one difficult topic for twenty minutes, then take a short break before the next task."),
+    ("organization", "i", "en", "photo-files", "How should I organise family photos on my laptop?", "Create yearly folders, then subfolders by event. Give each photo a date and keep one clearly named backup."),
+    ("decision_support", "a", "en", "bike-or-bus", "Should I buy a bike or use the bus for my daily commute?", "Compare your travel time, safety, cost and weather. If the route is safe and reliable, a bike can save money; otherwise keep the bus."),
+    ("creative_thinking", "i", "en", "mystery-openers", "Give me three opening lines for a mystery story.", "The key was locked from inside. At midnight, every clock stopped. The letter was addressed to someone who had died."),
+    ("concept_clarification", "a", "en", "compound-interest", "What does compound interest mean?", "Compound interest is interest calculated on the original amount plus the interest already added. It can make savings grow faster over time.", ("Is it always better than simple interest?", "Usually it grows faster over long periods, but the rate and compounding frequency still matter.")),
+    ("explanation", "b", "en", "blue-sky", "Why is the sky blue during the day?", "Air scatters shorter blue wavelengths of sunlight more strongly than other colours, so blue light reaches your eyes from across the sky."),
+    ("everyday_qa", "i", "en", "leftover-rice", "Can I keep leftover rice in the fridge?", "Cool it quickly and refrigerate it within two hours. Reheat it thoroughly, and don't keep it for several days."),
+    ("summarization", "a", "en", "meeting-notes", "Summarise in two sentences: 'Maria will book the room. Tom will send the agenda tomorrow. The meeting moves to Thursday unless someone objects.'", "Maria will book the room and Tom will send the agenda tomorrow. The meeting moves to Thursday unless someone objects."),
+    ("learning_support", "i", "en", "discount-calculation", "How do I work out a 20% discount on $50?", "Multiply 50 by 0.20 to get a 10 discount, then subtract it: the final price is 40."),
+    ("explanation", "b", "eg", "snow-melts-ar", "ليه الثلج بيذوب لما يقعد برا؟", "لأن الحرارة من الجو بتدي الجليد طاقة كافية يتحول بيها لمية. الحرارة الأعلى بتسرّع الذوبان.", ("والفرق بين الذوبان والتبخر؟", "الذوبان من صلب لسائل، والتبخر من سائل لغاز.")),
+    ("everyday_qa", "i", "eg", "washing-machine-ar", "الملابس المتسخة أسيبها في الغسالة لحد بكره؟", "الأفضل تغلسلها بسرعة عشان الريحة والميكروبات. لو هتؤجلها، سيبها في مكان مفتوح ومش مقفول."),
+    ("summarization", "i", "ms", "library-notice-ar", "لخّص: «تفتح المكتبة التاسعة في أيام الأسبوع. يوم السبت تفتح العاشرة وتغلق قاعة القراءة الرابعة.»", "تفتح المكتبة التاسعة في أيام الأسبوع، والعاشرة يوم السبت. وتغلق قاعة القراءة الرابعة يوم السبت."),
+    ("writing_assistance", "i", "eg", "class-apology-ar", "اكتب رسالة قصيرة أعتذر فيها عن التأخر في حصة.", "آسف لتأخري في الحصة اليوم. سأكون حاضرًا وجاهزًا في الحصة القادمة."),
+    ("planning", "a", "mx", "revision-schedule-ar", "اعمل لي جدول مراجعة لامتحان يوم الاثنين.", "ابدأ بالمادة الأضعف اليوم، ودرّب على أسئلة سابقة غدًا. اجعل الأحد للمراجعة الخفيفة والنوم الكافي.", ("وأفضل وقت للمذاكرة؟", "اختر وقتك الذي تنتبه فيه أكثر، وثبّته قدر الإمكان بدل انتظار وقت مثالي.")),
+    ("learning_support", "b", "eg", "noun-verb-ar", "إيه الفرق بين الاسم والفعل؟", "الاسم بيسمّي شخص أو مكان أو حاجة أو معنى. والفعل بيمثّل حدث أو حالة، زي «يكتب» أو «يجلس»."),
+    ("productivity", "i", "eg", "task-order-ar", "أنا عندي مهام كتير ومش عارف أبدأ بإيه.", "اكتب المهام، وحدد اللي عنده موعد قريب أو تأثير كبير. ابدأ بمهمة واحدة في عشر دقايق."),
+    ("organization", "b", "ms", "photo-organisation-ar", "كيف أنظم صور العائلة على اللابتوب؟", "أنشئ مجلدات حسب السنة ثم المناسبة. سمِّ كل صورة بالتاريخ، واحتفظ بنسخة احتياطية واضحة."),
+    ("decision_support", "a", "eg", "bike-or-bus-ar", "أشترك بدراجة ولا أركب الأتوبيس في المشوار اليومي؟", "قارن الوقت والأمان والتكلفة والطقس. لو الطريق آمن والمواصلات منتظمة، الدراجة بتوفر، وإلا الأتوبيس أوفر راحة."),
+    ("creative_thinking", "i", "ms", "mystery-openers-ar", "اقترح ثلاث بدايات لقصة غموض.", "«المفتاح كان مقفولًا من الداخل.» «توقف كل ساعة عند منتصف الليل.» «كانت الرسالة موجهة لشخص توفي قبل سنوات.»"),
+])

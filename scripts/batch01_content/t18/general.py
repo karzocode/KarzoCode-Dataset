@@ -1,0 +1,30 @@
+"""25 original everyday-task rows for b01/t18."""
+from .._rows import make_scheduled_rows
+
+EXAMPLES = make_scheduled_rows("t18", "general", [
+    ("explanation", "shadow-length", "Why do shadows change length?", "Shadows change length as the Sun's position in the sky changes throughout the day.", ("Why are shadows longer in the morning?", "When the Sun is low, objects cast longer shadows because the light arrives at a shallow angle.")),
+    ("everyday_qa", "sticker-glass", "How do I remove a sticker from glass?", "Peel it slowly, then use warm soapy water and a little oil to remove the remaining adhesive."),
+    ("summarization", "concert-ticket", "Summarise: 'The concert starts at seven. Bring a ticket and arrive before doors close at six-thirty.'", "The concert starts at seven. Bring a ticket and arrive before doors close at six-thirty."),
+    ("writing_assistance", "move-thanks", "Write a short note thanking a friend for helping you move.", "Thanks for helping me move. Your time and effort made the day much easier."),
+    ("planning", "productive-sunday", "Plan a productive Sunday at home.", "Choose one household task, one learning task and one relaxing activity. Leave time to rest."),
+    ("learning_support", "preposition", "What is a preposition?", "A preposition shows a relationship between words, such as 'in', 'on' or 'under'.", ("Can it show time?", "Yes. 'At' and 'on' can describe times, as in 'at six' or 'on Monday'.")),
+    ("productivity", "phone-distraction", "How do I stop checking my phone constantly?", "Keep it out of reach during work and check it at set intervals. Turn off non-essential notifications."),
+    ("organization", "digital-notes", "How should I organise my digital notes?", "Create folders by topic and use consistent titles with dates for notes you revise often."),
+    ("decision_support", "quiet-flat", "Should I choose a quiet flat near a main road?", "Check noise at different times and ask about soundproofing. A quiet interior may matter more than the view."),
+    ("creative_thinking", "lost-dog-titles", "Suggest three titles for a story about a lost dog.", "The Collar in the Rain, A Small Adventure, and The Dog Beyond the Gate."),
+    ("concept_clarification", "variable", "What is a variable in programming?", "A variable is a named place that stores a value which can be read or changed during a program.", ("Can a variable change type?", "In some languages yes, but changing types can cause errors, so keep types consistent when possible.")),
+    ("explanation", "sea-night", "Why does the sea look darker at night?", "At night there is less sunlight reaching the water, so the sea appears darker and reflects less light."),
+    ("everyday_qa", "cut-flowers", "How do I keep cut flowers fresh?", "Trim the stems, change the water regularly, and keep the flowers away from direct heat."),
+    ("summarization", "book-club", "Summarise: 'The book club meets on Friday at five. Bring one book and a notebook.'", "The book club meets on Friday at five. Bring one book and a notebook."),
+    ("learning_support", "percentage-150", "What is 10% of 150?", "Multiply 150 by 0.10 to get 15."),
+    ("explanation", "cloud-formation-ar", "ليه السماء بتغيم؟", "الغيوم بتتشكل لما بخار الماء يتكثف في طبقات الجو الباردة ويكوّن قطرات صغيرة.", ("هل كل سحاب ممطر؟", "لا، بعض السحاب رقيق ولا ينزل مطر، والبعض الآخر سميك وينتج أمطارًا.")),
+    ("everyday_qa", "window-glass-ar", "كيف أنظف زجاج النافذة؟", "امسحها بقماش رطب ومادة تنظيف مناسبة، ثم جففها لمنع بقع المياه."),
+    ("summarization", "club-moved-ar", "لخّص: «الاجتماع انتقل للخميس السادسة. خد كارت العضوية.»", "الاجتماع انتقل للخميس السادسة. خد كارت العضوية."),
+    ("writing_assistance", "doctor-thanks-ar", "اكتب رسالة شكر قصيرة لطبيب على نصيحته.", "شكرًا لنصيحتك الواضحة. نصيحتك ساعدتني أفهم الخطوة التالية."),
+    ("planning", "dinner-prep-ar", "اعمل خطة تحضير عشاء بسيط.", "حضّر المكونات أولًا، واطبخ الطبق الرئيسي، ثم قدم السلطة.", ("أبدأ بإيه؟", "ابدأ بغسل المكونات وتقطيعها قبل الطبخ.")),
+    ("learning_support", "place-adverb-ar", "إيه ظرف المكان؟", "ظرف المكان يحدد مكان الحدث، زي «هنا» و«هناك» و«فوق»."),
+    ("productivity", "finish-task-ar", "إزاي أنهي مهمة قبل ما أبدأ أخرى؟", "خلّي قائمة قصيرة واخلص مهمة قبل إضافة مهمة جديدة. اكتب الأفكار الجديدة للمستقبل."),
+    ("organization", "project-papers-ar", "إزاي أنظم أوراق المشروع؟", "رتّبها حسب المرحلة والتاريخ، وخلّي نسخة نهائية واضحة لكل مستند."),
+    ("decision_support", "lift-flat-ar", "هل أختار شقة مع مصعد أو بدون؟", "فكر في عمرك وحالتك وحمل الأمتعة. المصعد بيقلل الجهد لو كان مضمون الصيانة."),
+    ("creative_thinking", "magic-library-titles-ar", "اقترح ثلاثة عناوين لقصة عن مكتبة سحرية.", "«المكتبة خلف الباب»، و«كتب تتكلم»، و«رفّ النجوم»."),
+])

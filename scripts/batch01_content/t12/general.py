@@ -1,0 +1,30 @@
+"""25 original everyday-task rows for b01/t12."""
+from .._rows import make_scheduled_rows
+
+EXAMPLES = make_scheduled_rows("t12", "general", [
+    ("explanation", "ice-floats", "Why does ice float on water?", "Ice is less dense than liquid water because its molecules form an open crystal structure.", ("Does that matter for lakes?", "Yes, floating ice insulates the surface and helps liquid water remain below.")),
+    ("everyday_qa", "laptop-heat", "My laptop gets hot while charging. Is that normal?", "Some warmth is normal, but excessive heat can damage components. Use a hard surface and stop if it becomes too hot."),
+    ("summarization", "clinic-hours", "Summarise: 'The clinic opens at eight. On Thursday it closes at two, and appointments require a referral.'", "The clinic opens at eight. On Thursday it closes at two, and appointments require a referral."),
+    ("writing_assistance", "reference-letter", "Write a brief reference for a reliable colleague.", "I can write a general reference highlighting reliability and teamwork, using only details you confirm."),
+    ("planning", "garden-cleanup", "Plan a one-hour garden cleanup.", "Spend fifteen minutes collecting rubbish, fifteen pruning, fifteen watering, and fifteen putting tools away."),
+    ("learning_support", "prefix-suffix", "What is a prefix?", "A prefix is a word part added before a root to change its meaning, as in 'unhappy'.", ("And a suffix?", "A suffix is added at the end, as in 'happiness'.")),
+    ("productivity", "meeting-prep", "How can I prepare for a meeting efficiently?", "Review the agenda, note your main point, and bring only the documents needed for the decision."),
+    ("organization", "digital-receipts", "How do I organise digital receipts?", "Sort them by year and category, and give each file a consistent name with the date and merchant."),
+    ("decision_support", "small-flat", "Is a small flat with a garden better than a large flat without one?", "It depends on how you use your space. A garden can add value if you use it; otherwise the larger interior may be better."),
+    ("creative_thinking", "board-game", "Invent a simple board game for two players.", "Move a token around a path, collect tokens of different colours, and win by completing a set of three."),
+    ("concept_clarification", "gravity", "What is gravity?", "Gravity is the attraction between masses. It keeps objects falling toward Earth and holds planets in orbit.", ("Does it have a limit?", "Its influence weakens with distance, but it never completely disappears.")),
+    ("explanation", "wind", "Why does wind blow?", "Air moves from areas of higher pressure toward lower pressure, with temperature and terrain influencing the flow."),
+    ("everyday_qa", "sofa-cleaning", "How often should I clean a sofa?", "Vacuum it weekly and clean spills promptly. Follow the fabric's care label for deeper cleaning."),
+    ("summarization", "library-event", "Summarise: 'The author visit is on Tuesday at six. Tickets are free but must be reserved online.'", "The author visit is on Tuesday at six. Tickets are free but must be reserved online."),
+    ("learning_support", "equation", "How do I solve x + 7 = 12?", "Subtract 7 from both sides, so x equals 5."),
+    ("explanation", "ice-floats-ar", "ليه الثلج بيطفو على المية؟", "الثلج أقل كثافة من المية السائلة لأن جزيئاته بتشكل بنية بلورية مفتوحة.", ("ده مهم للبحيرات؟", "أيوه، الثلج الطافي بيعزل السطح ويساعد المية السائلة تبقي تحته.")),
+    ("everyday_qa", "laptop-heat-ar", "لابتوبي بيسخن وأنا بشحنه، ده طبيعي؟", "الدفء المعتدل طبيعي، لكن السخونة الزائدة بتضر المكونات. استخدم سطحًا صلبًا واوقف لو حرارته زادت."),
+    ("summarization", "clinic-hours-ar", "لخّص: «العيادة تفتح الثامنة. الخميس تقفل الثانية، والمواعيد تحتاج تحويل.»", "العيادة تفتح الثامنة. الخميس تقفل الثانية، والمواعيد تحتاج تحويل."),
+    ("writing_assistance", "reference-letter-ar", "اكتب توصية قصيرة لزميل موثوق.", "أقدر أكتب توصية عامة تبرز الاعتمادية والعمل الجماعي، باستخدام التفاصيل التي تؤكدها فقط."),
+    ("planning", "garden-cleanup-ar", "اعمل خطة لتنظيف الحديقة في ساعة.", "خصّص ربع ساعة لجمع القمامة، وربع للتقليم، وربع للسقاية، وربع لترتيب الأدوات.", ("أبدأ بإيه لو الوقت قصير؟", "ابدأ بالقمامة والمسارات التي تعيق الحركة، وأجل باقي المهام.")),
+    ("learning_support", "prefix-ar", "إيه البادئة في الكلمة؟", "البادئة جزء يضاف في أول الكلمة لتغيير معناها، زي «غير» في «غير سعيد»."),
+    ("productivity", "meeting-prep-ar", "إزاي أجهز لاجتماع بكفاءة؟", "راجع جدول الأعمال، سجل نقطتك الأساسية، وحضر المستندات اللازمة للقرار فقط."),
+    ("organization", "digital-receipts-ar", "إزاي أنظم الإيصالات الرقمية؟", "رتّبها حسب السنة والتصنيف، وسمِّ كل ملف بشكل ثابت مع التاريخ والتاجر."),
+    ("decision_support", "small-flat-ar", "شقة صغيرة بحديقة أفضل من كبيرة بلا حديقة؟", "حسب استخدامك للمساحة. الحديقة مفيدة لو تستخدمها، وإلا المساحة الكبيرة داخلية أفضل."),
+    ("creative_thinking", "board-game-ar", "اخترع لعبة لوحية بسيطة لشخصين.", "حرّك قطعة على مسار، واجمع قطعًا بألوان مختلفة، والفائز من يكمل مجموعة من ثلاثة."),
+])

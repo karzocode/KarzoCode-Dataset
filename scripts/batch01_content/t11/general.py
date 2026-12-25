@@ -1,0 +1,30 @@
+"""25 original everyday-task rows for b01/t11."""
+from .._rows import make_scheduled_rows
+
+EXAMPLES = make_scheduled_rows("t11", "general", [
+    ("explanation", "compost-soil", "Why does compost turn into soil?", "Microorganisms break down plant and food scraps into simpler material. Over time, the mixture becomes humus-rich compost.", ("Does it need sunlight?", "It needs air and moisture more than direct sunlight; a shaded compost bin works well.")),
+    ("everyday_qa", "umbrella-storage", "How should I store an umbrella?", "Dry it fully before closing it, then keep it in a dry place. A damp umbrella can develop a musty smell."),
+    ("summarization", "train-notice", "Summarise: 'The north train leaves at 08:10. Passengers should board at platform two. The service is delayed by ten minutes.'", "The north train is delayed ten minutes and leaves at 08:10 from platform two."),
+    ("writing_assistance", "welcome-message", "Write a warm welcome message for new volunteers.", "Welcome to the team! We're glad you're here and look forward to working with you."),
+    ("planning", "weekend-trip", "Plan a relaxed weekend trip with a short budget.", "Choose one nearby destination, book transport early, and reserve one free afternoon. Keep the budget for food and a small activity."),
+    ("learning_support", "synonym", "What is a synonym?", "A synonym is a word with a similar meaning to another word, such as 'happy' and 'glad'.", ("Are antonyms opposites?", "Yes. Antonyms express opposite meanings, such as 'hot' and 'cold'.")),
+    ("productivity", "inbox-zero", "My inbox is overwhelming. Where do I start?", "Sort messages into reply, delegate, archive and later. Handle the short replies first so the list becomes manageable."),
+    ("organization", "notebooks", "How can I keep my study notebooks organised?", "Use one notebook per subject and number the pages. Add a contents page at the front for quick review."),
+    ("decision_support", "apartment-floor", "Is a higher apartment floor always better?", "Not always. Consider lift access, noise, safety and your budget as well as the view."),
+    ("creative_thinking", "garden-names", "Suggest three names for a community garden.", "The Shared Patch, Sunlight Square, and The Neighbourhood Garden."),
+    ("concept_clarification", "photosynthesis", "What does photosynthesis do for a plant?", "Photosynthesis uses light energy to make glucose from carbon dioxide and water, releasing oxygen in the process.", ("Does a plant need darkness?", "It needs a dark period for normal rhythms, but it does not photosynthesise without light.")),
+    ("explanation", "moon-phases", "Why does the moon change shape?", "The moon does not change shape; we see different portions of its sunlit half as it orbits Earth."),
+    ("everyday_qa", "herb-storage", "How do I keep fresh herbs from wilting?", "Trim the stems, place them in a jar with a little water, cover loosely, and refrigerate."),
+    ("summarization", "workshop-change", "Summarise: 'The workshop moves to room B on Friday. Bring your own notebook. Refreshments will be provided.'", "The Friday workshop moves to room B. Bring a notebook; refreshments are provided."),
+    ("learning_support", "ratio", "How do I simplify the ratio 12:18?", "Divide both numbers by their greatest common divisor, six. The simplified ratio is 2:3."),
+    ("explanation", "tree-shadows-ar", "ليه ظل الشجرة بيقع على الأرض؟", "لأن الشجرة بتحجب جزء من ضوء الشمس، فالمنطقة اللي وراها بتاخد ضوء أقل وتظهر أظلم.", ("والظل بيبقى طويل إمتى؟", "لما الشمس تكون قريبة من الأفق، والظل بيبقى بعيد عنها.")),
+    ("everyday_qa", "bedding-wash-ar", "كل كام يوم أغير شراشف السرير؟", "يفضل كل أسبوعين تقريبًا، أو أسرع لو فيه حساسية أو عرق كثير. اتبع تعليمات الغسيل."),
+    ("summarization", "workshop-notice-ar", "لخّص: «الورشة هتنتقل لغرفة ب يوم الجمعة. خد دفتر معك. هتوفر مشروبات.»", "الورشة هتنتقل لغرفة ب يوم الجمعة. خد دفتر معك، وسيتم توفير المشروبات."),
+    ("writing_assistance", "volunteer-welcome-ar", "اكتب رسالة ترحيب دافئة للمتطوعين الجدد.", "أهلًا بكم في الفريق! سعيدون بوجودكم ونتطلع للعمل معكم."),
+    ("planning", "nile-trip-ar", "اعمل خطة رحلة نيل هادية نهاية الأسبوع بميزانية قصيرة.", "اختر مكانًا قريبًا، واحجز المواصلات مقدمًا، واترك نصف يوم حر. وزّع الميزانية على الأكل ونشاط بسيط.", ("أفضل وقت للحجز؟", "ابدأ الحجز قبل الرحلة بفترة كافية، خصوصًا لو الحجز في مكان مشهور، تأكد من مواعيده وسياسة الإلغاء قبل السفر.")),
+    ("learning_support", "synonym-ar", "إيه معنى المرادف؟", "المرادف كلمة لها معنى قريب من كلمة أخرى، زي «سعيد» و«فرحان»."),
+    ("productivity", "inbox-ar", "إيميلي مليان رسايل ومش عارف أبدأ إزاي.", "صنّف الرسايل: ترد، تفوّض، أرشفة، ولاحقًا. ابدأ بالردود القصيرة عشان القائمة تتنظم."),
+    ("organization", "notebooks-ar", "إزاي أرتب دفاتر المذاكرة؟", "خلي دفتر لكل مادة ورقم الصفحات، واجعل صفحة محتويات في الأول للرجوع السريع."),
+    ("decision_support", "apartment-floor-ar", "الدور الأعلى في الشقة دايمًا أفضل؟", "مش دايمًا. قارن المصعد والأمان والضوضاء والميزانية مع الإطلالة."),
+    ("creative_thinking", "garden-names-ar", "اقترح ثلاثة أسماء لحديقة مجتمعية.", "«الحديقة المشتركة»، و«ميدان الشمس»، و«حديقة الجيران»."),
+])

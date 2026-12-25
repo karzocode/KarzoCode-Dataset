@@ -1,0 +1,30 @@
+"""25 original everyday-task rows for b01/t19."""
+from .._rows import make_scheduled_rows
+
+EXAMPLES = make_scheduled_rows("t19", "general", [
+    ("explanation", "moon-horizon", "Why does the moon look bigger near the horizon?", "It can look larger near the horizon because of the moon illusion, a perceptual effect rather than a physical change.", ("Is the moon actually bigger?", "No, its apparent size changes with perception; the physical size stays essentially the same.")),
+    ("everyday_qa", "wine-stain", "How do I remove a wine stain from fabric?", "Blot the stain quickly, rinse with cold water, and use a fabric-safe stain remover according to its label."),
+    ("summarization", "seminar-registration", "Summarise: 'The seminar starts at ten. Bring a notebook and register at the desk before nine-thirty.'", "The seminar starts at 10; bring a notebook and register before 9:30."),
+    ("writing_assistance", "draft-thanks", "Write a short note thanking a colleague for reviewing your draft.", "Thanks for reviewing my draft. Your feedback made the final version much clearer."),
+    ("planning", "sunday-reset", "Plan a simple Sunday reset.", "Tidy one room, review your calendar and prepare clothes for Monday. Leave time to relax."),
+    ("learning_support", "article", "What is an article in English?", "An article is a word such as 'a', 'an' or 'the' that introduces a noun and indicates whether it is specific.", ("Can 'the' refer to something specific?", "Yes. 'The book' usually refers to a particular book known to the reader.")),
+    ("productivity", "report-procrastination", "How do I avoid procrastinating on a report?", "Write the first rough paragraph without editing it, then set a short timer for the next section."),
+    ("organization", "research-references", "How should I organise my research references?", "Use one reference manager, tag sources by topic, and keep a short note on why each source matters."),
+    ("decision_support", "balcony-flat", "Should I choose a flat with a balcony or more indoor space?", "Consider how often you use outdoor space and the climate. A balcony is useful if you enjoy it; otherwise indoor space may be better."),
+    ("creative_thinking", "time-machine-titles", "Suggest three titles for a story about a time machine.", "The Last Tuesday, A Clockwork Journey, and The Machine That Waited."),
+    ("concept_clarification", "api", "What is an API in simple terms?", "An API is a set of rules that lets one program request something from another program.", ("Does an API need the internet?", "Not necessarily. It can work between programs on the same machine or local network.")),
+    ("explanation", "echoes", "Why do we hear echoes?", "An echo is sound reflecting off a surface and returning to your ears after a delay."),
+    ("everyday_qa", "stale-bread", "How do I keep bread from getting stale?", "Store it in an airtight container at room temperature, or freeze slices for longer storage."),
+    ("summarization", "language-exchange", "Summarise: 'The language exchange meets on Thursday at six. Bring a notebook and your ID.'", "Thursday at 6; bring a notebook and your ID."),
+    ("learning_support", "percentage-250", "What is 20% of 250?", "Multiply 250 by 0.20 to get 50."),
+    ("explanation", "noon-shadow-ar", "ليه الظل بيختفي وقت الظهر؟", "وقت الظهر الشمس تكون قريبة من فوق، فالظل بيقع مباشرة تحت الشيء ويبدو قصير جدًا.", ("هل الظل بيختفي تمامًا؟", "لا، بيبقى قصير جدًا لكنه موجود إذا كان فيه جسم بيحجب الضوء.")),
+    ("everyday_qa", "coffee-cup-ar", "كيف أزيل بقع القهوة من الفنجان؟", "اغسل الفنجان فورًا بماء دافئ وصابون، وكرّر الغسل لو بقيت بقعة."),
+    ("summarization", "book-fair-ar", "لخّص: «معرض الكتب يفتح العاشرة. الدخول مجاني والتسجيل إلزامي عند الباب.»", "المعرض يفتح العاشرة، والدخول مجاني بعد التسجيل عند الباب."),
+    ("writing_assistance", "friend-advice-ar", "اكتب رسالة شكر قصيرة لصديق على نصيحته.", "شكرًا لنصيحتك. نصيحتك ساعدتني أتخذ قرارًا أفضل."),
+    ("planning", "food-week-ar", "اعمل خطة أسبوع طعام بسيط.", "اختر وجبتين للمطبخ ووزّع الخضار على الأيام. حضّر المكونات مرة واحدة لتوفير الوقت.", ("أبدأ بإيه؟", "ابدأ بقائمة المكونات وتجهيزها قبل الطهي.")),
+    ("learning_support", "time-adverb-ar", "إيه الظرف الزمني؟", "الظرف الزمني يحدد وقت الحدث، زي «الآن» و«غدًا» و«أمس»."),
+    ("productivity", "project-tasks-ar", "إزاي أرتب مهام المشروع؟", "اكتب الناتج المطلوب لكل مهمة وحدد موعدها، وابدأ بالمهمة الأقرب للموعد."),
+    ("organization", "project-files-ar", "إزاي أنظم ملفات المشروع؟", "رتّبها حسب المرحلة والتاريخ، وخلّي فهرس قصير يربط كل ملف بمصدره."),
+    ("decision_support", "ground-floor-ar", "هل أختار شقة في دور أرضي أو علوي؟", "فكر في الأمان والمصعد والإطلالة والضوضاء. الدور الأرضي أسهل للحركة، والعلو قد يوفر هدوءًا."),
+    ("creative_thinking", "night-train-titles-ar", "اقترح ثلاثة عناوين لقصة عن قطار ليلي.", "«القطار الأخير»، و«محطة بلا نهاية»، و«رحلة في الظلام»."),
+])

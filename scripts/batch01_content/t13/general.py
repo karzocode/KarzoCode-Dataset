@@ -1,0 +1,30 @@
+"""25 original everyday-task rows for b01/t13."""
+from .._rows import make_scheduled_rows
+
+EXAMPLES = make_scheduled_rows("t13", "general", [
+    ("explanation", "autumn-leaves", "Why do leaves change colour in autumn?", "Shorter days and cooler temperatures reduce chlorophyll, revealing other pigments.", ("Does every tree do it?", "No, timing and colour depend on the species and local weather.")),
+    ("everyday_qa", "microwave-heat", "Why does food get hot in a microwave?", "Microwaves make water molecules vibrate, transferring energy to the food as heat."),
+    ("summarization", "museum-hours", "Summarise: 'The museum opens at ten. On Monday it is closed, and tickets are sold at the entrance.'", "The museum opens at ten and is closed on Monday. Tickets are sold at the entrance."),
+    ("writing_assistance", "mentor-thanks", "Write a brief thank-you message for a mentor.", "Thank you for your guidance and encouragement. Your advice helped me move forward with confidence."),
+    ("planning", "moving-day", "Plan my moving day with three priorities.", "Keep documents and essentials together, confirm the transport time, and do a final check before leaving."),
+    ("learning_support", "plural-nouns", "What makes a plural noun?", "A plural noun refers to more than one person, place, thing or idea, often by changing its ending.", ("Are there exceptions?", "Yes. Some nouns change internally or have irregular plural forms.")),
+    ("productivity", "study-breaks", "How should I plan study breaks?", "Work for twenty-five minutes, then take a five-minute break. Stand, stretch, and avoid checking social media."),
+    ("organization", "home-bookshelf", "How should I organise a home bookshelf?", "Group books by subject or author, and leave a little space so new books fit without crowding."),
+    ("decision_support", "city-apartment", "Should I choose a city apartment or a house outside town?", "Compare commute, costs, space and your social needs. A city flat may save travel time; a house may offer more space."),
+    ("creative_thinking", "lost-key-titles", "Suggest three titles for a story about a lost key.", "The Key Beyond the Door, A Small Mystery, and The Missing Brass Key."),
+    ("concept_clarification", "entropy", "What does entropy mean in simple terms?", "Entropy describes how spread out energy or disorder is in a system. In everyday terms, it often relates to increasing disorder.", ("Is disorder always bad?", "No. Disorder is a physical concept, not a moral judgement.")),
+    ("explanation", "night-rainbow", "Can a rainbow appear at night?", "It can appear under artificial light or moonlight, but the conditions are much rarer than with sunlight."),
+    ("everyday_qa", "fridge-odour", "How do I remove a smell from the fridge?", "Remove spoiled food, wash the shelves, and place an open box of baking soda inside to absorb odours."),
+    ("summarization", "conference-schedule", "Summarise: 'The keynote starts at nine. Lunch is at one, and the closing talk is at four.'", "The keynote starts at nine, lunch is at one, and the closing talk is at four."),
+    ("learning_support", "average", "How do I find the average of 4, 8 and 12?", "Add them to get 24, then divide by 3. The average is 8."),
+    ("explanation", "autumn-leaves-ar", "ليه أوراق الشجر بتغير لونها في الخريف؟", "الأيام الأقصر والجو الأبرد بيقللا الكلوروفيل، فتبقى الصبغات التانية ظاهرة.", ("كل الشجر بيعمل كده؟", "لا، التوقيت واللون بيختلفوا حسب النوع والطقس.")),
+    ("everyday_qa", "microwave-heat-ar", "ليه الأكل بيسخن في الميكروويف؟", "الموجات بتخلي جزيئات المية تهتز وتنقل الطاقة للأكل على شكل حرارة."),
+    ("summarization", "museum-hours-ar", "لخّص: «المتحف يفتح العاشرة. يوم الاثنين مقفول، والتذاكر تباع عند المدخل.»", "المتحف يفتح العاشرة ومقفول يوم الاثنين. التذاكر تباع عند المدخل."),
+    ("writing_assistance", "mentor-thanks-ar", "اكتب رسالة شكر قصيرة لمرشد.", "شكرًا لإرشادك وتشجيعك. نصيحتك ساعدتني أتقدم بثقة."),
+    ("planning", "moving-day-ar", "اعمل خطة ليوم النقل بأولويات ثلاث.", "خلّي المستندات والضروريات معك، أكد وقت النقل، وراجع المكان قبل ما تسيبه.", ("أهم حاجة إيه؟", "المستندات والضروريات، لأنها أصعب في الاستبدال لو ضاعت.")),
+    ("learning_support", "plural-noun-ar", "إيه اللي بيعمل جمع الاسم؟", "جمع الاسم بيشير لأكثر من شخص أو مكان أو حاجة، وغالبًا بتغيير النهاية."),
+    ("productivity", "study-breaks-ar", "إزاي أخطط استراحات المذاكرة؟", "ذاكر 25 دقيقة ثم خذ استراحة 5 دقايق. قف وتمدد وبلاش تصفح السوشيال ميديا."),
+    ("organization", "bookshelf-ar", "إزاي أرتب رف الكتب في البيت؟", "صنّف الكتب حسب الموضوع أو الكاتب، وسيب مساحة صغيرة للكتب الجديدة."),
+    ("decision_support", "city-house-ar", "شقة في المدينة أفضل ولا بيت خارجها؟", "قارن المشوار والتكلفة والمساحة واحتياجك الاجتماعي. الشقة بتوفر وقت، والبيت بيقدم مساحة."),
+    ("creative_thinking", "lost-key-title-ar", "اقترح ثلاثة عناوين لقصة عن مفتاح ضائع.", "«المفتاح وراء الباب»، و«لغز صغير»، و«المفتاح النحاسي المفقود»."),
+])

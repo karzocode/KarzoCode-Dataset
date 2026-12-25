@@ -1,0 +1,30 @@
+"""25 original everyday-task rows for b01/t14."""
+from .._rows import make_scheduled_rows
+
+EXAMPLES = make_scheduled_rows("t14", "general", [
+    ("explanation", "twinkling-stars", "Why do stars twinkle?", "Their light is bent by moving air in Earth's atmosphere, making the points seem to flicker.", ("Do planets twinkle too?", "Planets usually look steadier because they appear as small discs rather than points.")),
+    ("everyday_qa", "shoe-odour", "How can I reduce shoe odour?", "Let shoes dry completely, remove insoles for washing, and use breathable storage."),
+    ("summarization", "doctor-appointment", "Summarise: 'Your appointment is on Tuesday at 10. Bring your insurance card and arrive fifteen minutes early.'", "Your appointment is Tuesday at 10. Bring your insurance card and arrive fifteen minutes early."),
+    ("writing_assistance", "missed-call-text", "Write a short text apologising for missing a call.", "Sorry I missed your call. I'll call you back when I'm free."),
+    ("planning", "study-week", "Plan a week of study with two subjects.", "Alternate the subjects each day, practise questions in the second half, and keep one day for light review."),
+    ("learning_support", "adjective", "What is an adjective?", "An adjective describes a noun, such as 'blue' in 'a blue cup'.", ("Can an adjective come after a noun?", "Yes, in phrases like 'the cup blue' in some languages, though English usually places it before.")),
+    ("productivity", "productive-morning", "Help me plan a productive morning.", "Choose one important task, do it before checking messages, and take a short break halfway."),
+    ("organization", "recipe-cards", "How should I organise recipe cards?", "Sort them by course or cuisine, and mark the ones you actually make with a note."),
+    ("decision_support", "car-public-transport", "Is buying a car better than public transport?", "Compare parking, fuel, insurance and travel time. Public transport may be cheaper if your route is well served."),
+    ("creative_thinking", "party-game", "Suggest a simple party game for adults.", "Try 'two truths and a lie': each person shares three statements and the group guesses the false one."),
+    ("concept_clarification", "democracy", "What is democracy in simple terms?", "Democracy is a system where people choose representatives or make decisions through voting.", ("Does everyone vote on everything?", "No. Many democracies use elected representatives for day-to-day decisions.")),
+    ("explanation", "night-sky", "Why is the night sky dark?", "Earth blocks the Sun's light on the night side, and distant stars provide much less illumination."),
+    ("everyday_qa", "water-bottle", "How often should I clean a water bottle?", "Wash it with hot soapy water after each use, especially if it held flavoured drinks."),
+    ("summarization", "concert-notice", "Summarise: 'The concert starts at seven. Doors open at six, and bags must be cleared at entry.'", "The concert starts at seven. Doors open at six, and bags must be cleared at entry."),
+    ("learning_support", "fraction", "How do I compare 1/2 and 2/3?", "Use a common denominator of six: 1/2 is 3/6 and 2/3 is 4/6, so 2/3 is larger."),
+    ("explanation", "twinkling-stars-ar", "ليه النجوم بترمش؟", "ضوؤها بيتغير وهو مار بجو الأرض المتحرك، فالنقطة بتبدو إنها ترمش.", ("الكواكب بترمش كمان؟", "الكواكب عادة بتبدو ثابتة لأنها بتظهر أقراص صغيرة مش نقاط.")),
+    ("everyday_qa", "shoe-odour-ar", "إزاي أقلل ريحة الحذاء؟", "سيب الحذاء يجف تمامًا، واطلّع النعل الداخلي للغسيل، وحطهم في مكان فيه تهوية."),
+    ("summarization", "doctor-appointment-ar", "لخّص: «موعدك الثلاثاء العاشرة. خد كارت التأمين ووصل قبل الموعد بربع ساعة.»", "موعدك الثلاثاء العاشرة. خد كارت التأمين ووصل قبل الموعد بربع ساعة."),
+    ("writing_assistance", "missed-call-text-ar", "اكتب رسالة قصيرة أعتذر فيها عن عدم الرد على مكالمة.", "آسف لفوات المكالمة. هرد عليك لما أكون فاضى."),
+    ("planning", "study-week-ar", "اعمل خطة أسبوع مذاكرة لمادتين.", "بدّل بين المادتين كل يوم، ودرّب على الأسئلة في آخر اليوم، وخلّي يوم للمراجعة الخفيفة.", ("أفضل تقسيم للوقت؟", "خصص نصف الوقت للفهم ونصفه للتدريب على الأسئلة.")),
+    ("learning_support", "adjective-ar", "إيه الصفة في الجملة؟", "الصفة بتصف الاسم، زي «أزرق» في «كوب أزرق»."),
+    ("productivity", "productive-morning-ar", "ساعدني أخطط لصباح منتج.", "اختر مهمة مهمة واحدة، واعملها قبل ما تفتح الرسايل، وخد استراحة قصيرة في النص."),
+    ("organization", "recipe-cards-ar", "إزاي أنظم كروت الوصفات؟", "رتّبها حسب الطبق أو المطبخ، وعلّم الكروت اللي جربتها بملاحظة."),
+    ("decision_support", "car-transport-ar", "شراء سيارة أفضل من المواصلات العامة؟", "قارن موقف السيارات والوقود والتأمين ووقت السفر. المواصلات العامة أوفر لو المسار مؤمن."),
+    ("creative_thinking", "party-game-ar", "اقترح لعبة بسيطة للبالغين في مناسبة.", "جرّب «حقيقتين وكذبة»: كل شخص يقول ثلاث جمل والمجموعة تخمن الكذبة."),
+])
