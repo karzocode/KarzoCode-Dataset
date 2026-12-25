@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T09:59:07Z",
+    "generated_at": "2026-12-25T19:07:42Z",
     "input": "data/reviewed/batch_01/b01_t01.jsonl",
     "stage": "batch",
     "records": 100,
     "node_available": true,
     "protected_term_list_loaded": 0,
-    "duration_sec": 0.23,
-    "command": "python3 scripts/validate.py --input data/reviewed/batch_01/b01_t01.jsonl --stage batch"
+    "duration_sec": 0.27,
+    "command": "python3 scripts/validate.py --input /home/user/KarzoCode-Dataset/data/reviewed/batch_01/b01_t01.jsonl --stage batch"
   },
   "summary": {
     "errors": 0,

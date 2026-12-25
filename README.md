@@ -6,13 +6,14 @@ the project's own model.
 
 This repository holds the dataset specification, the validation pipeline, the pilot
 data, and the training/evaluation preparation. It does **not** hold 50,000 examples
-yet: it holds a 103-example pilot, 300 Batch 01 records and 200 Batch 02 records,
+yet: it holds a 103-example pilot, 600 Batch 01 records and 200 Batch 02 records,
 plus the tooling that validates and gates further tranches.
 
-> **Current status (2026-12-24):** 603 records exist: 103 pilot + 300 Batch 01
-> foundations + 200 Batch 02 programming/software examples. The latest 200 pass
-> strict validation (0 errors, 0 warnings); all 127 code examples pass executable
-> author-owned smoke tests. The combined duplicate gate finds 0 clusters.
+> **Current status (2026-12-25):** 903 records exist: 103 pilot + 600 Batch 01
+> foundations + 200 Batch 02 programming/software examples. Batch 01 t04–t06 (300)
+> pass strict validation (0 errors, 0 warnings). The combined duplicate gate over all
+> 903 reviewed records finds 0 clusters. Earlier: all 127 code examples pass executable
+> author-owned smoke tests.
 > `reviewed` means automated checks + author self-review, not external human
 > approval. Batches 03–05 are not started. See `docs/BATCH02_PLAN.md` and
 > `reports/batch02_report.md`. No model training or capability benchmark was run.
@@ -98,6 +99,7 @@ shaped for voice, format, refusal discipline, dialect and reliable small-scope t
 | Batch 01, tranche t01 (identity, personality, general, bilingual) | `data/reviewed/batch_01/b01_t01.jsonl` | 100 |
 | Batch 01, tranche t02 (same category allocation; new scenarios) | `data/reviewed/batch_01/b01_t02.jsonl` | 100 |
 | Batch 01, tranche t03 (new scenarios; exact difficulty quota) | `data/reviewed/batch_01/b01_t03.jsonl` | 100 |
+| Batch 01, tranches t04–t06 (same allocation; new scenarios) | `data/reviewed/batch_01/b01_t04.jsonl` … `b01_t06.jsonl` | 300 |
 | Batch 02, tranches t01–t02 (180 programming + 20 engineering) | `data/reviewed/batch_02/b02_t01.jsonl`, `b02_t02.jsonl` | 200 |
 | Content seeds | `scripts/pilot_content/`, `scripts/batch01_content/`, `scripts/batch02_content/` | — |
 
@@ -176,7 +178,7 @@ copied. Any future documentation-derived or licensed data must record a
 
 ## Next step
 
-Review the pilot, three Batch 01 tranches and two Batch 02 tranches before human
-approval or final splitting. The next unauthored slices are b01/t04 and b02/t03;
-9,700 records remain in Batch 01 and 9,800 in Batch 02. The latest request authorises
+Review the pilot, six Batch 01 tranches and two Batch 02 tranches before human
+approval or final splitting. The next unauthored slices are b01/t07 and b02/t03;
+9,400 records remain in Batch 01 and 9,800 in Batch 02. The latest request authorises
 these 200 programming-core examples, not generation of all remaining batches.

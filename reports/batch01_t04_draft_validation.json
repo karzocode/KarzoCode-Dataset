@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "generated_at": "2026-12-25T19:07:23Z",
+    "input": "data/raw/batch_01/b01_t04.jsonl",
+    "stage": "batch",
+    "records": 100,
+    "node_available": true,
+    "protected_term_list_loaded": 0,
+    "duration_sec": 0.1,
+    "command": "python3 scripts/validate.py --input data/raw/batch_01/b01_t04.jsonl --stage batch"
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 4,
+    "passed": true
+  },
+  "counts_by_check": {
+    "security": {
+      "error": 0,
+      "warning": 0,
+      "info": 4
+    }
+  },
+  "distribution": {
+    "records": 100,
+    "category_counts": {
+      "bilingual": 15,
+      "general": 25,
+      "identity": 25,
+      "personality": 35
+    },
+    "category_pct": {
+      "bilingual": 15.0,
+      "general": 25.0,
+      "identity": 25.0,
+      "personality": 35.0
+    },
+    "language_counts": {
+      "ar": 40,
+      "en": 60
+    },
+    "language_pct": {
+      "ar": 40.0,
+      "en": 60.0
+    },
+    "difficulty_counts": {
+      "advanced": 25,
+      "beginner": 31,
+      "intermediate": 44
+    },
+    "style_counts": {
+      "analytical": 8,
+      "conversational": 81,
+      "creative": 6,
+      "instructional": 5
+    },
+    "dialect_counts": {
+      "egyptian": 21,
+      "mixed": 6,
+      "msa": 13
+    },
+    "multi_turn": 21,
+    "with_code": 0,
+    "requires_tool": 0,
+    "security_high": 0,
+    "quality_status": {
+      "draft": 100
+    },
+    "est_tokens_total": 6721,
+    "est_tokens_avg": 67.2
+  },
+  "duplicates": {
+    "total_records": 100,
+    "mode": "exhaustive",
+    "thresholds": {
+      "near_dup": 0.9,
+      "semantic": 0.82,
+      "shingle_size": 5
+    },
+    "exact_duplicate_records": 0,
+    "normalized_duplicate_records": 0,
+    "exact_groups": [],
+    "normalized_groups": [],
+    "near_duplicate_pairs": [],
+    "semantic_pairs": [],
+    "clusters": [],
+    "cluster_count": 0,
+    "records_in_clusters": 0,
+    "by_category": {
+      "bilingual": {
+        "records": 15,
+        "in_cluster": 0
+      },
+      "general": {
+        "records": 25,
+        "in_cluster": 0
+      },
+      "identity": {
+        "records": 25,
+        "in_cluster": 0
+      },
+      "personality": {
+        "records": 35,
+        "in_cluster": 0
+      }
+    },
+    "duplicate_rate": 0.0
+  },
+  "findings": [
+    {
+      "check": "security",
+      "severity": "info",
+      "message": "refusal language in a record with no security relevance — check for over-refusal",
+      "id": "kc-b01-t04-pers-0008",
+      "line": 33
+    },
+    {
+      "check": "security",
+      "severity": "info",
+      "message": "refusal language in a record with no security relevance — check for over-refusal",
+      "id": "kc-b01-t04-pers-0013",
+      "line": 38
+    },
+    {
+      "check": "security",
+      "severity": "info",
+      "message": "refusal language in a record with no security relevance — check for over-refusal",
+      "id": "kc-b01-t04-pers-0019",
+      "line": 44
+    },
+    {
+      "check": "security",
+      "severity": "info",
+      "message": "refusal language in a record with no security relevance — check for over-refusal",
+      "id": "kc-b01-t04-pers-0020",
+      "line": 45
+    }
+  ]
+}
