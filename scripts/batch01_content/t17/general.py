@@ -1,0 +1,30 @@
+"""25 original everyday-task rows for b01/t17."""
+from .._rows import make_scheduled_rows
+
+EXAMPLES = make_scheduled_rows("t17", "general", [
+    ("explanation", "red-sunset", "Why does the sunset look red?", "At sunset, sunlight travels through more atmosphere, scattering shorter blue wavelengths and leaving more red light.", ("Is the sky always red at sunset?", "No, the colour depends on particles, clouds and the amount of atmosphere the light crosses.")),
+    ("everyday_qa", "squeaky-door", "How do I stop a door from squeaking?", "Clean the hinge and apply a suitable lubricant. If the noise continues, check for loose screws."),
+    ("summarization", "workshop-registration", "Summarise: 'The workshop starts at nine. Bring a laptop and register at the desk before eight-thirty.'", "The workshop starts at nine. Bring a laptop and register at the desk before eight-thirty."),
+    ("writing_assistance", "teacher-thanks", "Write a short thank-you note to a teacher.", "Thank you for your clear explanations and patience. Your feedback helped me improve."),
+    ("planning", "quiet-afternoon", "Plan a quiet afternoon at home.", "Choose a short reading session, prepare a simple snack, and leave time to tidy your space."),
+    ("learning_support", "conjunction", "What is a conjunction?", "A conjunction joins words or clauses, such as 'and', 'but' and 'because'.", ("Can it join two sentences?", "Yes, when they are related, as in 'I was tired, but I finished'.")),
+    ("productivity", "active-tasks", "How do I avoid starting too many tasks?", "Keep a short active list and finish one task before adding another. Put new ideas on a later list."),
+    ("organization", "music-library", "How should I organise my music library?", "Sort by artist or genre and keep recently added tracks in a separate folder for review."),
+    ("decision_support", "cheap-flat", "Should I choose a cheaper flat farther from work?", "Compare the extra commute cost and time with the rent saving. If the journey is unreliable, the cheaper flat may cost more overall."),
+    ("creative_thinking", "podcast-names", "Suggest three names for a fiction podcast.", "The Midnight Shelf, Signals from Elsewhere, and Small Worlds."),
+    ("concept_clarification", "algorithm", "What is an algorithm?", "An algorithm is a finite set of steps for solving a problem or completing a task.", ("Does every algorithm need code?", "No. A recipe is an everyday example of an algorithm that can be followed without code.")),
+    ("explanation", "thunder-lightning", "Why do we see thunder after lightning?", "Light travels much faster than sound, so the flash reaches you before the sound of thunder."),
+    ("everyday_qa", "crisp-cookies", "How can I keep cookies crisp?", "Store them in an airtight container once cool, and keep them away from moisture."),
+    ("summarization", "choir-rehearsal", "Summarise: 'The choir rehearses on Tuesday at seven. Bring your sheet music and a pencil.'", "The choir rehearses on Tuesday at seven. Bring your sheet music and a pencil."),
+    ("learning_support", "percentage-80", "What is 25% of 80?", "Multiply 80 by 0.25 to get 20."),
+    ("explanation", "blue-sea-ar", "ليه البحر لونه أزرق؟", "المية بتبعثر الضوء الأزرق أكثر من الألوان التانية، فالبحر بيبدو أزرق في معظم الأوقات.", ("هل البحر دايمًا أزرق؟", "لا، لونه بيتغير حسب الضوء والعمق والكائنات الموجودة فيه.")),
+    ("everyday_qa", "carpet-odour-ar", "كيف أزيل ريحة السجادة؟", "نظّفها بمادة مناسبة للجنس واطلب تجفيفًا جيدًا. لو الريحة قوية، كرر التنظيف أو استعن بتخصص."),
+    ("summarization", "club-notice-ar", "لخّص: «النادي يجتمع الأربعاء السادسة. خد كارت العضوية والدفتر.»", "النادي يجتمع الأربعاء السادسة. خد كارت العضوية والدفتر."),
+    ("writing_assistance", "exam-congrats-ar", "اكتب رسالة تهنئة قصيرة لصديق نجح في امتحان.", "مبروك النجاح! جهدك ظهر في النتيجة، وأنا فخور بيك."),
+    ("planning", "city-trip-ar", "اعمل خطة رحلة قصيرة للمدينة.", "اختر مكانين قريبين، واحجز المواصلات، واترك وقتًا للراحة.", ("أبدأ بإيه؟", "ابدأ بتأكيد المواصلات والإقامة قبل تجهيز الحقائب.")),
+    ("learning_support", "pronoun-ar", "إيه الضمير؟", "الضمير بيحل محل اسم شخص أو شيء في الجملة، زي «هو» و«هي» و«هم»."),
+    ("productivity", "home-tasks-ar", "إزاي أرتب مهام المنزل؟", "وزّع المهام على أيام الأسبوع وابدأ بالمهمة اللي ليها موعد قريب."),
+    ("organization", "video-files-ar", "إزاي أنظم أشرطة الفيديو؟", "رتّبها حسب المناسبة أو التاريخ، وسمِّ كل ملف بعنوان واضح."),
+    ("decision_support", "gift-choice-ar", "هل أشتري هدية غالية أو بسيطة؟", "فكر في المناسبة وميزانيتك والعلاقة. الهدية المناسبة تكون أهم من سعرها."),
+    ("creative_thinking", "sea-novel-titles-ar", "اقترح ثلاثة عناوين لرواية عن بحر.", "«جزر في الضباب»، و«مفتاح البحر»، و«طريق بلا نهاية»."),
+])

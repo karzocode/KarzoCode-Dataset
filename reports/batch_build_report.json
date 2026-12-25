@@ -1,9 +1,9 @@
 {
   "batch": "b01",
-  "tranche": "t09",
+  "tranche": "t19",
   "records": 100,
   "status": "reviewed",
-  "output": "data/reviewed/batch_01/b01_t09.jsonl",
+  "output": "data/reviewed/batch_01/b01_t19.jsonl",
   "expected": {
     "identity": 25,
     "personality": 35,
@@ -15,18 +15,18 @@
     "ar": 40
   },
   "difficulty": {
-    "beginner": 34,
-    "intermediate": 40,
-    "advanced": 26
+    "beginner": 25,
+    "intermediate": 45,
+    "advanced": 30
   },
   "dialect": {
-    "egyptian": 21,
+    "egyptian": 22,
     "msa": 12,
-    "mixed": 7
+    "mixed": 6
   },
-  "multi_turn": 21,
+  "multi_turn": 20,
   "with_code": 0,
-  "distinct_subcategories": 38,
+  "distinct_subcategories": 42,
   "quotas": {
     "language": {
       "en": 60,

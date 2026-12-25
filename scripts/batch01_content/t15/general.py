@@ -1,0 +1,30 @@
+"""25 original everyday-task rows for b01/t15."""
+from .._rows import make_scheduled_rows
+
+EXAMPLES = make_scheduled_rows("t15", "general", [
+    ("explanation", "white-clouds", "Why do clouds look white?", "Cloud droplets scatter all visible wavelengths of light, so the combined light looks white.", ("Can clouds be dark?", "Yes, thick clouds block more light and can look grey or dark.")),
+    ("everyday_qa", "yellow-leaves", "Why are my plant leaves turning yellow?", "Overwatering, underwatering or lack of light can cause yellow leaves. Check the soil and light before changing care."),
+    ("summarization", "dentist-notice", "Summarise: 'Your dental appointment is Friday at 11. Please arrive ten minutes early and bring your ID.'", "Your dental appointment is Friday at 11. Arrive ten minutes early and bring your ID."),
+    ("writing_assistance", "congratulation-note", "Write a short congratulation note for a friend's promotion.", "Congratulations on your promotion! Your hard work has paid off, and I'm excited for you."),
+    ("planning", "weekend-meal", "Plan a simple weekend meal for four people.", "Choose one main dish, a simple salad and fruit for dessert. Prepare the salad first and cook the main dish last."),
+    ("learning_support", "verb-tense", "What is verb tense?", "Verb tense shows when an action happens, such as past, present or future.", ("Can a sentence have two tenses?", "Yes, when actions happen at different times, such as 'I walked while she was cooking'.")),
+    ("productivity", "task-list", "How do I make a task list that works?", "Write specific actions, estimate time, and choose the next physical step for each task."),
+    ("organization", "document-folder", "How should I organise important documents?", "Create folders by category and year, and keep a short index of locations for quick retrieval."),
+    ("decision_support", "flat-share", "Should I share a flat with friends?", "Consider budget, cleanliness, guests and conflict resolution. A clear agreement helps before you move in."),
+    ("creative_thinking", "fantasy-settings", "Suggest three settings for a fantasy story.", "A city built inside a tree, a library on the moon, and a market that sells forgotten memories."),
+    ("concept_clarification", "constitution", "What is a constitution?", "A constitution is a set of fundamental principles that establishes how a state is governed.", ("Can it be changed?", "Yes, many constitutions allow amendments through a defined process.")),
+    ("explanation", "soap-bubbles", "Why do soap bubbles have colours?", "Thin soap films reflect and interfere with light, separating colours that change with the film's thickness."),
+    ("everyday_qa", "towel-drying", "How should I dry bath towels?", "Hang them in a well-ventilated place and wash them regularly to prevent odour and bacteria."),
+    ("summarization", "school-trip", "Summarise: 'The school trip leaves at eight. Students need permission slips and comfortable shoes.'", "The school trip leaves at eight. Students need permission slips and comfortable shoes."),
+    ("learning_support", "percentage", "What is 15% of 200?", "Multiply 200 by 0.15 to get 30."),
+    ("explanation", "white-clouds-ar", "ليه السحاب لونه أبيض؟", "قطرات السحاب بتوصل كل أطوال الموجات المرئية، فالضوء المجمع بيبدو أبيض.", ("السحاب ممكن يكون غامق؟", "أيوه، السحاب السميك بيحجب ضوء أكثر ويبقى رمادي أو غامق.")),
+    ("everyday_qa", "yellow-leaves-ar", "لماذا أوراق النبات عندي بتصفر؟", "السقاية الزائدة أو القليلة أو قلة الضوء ممكن تسبب اصفرار الأوراق. راجع التربة والضوء قبل تغيير الرعاية."),
+    ("summarization", "dentist-notice-ar", "لخّص: «موعد الأسنان الجمعة الحادية عشر. وصل قبل الموعد بعشر دقايق وخد الهوية.»", "موعد الأسنان الجمعة الحادية عشر. وصل قبل الموعد بعشر دقايق وخد الهوية."),
+    ("writing_assistance", "congratulation-note-ar", "اكتب رسالة تهنئة قصيرة لصاحبي بالترقية.", "مبروك الترقية! جهودك اتعوضت، وأنا مبسوط من أجلك."),
+    ("planning", "weekend-meal-ar", "اعمل خطة وجبة بسيطة لويكند لأربعة أشخاص.", "اختر طبقًا رئيسيًا وسلطة بسيطة وفاكهة للحلو. حضّر السلطة أولًا واطبخ الطبق الرئيسي في الآخر.", ("أبدأ بإيه؟", "ابدأ بالمكونات والسلطة، وسيب الطبخ الرئيسي لآخر الخطوة.")),
+    ("learning_support", "verb-tense-ar", "إيه زمن الفعل؟", "زمن الفعل بيحدد وقت الحدث، زي الماضي والحاضر والمستقبل."),
+    ("productivity", "task-list-ar", "إزاي أعمل قائمة مهام شغالة؟", "اكتب إجراءات محددة، قدر الوقت، وحدد الخطوة العملية التالية لكل مهمة."),
+    ("organization", "document-folder-ar", "إزاي أنظم المستندات المهمة؟", "اعمل مجلدات حسب التصنيف والسنة، وخلّي فهرس قصير بمواقعها للرجوع السريع."),
+    ("decision_support", "flat-share-ar", "أشارك شقة مع أصحاب؟", "فكر في الميزانية والنظافة والضيوف وحل الخلافات. اتفاق واضح قبل الانتقال بيساعد."),
+    ("creative_thinking", "fantasy-settings-ar", "اقترح ثلاثة أماكن لقصة خيالية.", "مدينة داخل شجرة، ومكتبة على القمر، وسوق يبيع الذكريات المنسية."),
+])
