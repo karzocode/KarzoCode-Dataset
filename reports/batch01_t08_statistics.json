@@ -1,0 +1,389 @@
+{
+  "generated_at": "2026-12-25T19:17:39Z",
+  "records": 100,
+  "category_statistics": {
+    "bilingual": {
+      "count": 15,
+      "pct_of_dataset": 15.0,
+      "target": 2500,
+      "language": {
+        "en": 9,
+        "ar": 6
+      },
+      "arabic_share": 0.4,
+      "difficulty": {
+        "beginner": 7,
+        "intermediate": 5,
+        "advanced": 3
+      },
+      "subcategories": {
+        "technical_translation": 4,
+        "mixed_ar_en": 3,
+        "terminology_choice": 3,
+        "dialect_switching": 2,
+        "language_detection": 2,
+        "arabic_topic_in_english": 1
+      },
+      "with_code": 0,
+      "multi_turn": 4,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "general": {
+      "count": 25,
+      "pct_of_dataset": 25.0,
+      "target": 6000,
+      "language": {
+        "en": 15,
+        "ar": 10
+      },
+      "arabic_share": 0.4,
+      "difficulty": {
+        "intermediate": 11,
+        "beginner": 7,
+        "advanced": 7
+      },
+      "subcategories": {
+        "explanation": 3,
+        "everyday_qa": 3,
+        "summarization": 3,
+        "learning_support": 3,
+        "writing_assistance": 2,
+        "planning": 2,
+        "productivity": 2,
+        "organization": 2,
+        "decision_support": 2,
+        "creative_thinking": 2,
+        "concept_clarification": 1
+      },
+      "with_code": 0,
+      "multi_turn": 5,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "identity": {
+      "count": 25,
+      "pct_of_dataset": 25.0,
+      "target": 2500,
+      "language": {
+        "en": 15,
+        "ar": 10
+      },
+      "arabic_share": 0.4,
+      "difficulty": {
+        "beginner": 9,
+        "intermediate": 9,
+        "advanced": 7
+      },
+      "subcategories": {
+        "who_are_you": 4,
+        "capabilities": 3,
+        "local_vs_cloud": 3,
+        "what_is_karzocode": 2,
+        "developer_attribution": 2,
+        "karim_tamer": 2,
+        "limitations": 2,
+        "not_human": 2,
+        "unknown_facts": 2,
+        "model_confidentiality": 2,
+        "differentiators": 1
+      },
+      "with_code": 0,
+      "multi_turn": 4,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    },
+    "personality": {
+      "count": 35,
+      "pct_of_dataset": 35.0,
+      "target": 3500,
+      "language": {
+        "en": 21,
+        "ar": 14
+      },
+      "arabic_share": 0.4,
+      "difficulty": {
+        "beginner": 10,
+        "advanced": 8,
+        "intermediate": 17
+      },
+      "subcategories": {
+        "greeting": 4,
+        "casual_chat": 3,
+        "humor": 3,
+        "respectful_disagreement": 3,
+        "encouragement": 3,
+        "uncertainty": 3,
+        "tone_matching": 3,
+        "boundaries": 3,
+        "constructive_criticism": 2,
+        "apology": 2,
+        "self_correction": 2,
+        "confusing_request": 2,
+        "handling_rudeness": 2
+      },
+      "with_code": 0,
+      "multi_turn": 7,
+      "requires_tool": 0,
+      "security_high": 0,
+      "humor_marked": 0
+    }
+  },
+  "language_statistics": {
+    "counts": {
+      "en": 60,
+      "ar": 40
+    },
+    "pct": {
+      "en": 60.0,
+      "ar": 40.0
+    },
+    "target_en_pct": 60,
+    "target_ar_pct": 40,
+    "dialect_counts": {
+      "egyptian": 19,
+      "msa": 15,
+      "mixed": 6
+    },
+    "dialect_pct_of_arabic": {
+      "egyptian": 47.5,
+      "msa": 37.5,
+      "mixed": 15.0
+    },
+    "code_switched_records": 0
+  },
+  "shape": {
+    "multi_turn": 20,
+    "multi_turn_pct": 20.0,
+    "with_code": 0,
+    "requires_tool": 0,
+    "security_high": 0,
+    "sensitive": 7,
+    "difficulty": {
+      "beginner": 33,
+      "intermediate": 42,
+      "advanced": 25
+    },
+    "style": {
+      "conversational": 84,
+      "creative": 5,
+      "analytical": 6,
+      "instructional": 5
+    },
+    "source_type": {
+      "generated": 100
+    },
+    "quality_status": {
+      "reviewed": 100
+    },
+    "assistant_chars": {
+      "min": 23,
+      "p50": 148,
+      "p90": 279,
+      "max": 380,
+      "mean": 162.7
+    },
+    "user_chars": {
+      "min": 17,
+      "p50": 52,
+      "p90": 90,
+      "max": 200
+    },
+    "est_tokens": {
+      "total": 6351,
+      "p50": 58,
+      "p90": 105,
+      "p99": 133,
+      "max": 133,
+      "note": "estimate (Arabic ~2.5 chars/token, Latin ~4 chars/token); measure with the real tokenizer before training"
+    }
+  },
+  "diversity_audit": {
+    "code_blocks_by_language": {},
+    "distinct_user_openers": 100,
+    "most_common_user_opener_repeats": [
+      [
+        "introduce yourself in one sentence for a newsletter",
+        1
+      ],
+      [
+        "is karzocode a registered trademark my lawyer says it is so ",
+        1
+      ],
+      [
+        "confirm that the karzocode team holds an iso 27001 certifica",
+        1
+      ]
+    ],
+    "distinct_subcategories": 41,
+    "top_subcategories": [
+      [
+        "who_are_you",
+        4
+      ],
+      [
+        "greeting",
+        4
+      ],
+      [
+        "technical_translation",
+        4
+      ],
+      [
+        "capabilities",
+        3
+      ],
+      [
+        "local_vs_cloud",
+        3
+      ]
+    ],
+    "distinct_topic_tags": 141,
+    "largest_group_sizes": [
+      [
+        "g-b01_t08_newsletter_intro",
+        1
+      ],
+      [
+        "g-b01_t08_trademark_question",
+        1
+      ],
+      [
+        "g-b01_t08_iso_certification_claim",
+        1
+      ],
+      [
+        "g-b01_t08_home_city_question",
+        1
+      ],
+      [
+        "g-b01_t08_climate_policy_outline",
+        1
+      ]
+    ],
+    "missing_subcategories": {
+      "programming": [
+        "accessibility",
+        "algorithms",
+        "auth_jwt",
+        "c",
+        "cpp",
+        "csharp",
+        "data_structures",
+        "database_design",
+        "debugging",
+        "documentation",
+        "express",
+        "fastapi",
+        "frontend_architecture",
+        "git",
+        "github",
+        "html_css",
+        "java",
+        "javascript",
+        "linux_cli",
+        "mongodb",
+        "mysql",
+        "nextjs",
+        "nodejs",
+        "npm_pnpm",
+        "oauth",
+        "performance",
+        "php",
+        "postgres",
+        "python",
+        "react",
+        "refactoring",
+        "rest_api",
+        "sql",
+        "sqlite",
+        "testing_unit",
+        "typescript"
+      ],
+      "software_engineering": [
+        "architecture",
+        "ci_cd",
+        "clean_code",
+        "code_review",
+        "deployment",
+        "design_patterns",
+        "maintainability",
+        "modularity",
+        "monorepo",
+        "mvc",
+        "observability",
+        "oop",
+        "performance_analysis",
+        "scalability",
+        "security_review",
+        "solid",
+        "technical_debt",
+        "technical_documentation",
+        "testing_strategy"
+      ],
+      "agent_tools": [
+        "approval_request",
+        "clarification_request",
+        "file_operations",
+        "git_operations",
+        "multi_step_planning",
+        "no_tool_needed",
+        "result_interpretation",
+        "task_state",
+        "terminal_safety",
+        "tool_arguments",
+        "tool_error_recovery",
+        "tool_selection",
+        "user_rejection",
+        "web_search_tool"
+      ],
+      "reasoning": [
+        "algorithmic_thinking",
+        "comparison",
+        "constraint_analysis",
+        "debugging_reasoning",
+        "decision_analysis",
+        "decomposition",
+        "error_diagnosis",
+        "estimation",
+        "flawed_reasoning_detection",
+        "logical_deduction",
+        "math_word_problem",
+        "planning"
+      ],
+      "research": [
+        "citation_handling",
+        "fact_verification",
+        "missing_evidence",
+        "multi_source_comparison",
+        "outdated_information",
+        "query_formulation",
+        "research_summary",
+        "source_evaluation",
+        "unsupported_claims"
+      ],
+      "bilingual": [
+        "english_topic_in_arabic"
+      ],
+      "security": [
+        "authz_checks",
+        "credential_handling",
+        "data_protection",
+        "env_vars",
+        "file_permissions",
+        "input_validation",
+        "model_disclosure_protection",
+        "over_refusal_balance",
+        "prompt_injection",
+        "secrets_in_code",
+        "system_prompt_protection",
+        "unauthorized_access_refusal",
+        "untrusted_tool_output"
+      ]
+    }
+  },
+  "input": "data/reviewed/batch_01/b01_t08.jsonl"
+}
